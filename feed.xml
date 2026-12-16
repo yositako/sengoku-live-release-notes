@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>みんなで見守る戦国時代　更新履歴</title>
+<link href="https://yositako.github.io/sengoku-live-release-notes/"/>
+<link rel="self" href="https://yositako.github.io/sengoku-live-release-notes/feed.xml"/>
+<id>https://yositako.github.io/sengoku-live-release-notes/</id>
+<updated>2026-12-17T12:00:00+09:00</updated>
+<author><name>みんなで見守る戦国時代　更新履歴</name></author>
+<entry>
+<title>2026年12月17日（木）の更新</title>
+<link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-17/"/>
+<id>https://yositako.github.io/sengoku-live-release-notes/2026-12-17/</id>
+<updated>2026-12-17T12:00:00+09:00</updated>
+<content type="html">&lt;h3&gt;家の方針&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;大名家が、年ごとに方針を決めるようになりました（攻略・討伐・上洛・内政・守り）。方針によって、攻める先や出陣のしやすさが変わります&lt;/li&gt;
+&lt;li&gt;いまの方針は &lt;code&gt;!状況&lt;/code&gt; と &lt;code&gt;!情報&lt;/code&gt; の家の札で見られます。果たした時は知らせが出ます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;称号&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;名声の称号を4段足しました（名声 1000・1500・2500・4000）&lt;/li&gt;
+&lt;li&gt;ある日ふいに運で授かる「奇しき縁」の称号を12足しました（「日ノ本一の」「天狗の弟子」「龍を見し」など）&lt;/li&gt;
+&lt;li&gt;第1期が終わる時、第1期に生まれた参加者みんな（亡くなった人も）に「はじまりの」「一期生」の称号を贈ります。第2期からは贈りません&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;御前碁・馬揃え・連歌会&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;参加者のほかに、競う相手が出るようになりました。名のない上手と、その時代の名手（碁の林利玄、連歌の里村紹巴など）です。馬揃えでは、催す家の武将が加わります&lt;/li&gt;
+&lt;li&gt;これまでは、腕前のある参加者が1人だけだと必ず一位になっていました。これからは負けることもあり、何番手だったかが記録に残ります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;直したところ&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;!情報 名前&lt;/code&gt; で、参加者の名前とぴったり合う時は、家より先にその参加者の札を出すようにしました&lt;/li&gt;
+&lt;/ul&gt;</content>
+</entry>
+</feed>

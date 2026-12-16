@@ -1,0 +1,25 @@
+:root{--bg:#f6f1e7;--fg:#2b2622;--sub:#6f655b;--line:#d9cfbf;--accent:#8c2f23;--card:#fffdf8;--code:#efe7d8}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1a18;--fg:#e9e2d6;--sub:#a79c8e;--line:#3a352f;--accent:#e08a74;--card:#24211e;--code:#322d28}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Noto Sans JP","Yu Gothic","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;font-size:16px;line-height:1.85}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 72px}
+header.top{border-bottom:2px solid var(--accent);padding-bottom:18px;margin-bottom:32px}
+h1{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;font-size:26px;line-height:1.4;margin:0 0 6px;letter-spacing:.04em}
+h1 a{color:inherit;text-decoration:none}
+.lead{margin:0;color:var(--sub);font-size:14px}
+article{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px 24px 14px;margin:0 0 24px}
+h2{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;font-size:20px;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:.03em}
+h2 a{color:inherit;text-decoration:none}
+h2 a:hover{color:var(--accent)}
+h3{font-size:16px;margin:20px 0 6px;padding-left:10px;border-left:4px solid var(--accent);line-height:1.5}
+h4{font-size:15px;margin:16px 0 4px;color:var(--sub)}
+p{margin:8px 0}
+ul{margin:6px 0 12px;padding-left:1.3em}
+li{margin:4px 0}
+code{background:var(--code);border-radius:3px;padding:1px 5px;font-family:Consolas,"Cascadia Mono",monospace;font-size:.92em}
+a{color:var(--accent)}
+nav.days{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-top:8px}
+nav.days span{color:var(--sub)}
+footer{margin-top:40px;color:var(--sub);font-size:13px;text-align:center}
+@media (max-width:480px){.wrap{padding:24px 14px 56px}article{padding:16px 16px 8px}h1{font-size:22px}}
