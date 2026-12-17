@@ -4,8 +4,44 @@
 <link href="https://yositako.github.io/sengoku-live-release-notes/"/>
 <link rel="self" href="https://yositako.github.io/sengoku-live-release-notes/feed.xml"/>
 <id>https://yositako.github.io/sengoku-live-release-notes/</id>
-<updated>2026-12-17T12:00:00+09:00</updated>
+<updated>2026-12-18T12:00:00+09:00</updated>
 <author><name>みんなで見守る戦国時代　更新履歴</name></author>
+<entry>
+<title>2026年12月18日（金）の更新</title>
+<link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-18/"/>
+<id>https://yositako.github.io/sengoku-live-release-notes/2026-12-18/</id>
+<updated>2026-12-18T12:00:00+09:00</updated>
+<content type="html">&lt;p&gt;きょうの目玉&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;剣聖などの◯聖が、1期に1人ほど出るように&lt;/li&gt;
+&lt;li&gt;一字拝領、隠居の号と辞世の句&lt;/li&gt;
+&lt;li&gt;鉄砲と南蛮貿易の話&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;奥義と上覧試合&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 名人の域にある40〜60歳の人は、社や山に籠もって奥義を悟り、達人の域に届くことがあります。奥義を悟った人は60歳まで腕が衰えません&lt;/li&gt;
+&lt;li&gt;[新] 奥義を悟った達人は、将軍家や天下人の上覧試合に召されて、剣聖などの◯聖と称えられることがあります。生きている◯聖がいる間は召されません&lt;/li&gt;
+&lt;li&gt;[変] 奥義を悟った人は、天覧試合で塚原卜伝・上泉信綱ともほぼ互角に渡り合えます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;一字拝領・号・辞世&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 主家が勝った合戦で手柄を立てると、論功行賞の代わりに、主君の名の一字を賜ることがあります。名が漢字2字の人は、賜った字で名を改めるか、誉れとして残すだけにするかを選べます&lt;/li&gt;
+&lt;li&gt;[新] 家督を譲って隠居すると、「〇〇斎」「〇〇庵」のような号を名乗ります。&lt;code&gt;!状態&lt;/code&gt; に号の行が出ます&lt;/li&gt;
+&lt;li&gt;[新] 30歳を過ぎて世を去る人の半分ほどが、辞世の句を残します。故人の札に辞世の行が出ます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;鉄砲と南蛮&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 職人の長い話「鉄砲を打ち出す」、武士の短い話「鉄砲組を預かる」、商人の短い話「鉄砲を商う」を足しました&lt;/li&gt;
+&lt;li&gt;[新] 商人の長い話「南蛮船と商う」と、海の衆の長い話「南蛮船の水先」を足しました。終えると、南蛮渡りのびいどろの花入を受けます&lt;/li&gt;
+&lt;li&gt;[新] キリシタンの人は、&lt;code&gt;!状態&lt;/code&gt; に洗礼名の行が出ます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;画面&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 論功行賞・一字拝領・官途名を受けた時は、出世と同じく画面のまん中に札が出ます&lt;/li&gt;
+&lt;li&gt;[新] 地図に、弔い合戦の出陣と、南蛮寺が建つ場面を足しました&lt;/li&gt;
+&lt;li&gt;[新] 知らせの欄の下に、名の色の見本（人・家と衆・品・地名）を出します&lt;/li&gt;
+&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>2026年12月17日（木）の更新</title>
 <link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-17/"/>
