@@ -7,55 +7,82 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="alternate" type="application/atom+xml" title="みんなで見守る戦国時代　更新履歴" href="../feed.xml">
 </head>
-<body>
+<body id="top">
 <div class="wrap">
 <header class="top">
 <h1><a href="../">みんなで見守る戦国時代　更新履歴</a></h1>
 <p class="lead">配信に入った変更を、日ごとにまとめています。</p>
+<ul class="links"><li><a href="../">一覧</a></li><li><a href="../guide/">はじめての方へ</a></li><li><a href="../c/">分類別</a></li><li><a href="../cmd/">コマンド別</a></li></ul>
 </header>
-<article id="d2026-12-14">
+<article id="d2026-12-14" class="day">
 <h2><a href="../2026-12-14/">2026年12月14日（月）</a></h2>
-<h3>情報コマンド</h3>
+<div class="picks"><p class="ph">きょうの目玉</p>
 <ul>
-<li><code>!情報</code> を足しました。そのまま打つと勢力の一覧が出て、<code>!情報 名前</code> で家・衆・武将・参加者の今と歩みを画面の真ん中の札に出します。どの使い方でも、1人1分に1回です</li>
-<li><code>!情報 衆</code> で衆を勢いの強い順に、<code>!情報 海賊衆</code> などで種類ごとに見られます。<code>!情報 国名</code> で郡ごとの持ち主と石高、<code>!情報 @名前</code> で参加者だけを引けます</li>
-<li>家と衆ごとに歩みが残るようになりました。討たれた年と相手、どこから分かれたかも出ます</li>
-<li>参加者の札は、歩みと「近ごろ」（新しい出来事12件）の2頁が途中で切り替わります。最期・出世・夫婦などの大事な出来事は先に出て、出来事が多くても消えません</li>
-<li>概要欄に <code>!情報</code> の使い方を足しました</li>
+<li><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> で、家・衆・武将・参加者の今と歩みを見られるように</li>
+<li>滅ぼされた家の浪人が仕官し、御家を再興することも</li>
+<li>同じ期に生まれ直すほど命を落としにくくなる「産土の加護」</li>
+</ul></div>
+<ul class="secs">
+<li><a href="#s2026-12-14-1">情報コマンド</a></li>
+<li><a href="#s2026-12-14-2">出陣と衆</a></li>
+<li><a href="#s2026-12-14-3">浪人と家や衆の移り変わり</a></li>
+<li><a href="#s2026-12-14-4">暮らしの出来事</a></li>
+<li><a href="#s2026-12-14-5">直したところ</a></li>
 </ul>
-<h3>出陣と衆</h3>
+<section id="s2026-12-14-1" data-cat="command">
+<h3>情報コマンド<a class="cat c-command" href="../c/command/">コマンド</a></h3>
 <ul>
-<li><code>!出陣</code> は入れ切りになりました。打つと陣に加わり、もう一度打つまで陣にいます。隠居した時や当主になった時などは、月の見回りで陣を下がります</li>
-<li>衆に入っている人が <code>!出陣</code> を打つと、衆に詰めます。衆の働きや争いに加わり、衆を雇った家・衆が従う家の戦にだけ出ます。出陣していない人も、ときどき衆どうしの争いに加わり、討死することもあります</li>
-<li>医者も <code>!出陣</code> で金創医として従軍するようになりました（討死もあります）</li>
-<li>海賊衆・忍びの里・傭兵衆は、扶持を求めて大名家に付き、よい家へ乗り換え、蓄えができれば独り立ちします。傭兵衆が敵と味方に雇われると、撃ち合いになります</li>
-<li>里見・小早川・武田・大友・安宅の水軍は、主家が生きているあいだは主家に付いたままです。主家が滅ぶと、ほかの衆と同じく付く先を探します</li>
+<li data-cat="command"><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> を足しました。</span>そのまま打つと勢力の一覧が出て、<a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 名前</code></a> で家・衆・武将・参加者の今と歩みを画面の真ん中の札に出します。どの使い方でも、1人1分に1回です</li>
+<li data-cat="command"><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 衆</code></a> で衆を勢いの強い順に、<a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 海賊衆</code></a> などで種類ごとに見られます。</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 国名</code></a> で郡ごとの持ち主と石高、<a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 @名前</code></a> で参加者だけを引けます</li>
+<li data-cat="command"><span class="tag t-new">新</span><span class="l1">家と衆ごとに歩みが残るようになりました。</span>討たれた年と相手、どこから分かれたかも出ます</li>
+<li data-cat="command"><span class="tag t-new">新</span><span class="l1">参加者の札は、歩みと「近ごろ」（新しい出来事12件）の2頁が途中で切り替わります。</span>最期・出世・夫婦などの大事な出来事は先に出て、出来事が多くても消えません</li>
+<li data-cat="command"><span class="tag t-chg">変</span>概要欄に <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> の使い方を足しました</li>
 </ul>
-<h3>浪人と家や衆の移り変わり</h3>
+</section>
+<section id="s2026-12-14-2" data-cat="house">
+<h3>出陣と衆<a class="cat c-house" href="../c/house/">家と衆</a></h3>
 <ul>
-<li>攻め滅ぼされた家の一門・重臣・当主が、浪人になることがあります。浪人は仇と戦う家などに仕官し、旧領で御家を再興したり、兵を挙げて旧領を取り返したりすることもあります</li>
-<li>力のある店・道場・衆から、番頭・高弟・一族が分かれて新しい衆を開くようになりました。参加者は暖簾分けや印可を節目で選べます</li>
-<li>争いに負けて力尽きた衆は滅びるようになりました（参加者が頭の衆は滅びません）。衆の頭や史実の水軍が郡を得て、家を立てることもあります</li>
-<li>参加者が衆の頭になる時、史実の頭が後を譲って退く場面が出ます</li>
-<li>同じ名の家がある時は、「丹波明智家」のように本拠の国の名を付けて呼びます</li>
-<li>郡を取られた武士が主家の残る城へ退くなど、移り住む出来事を足しました。内陸にいる海の民は、同じ国の浜へ移り住みます</li>
+<li data-cat="house"><span class="tag t-chg">変</span><span class="l1"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> は入れ切りになりました。</span>打つと陣に加わり、もう一度打つまで陣にいます。隠居した時や当主になった時などは、月の見回りで陣を下がります</li>
+<li data-cat="house"><span class="tag t-chg">変</span><span class="l1">衆に入っている人が <a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> を打つと、衆に詰めます。</span>衆の働きや争いに加わり、衆を雇った家・衆が従う家の戦にだけ出ます。出陣していない人も、ときどき衆どうしの争いに加わり、討死することもあります</li>
+<li data-cat="house"><span class="tag t-new">新</span>医者も <a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> で金創医として従軍するようになりました（討死もあります）</li>
+<li data-cat="house"><span class="tag t-new">新</span><span class="l1">海賊衆・忍びの里・傭兵衆は、扶持を求めて大名家に付き、よい家へ乗り換え、蓄えができれば独り立ちします。</span>傭兵衆が敵と味方に雇われると、撃ち合いになります</li>
+<li data-cat="house"><span class="tag t-chg">変</span><span class="l1">里見・小早川・武田・大友・安宅の水軍は、主家が生きているあいだは主家に付いたままです。</span>主家が滅ぶと、ほかの衆と同じく付く先を探します</li>
 </ul>
-<h3>暮らしの出来事</h3>
+</section>
+<section id="s2026-12-14-3" data-cat="house">
+<h3>浪人と家や衆の移り変わり<a class="cat c-house" href="../c/house/">家と衆</a></h3>
 <ul>
-<li>僧・百姓・医者・海の民・商人・職人の日々の出来事と、選ぶ節目、まれな転機を大きく増やしました（還俗の誘い、一揆の頭取、南蛮外科の誘い、廻船の誘い、士分の誘いなど）。命を落とす転機はありません</li>
-<li>侍の息子の縁組や小姓の出来事を足しました</li>
-<li>「産土の加護」を足しました。同じ期に生まれ直すたびに加護が1段上がり（4段まで）、病と戦で命を落としにくくなります</li>
-<li>亡くなった参加者のその後（四十九日・年忌・跡継ぎや連れ合いの知らせ・主家の勝ちや滅亡）が出るようになりました</li>
-<li>合戦・進軍・死因・手柄や衆の働きの記録に、大将・当主・頭・主君などの名前が出るようになりました</li>
+<li data-cat="house"><span class="tag t-new">新</span><span class="l1">攻め滅ぼされた家の一門・重臣・当主が、浪人になることがあります。</span>浪人は仇と戦う家などに仕官し、旧領で御家を再興したり、兵を挙げて旧領を取り返したりすることもあります</li>
+<li data-cat="house"><span class="tag t-new">新</span><span class="l1">力のある店・道場・衆から、番頭・高弟・一族が分かれて新しい衆を開くようになりました。</span>参加者は暖簾分けや印可を節目で選べます</li>
+<li data-cat="house"><span class="tag t-new">新</span><span class="l1">争いに負けて力尽きた衆は滅びるようになりました（参加者が頭の衆は滅びません）。</span>衆の頭や史実の水軍が郡を得て、家を立てることもあります</li>
+<li data-cat="house"><span class="tag t-new">新</span>参加者が衆の頭になる時、史実の頭が後を譲って退く場面が出ます</li>
+<li data-cat="house"><span class="tag t-chg">変</span>同じ名の家がある時は、「丹波明智家」のように本拠の国の名を付けて呼びます</li>
+<li data-cat="house"><span class="tag t-new">新</span><span class="l1">郡を取られた武士が主家の残る城へ退くなど、移り住む出来事を足しました。</span>内陸にいる海の民は、同じ国の浜へ移り住みます</li>
 </ul>
-<h3>直したところ</h3>
+</section>
+<section id="s2026-12-14-4" data-cat="life">
+<h3>暮らしの出来事<a class="cat c-life" href="../c/life/">暮らしと人生</a></h3>
 <ul>
-<li>長宗我部家で、島親益が兄の元親より先に家督を継ぐことがありました。生まれ年を直し、いまの世界でも家督を元親に戻しました</li>
-<li>勢力の境界線が出るように戻しました。地図を寄せたり引いたりしている間も、線が地図とずれません</li>
-<li>概要欄が長いと、末尾で切れていたのを直しました</li>
+<li data-cat="life"><span class="tag t-new">新</span><span class="l1">僧・百姓・医者・海の民・商人・職人の日々の出来事と、選ぶ節目、まれな転機を大きく増やしました（還俗の誘い、一揆の頭取、南蛮外科の誘い、廻船の誘い、士分の誘いなど）。</span>命を落とす転機はありません</li>
+<li data-cat="life"><span class="tag t-new">新</span>侍の息子の縁組や小姓の出来事を足しました</li>
+<li data-cat="life"><span class="tag t-new">新</span><span class="l1">「産土の加護」を足しました。</span>同じ期に生まれ直すたびに加護が1段上がり（4段まで）、病と戦で命を落としにくくなります</li>
+<li data-cat="life"><span class="tag t-new">新</span>亡くなった参加者のその後（四十九日・年忌・跡継ぎや連れ合いの知らせ・主家の勝ちや滅亡）が出るようになりました</li>
+<li data-cat="life"><span class="tag t-chg">変</span>合戦・進軍・死因・手柄や衆の働きの記録に、大将・当主・頭・主君などの名前が出るようになりました</li>
 </ul>
+</section>
+<section id="s2026-12-14-5" data-cat="fix">
+<h3>直したところ<a class="cat c-fix" href="../c/fix/">直したところ</a></h3>
+<ul>
+<li data-cat="fix"><span class="tag t-fix">直</span><span class="l1">長宗我部家で、島親益が兄の元親より先に家督を継ぐことがありました。</span>生まれ年を直し、いまの世界でも家督を元親に戻しました</li>
+<li data-cat="fix"><span class="tag t-fix">直</span><span class="l1">勢力の境界線が出るように戻しました。</span>地図を寄せたり引いたりしている間も、線が地図とずれません</li>
+<li data-cat="fix"><span class="tag t-fix">直</span>概要欄が長いと、末尾で切れていたのを直しました</li>
+</ul>
+</section>
 </article>
 <nav class="days"><a href="../2026-12-13/">← 2026年12月13日（日）</a><a href="../">一覧へ</a><a href="../2026-12-15/">2026年12月15日（火） →</a></nav>
+<footer>RSS リーダーに <a href="../feed.xml">この更新履歴のフィード</a> を登録すると、更新が届きます。</footer>
 </div>
+<a class="totop" href="#top">↑ 上へ</a>
+<script src="../app.js"></script>
 </body>
 </html>
