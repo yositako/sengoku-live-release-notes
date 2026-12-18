@@ -25,8 +25,9 @@
 <li><a href="#scommands-2">暮らしと戦</a></li>
 <li><a href="#scommands-3">ほかの参加者と</a></li>
 <li><a href="#scommands-4">名前と見た目</a></li>
-<li><a href="#scommands-5">家宝</a></li>
-<li><a href="#scommands-6">天下の風向き</a></li>
+<li><a href="#scommands-5">着替え（家紋・色・称号）</a></li>
+<li><a href="#scommands-6">家宝</a></li>
+<li><a href="#scommands-7">天下の風向き</a></li>
 </ul>
 </nav>
 <article class="doc">
@@ -95,11 +96,25 @@
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%A7%93"><code>!姓 姓</code></a></th><td>姓を変えます</td><td class="tw"><span class="wl">使える時</span>毎時0分に戻る</td></tr>
 <tr><th scope="row"><code>!性別</code></th><td>性別を切り替えます</td><td class="tw"><span class="wl">使える時</span>1歳まで</td></tr>
 <tr><th scope="row"><code>!奥向</code></th><td>女性だけが選べる、奥向の道に進みます。もう一度打つと戻ります</td><td class="tw"><span class="wl">使える時</span>15歳まで</td></tr>
-<tr><th scope="row"><code>!着替え</code></th><td>家紋・色・称号を見ます。<code>!家紋 名前</code>・<code>!色 名前</code>・<code>!称号 名前</code> で付け替えます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 </tbody>
 </table>
 </section>
 <section id="scommands-5" data-cat="command">
+<h3>着替え（家紋・色・称号）</h3>
+<p>画面の名前に、家紋・色・称号を添えられます。家紋と色は年功がたまるほど選べるものが増え、称号は人生の出来事で手に入ります。年功は、参加した日・生まれるたび・子が継ぐたびにたまります。</p>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>!着替え</code></th><td>年功と、いま着けている家紋・色・称号、選べる家紋と色を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>!家紋 名前</code></th><td>名前に添える家紋を選びます。<code>!家紋 なし</code> で外します</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>!色 名前</code></th><td>名前の色を選びます。<code>!色 なし</code> で外します</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>!称号</code></th><td>称号の一覧を見ます。持っている称号は明るく、まだ持っていない称号は薄く出ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>!称号 名前</code></th><td>持っている称号を名乗ります。まだ持っていない称号なら、手に入れ方が出ます。<code>!称号 なし</code> で外します</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+</tbody>
+</table>
+<p>Discord でも、<code>/着替え</code>・<code>/家紋</code>・<code>/色</code>・<code>/称号</code> で同じことができます（<code>/連携</code> で結びつけた時）。</p>
+</section>
+<section id="scommands-6" data-cat="command">
 <h3>家宝</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
@@ -110,7 +125,7 @@
 </tbody>
 </table>
 </section>
-<section id="scommands-6" data-cat="command">
+<section id="scommands-7" data-cat="command">
 <h3>天下の風向き</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
