@@ -8,7 +8,7 @@
 <link rel="alternate" type="application/atom+xml" title="みんなで見守る戦国時代　手引きと更新履歴" href="../feed.xml">
 </head>
 <body id="top">
-<div class="wrap">
+<div class="wrap wide">
 <header class="top">
 <h1><a href="../">みんなで見守る戦国時代　手引きと更新履歴</a></h1>
 <p class="lead">遊び方・コマンド一覧・用語と、配信に入った変更を日ごとにまとめています。</p>
@@ -17,9 +17,9 @@
 <div class="lg"><span class="lh">更新履歴</span><ul><li><a href="../">日ごとの一覧</a></li><li><a href="../c/">分類別</a></li><li><a href="../cmd/">コマンド別の変更</a></li></ul></div>
 </nav>
 </header>
-<article class="day">
-<h2>遊び方</h2>
-
+<div class="read read-manual">
+<nav class="side" aria-label="このページの目次">
+<p class="sh">目次</p>
 <ul class="secs">
 <li><a href="#smanual-1">一期の流れ</a></li>
 <li><a href="#smanual-2">生まれてから</a></li>
@@ -32,8 +32,12 @@
 <li><a href="#smanual-9">家宝</a></li>
 <li><a href="#smanual-10">画面の見方</a></li>
 </ul>
+</nav>
+<article class="doc">
+<h2>遊び方</h2>
+
 <section id="smanual-1" data-cat="screen">
-<h3>一期の流れ<a class="cat c-screen" href="../c/screen/">画面と配信</a></h3>
+<h3>一期の流れ</h3>
 <ul>
 <li data-cat="screen"><span class="l1">1期は1534年に始まり、天下泰平で終わります。</span>現実の時間でおよそ1週間です</li>
 <li data-cat="screen"><span class="l1">歴史は毎回変わります。</span>史実の出来事も、起きる世と起きない世があります</li>
@@ -42,7 +46,7 @@
 </ul>
 </section>
 <section id="smanual-2" data-cat="life">
-<h3>生まれてから<a class="cat c-life" href="../c/life/">暮らしと人生</a></h3>
+<h3>生まれてから</h3>
 <ul>
 <li data-cat="life"><span class="l1"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生</code></a> で生まれます。</span>国と郡を付けると、そこで生まれます</li>
 <li data-cat="life">15歳から3年のあいだに、これからの身分を選ぶ節目が来ます</li>
@@ -51,7 +55,7 @@
 </ul>
 </section>
 <section id="smanual-3" data-cat="life">
-<h3>節目<a class="cat c-life" href="../c/life/">暮らしと人生</a></h3>
+<h3>節目</h3>
 <ul>
 <li data-cat="life"><span class="l1">節目は人生の分かれ道です。</span><a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a>（節目によっては <code>!は</code>・<code>!に</code> も）で選びます</li>
 <li data-cat="life">選ばなければ成り行きで決まり、たいていは「い」になります</li>
@@ -59,7 +63,7 @@
 </ul>
 </section>
 <section id="smanual-4" data-cat="life">
-<h3>身分<a class="cat c-life" href="../c/life/">暮らしと人生</a></h3>
+<h3>身分</h3>
 <ul>
 <li data-cat="life">身分には、武士・百姓・商人・職人・公家・忍び・海賊・医者・芸能・山伏・茶人・連歌師・傭兵・武芸者・奥向などがあります</li>
 <li data-cat="life"><span class="l1">身分ごとに位があり、手柄や出来事で上がっていきます。</span>武士なら、足軽から侍、侍大将、家老へと進みます</li>
@@ -67,7 +71,7 @@
 </ul>
 </section>
 <section id="smanual-5" data-cat="skill">
-<h3>腕前<a class="cat c-skill" href="../c/skill/">称号と腕前</a></h3>
+<h3>腕前</h3>
 <ul>
 <li data-cat="skill"><span class="l1">武芸・茶の湯・連歌などの腕前は、どの身分でも身に付きます。</span><a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得</code></a> で新しく始められます</li>
 <li data-cat="skill">腕前は年とともに伸び、名人、達人と呼ばれるようになります</li>
@@ -75,7 +79,7 @@
 </ul>
 </section>
 <section id="smanual-6" data-cat="house">
-<h3>家と衆<a class="cat c-house" href="../c/house/">家と衆</a></h3>
+<h3>家と衆</h3>
 <ul>
 <li data-cat="house"><span class="l1">地図の色は家の領地です。</span>大きな家は小さな家を従え、従う家は主家と同じ色の中に入ります</li>
 <li data-cat="house">商家・海賊衆・傭兵衆・忍びの里・寺社・道場などの衆は、武家とは別に動きます</li>
@@ -83,14 +87,14 @@
 </ul>
 </section>
 <section id="smanual-7" data-cat="war">
-<h3>合戦<a class="cat c-war" href="../c/war/">合戦と史実</a></h3>
+<h3>合戦</h3>
 <ul>
 <li data-cat="war"><span class="l1">家は隣の家と戦い、勝てば郡を取ります。</span>城を囲んで落とす戦もあります</li>
 <li data-cat="war"><span class="l1"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> にしておくと、主家や衆の戦に必ず加わります。</span>もう一度打つと止まります</li>
 </ul>
 </section>
 <section id="smanual-8" data-cat="war">
-<h3>天下の流れ<a class="cat c-war" href="../c/war/">合戦と史実</a></h3>
+<h3>天下の流れ</h3>
 <ul>
 <li data-cat="war"><span class="l1">はじめは多くの家が並び立つ乱世です。</span>強い家には包囲網ができ、京を目指す家も出ます</li>
 <li data-cat="war">1580年代の半ばごろから、天下の大きな家が惣無事を命じ、まわりの家が従い始めます</li>
@@ -99,7 +103,7 @@
 </ul>
 </section>
 <section id="smanual-9" data-cat="life">
-<h3>家宝<a class="cat c-life" href="../c/life/">暮らしと人生</a></h3>
+<h3>家宝</h3>
 <ul>
 <li data-cat="life"><span class="l1">家宝は人物ではなくプレイヤーが持つ品です。</span>次の期にも持ち越せます</li>
 <li data-cat="life"><span class="l1">ガチャや戦の手柄などで手に入ります。</span><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備</code></a> で身に付けると、品ごとの効き目があります</li>
@@ -107,7 +111,7 @@
 </ul>
 </section>
 <section id="smanual-10" data-cat="screen">
-<h3>画面の見方<a class="cat c-screen" href="../c/screen/">画面と配信</a></h3>
+<h3>画面の見方</h3>
 <ul>
 <li data-cat="screen">上のまん中に年月と、天下の様子を示す帯が出ます</li>
 <li data-cat="screen"><span class="l1">左には知らせが流れます。</span>名前の色で、人・家と衆・品・地名を分けています</li>
@@ -117,7 +121,9 @@
 <li data-cat="screen">コマンドの一覧は「コマンド一覧」のページにあります</li>
 </ul>
 </section>
+<p id="rnone" class="none" hidden>見つかりませんでした。</p>
 </article>
+</div>
 <footer>RSS リーダーに <a href="../feed.xml">この更新履歴のフィード</a> を登録すると、更新が届きます。</footer>
 </div>
 <a class="totop" href="#top">↑ 上へ</a>
