@@ -151,6 +151,29 @@
 &lt;h3&gt;Discord の調べるコマンド&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;[新] Discord で、決まったロールを持つ人は &lt;code&gt;/情報&lt;/code&gt;・&lt;code&gt;/状況&lt;/code&gt;・&lt;code&gt;/家系図&lt;/code&gt; を使えます。返事は自分にだけ見えます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;大人の病&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 15〜54歳の人が病で亡くなる番に当たった時は、すぐには亡くならず、床に伏せる節目になります。&lt;code&gt;!い&lt;/code&gt; で加持祈祷を頼み、&lt;code&gt;!ろ&lt;/code&gt; で医師を呼びます（銭がかかります。医の道の人は自ら薬を調えます）&lt;/li&gt;
+&lt;li&gt;[新] 医師を呼ぶと、祈祷より持ち直しやすくなります。2か月のうちに選ばなければ祈祷になります。病に伏せてから5年のうちに、また病の番に当たった時は、節目にならずに亡くなります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;官位・役職と十年の大業の称号&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 名乗った官位と役職を、そのまま称号にできます（「安房守」「従五位下」「尾張守護」「剣術指南」「御伽衆」など）。職を離れても、次の人生でも &lt;code&gt;!称号 名前&lt;/code&gt; で名乗れます&lt;/li&gt;
+&lt;li&gt;[新] 十年がかりの長い話をやり遂げると、話ごとの称号が手に入ります（「開山」「名跡の祖」「船団の長」「医家の祖」など13個）&lt;/li&gt;
+&lt;li&gt;[変] &lt;code&gt;!称号&lt;/code&gt; の一覧に「十年の大業」と「官位と役職」の欄を足しました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;自立の手がかり&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 城主と、主家に従う家の当主の &lt;code&gt;!状況&lt;/code&gt; に「自立」の行が出ます。主家に背ける足場があるか、足りないものは何かが分かります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;天下人の触れ&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 天下を握る家が出た世では、刀狩令（1588年から）と身分の触れ（1591年から）が見出しと地図の幟で知らされます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Discord の歩み&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] Discord の &lt;code&gt;/情報&lt;/code&gt; で出す歩みを、30件まで増やしました&lt;/li&gt;
 &lt;/ul&gt;</content>
 </entry>
 <entry>
