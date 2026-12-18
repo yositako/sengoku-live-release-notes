@@ -27,7 +27,8 @@
 <li><a href="#scommands-4">名前と見た目</a></li>
 <li><a href="#scommands-5">着替え（家紋・色・称号）</a></li>
 <li><a href="#scommands-6">家宝</a></li>
-<li><a href="#scommands-7">天下の風向き</a></li>
+<li><a href="#scommands-7">Discord</a></li>
+<li><a href="#scommands-8">天下の風向き</a></li>
 </ul>
 </nav>
 <article class="doc">
@@ -112,7 +113,7 @@
 <tr><th scope="row"><code>!称号 名前</code></th><td>持っている称号を名乗ります。まだ持っていない称号なら、手に入れ方が出ます。<code>!称号 なし</code> で外します</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 </tbody>
 </table>
-<p>Discord でも、<code>/着替え</code>・<code>/家紋</code>・<code>/色</code>・<code>/称号</code> で同じことができます（<code>/連携</code> で結びつけた時）。</p>
+<p>Discord でも、<code>/着替え</code>・<code>/家紋</code>・<code>/色</code>・<code>/称号</code> で同じことができます（下の「Discord」を見てください）。</p>
 </section>
 <section id="scommands-6" data-cat="command">
 <h3>家宝</h3>
@@ -126,6 +127,22 @@
 </table>
 </section>
 <section id="scommands-7" data-cat="command">
+<h3>Discord</h3>
+<p>Discord から、自分の蔵・家宝・着替えを操作できます。返事は自分にだけ見えます。Discord のサーバー（<a href="https://discord.com/invite/hjDSj9gEZ5" rel="noopener">https://discord.com/invite/hjDSj9gEZ5</a> ）の中でも、ボットとの1対1でも使えます。</p>
+<p>はじめに一度、配信の参加者と Discord のアカウントを結びつけます。</p>
+<p>1. Discord で <code>/連携</code> と打つと、6桁の合言葉が出ます（10分のあいだ、1回だけ使えます）<br>
+2. 配信のコメント欄に <code>!連携 合言葉</code> と書きます。そのコメントをした参加者と、Discord のアカウントが結びつきます</p>
+<p>1人の参加者に結びつく Discord のアカウントは1つだけです。結び直すと、前の結びつきは外れます。</p>
+<ul>
+<li data-cat="command"><code>/蔵</code>・<code>/家宝</code>：蔵の品と、身に付けた品を見ます。番号を付けると、格・効き目・手に入れたいきさつを詳しく見られます</li>
+<li data-cat="command"><code>/装備 番号</code>・<code>/外す 番号</code>：品を身に付けたり、蔵へ戻したりします</li>
+<li data-cat="command"><code>/銘 番号 名</code>：身に付けた品に名を付けます</li>
+<li data-cat="command"><code>/着替え</code>：いまの家紋・色・称号と、選べるものを見ます</li>
+<li data-cat="command"><code>/家紋 名前</code>・<code>/色 名前</code>・<code>/称号 名前</code>：付け替えます。名前を打ちかけると、選べるものが出ます。「なし」で外します。<code>/称号</code> だけなら、持っている称号を見ます</li>
+<li data-cat="command"><code>/連携解除</code>：配信の参加者との結びつきを外します</li>
+</ul>
+</section>
+<section id="scommands-8" data-cat="command">
 <h3>天下の風向き</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
