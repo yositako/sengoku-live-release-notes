@@ -97,6 +97,7 @@
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%A7%93"><code>!姓 姓</code></a></th><td>姓を変えます</td><td class="tw"><span class="wl">使える時</span>毎時0分に戻る</td></tr>
 <tr><th scope="row"><code>!性別</code></th><td>性別を切り替えます</td><td class="tw"><span class="wl">使える時</span>1歳まで</td></tr>
 <tr><th scope="row"><code>!奥向</code></th><td>女性だけが選べる、奥向の道に進みます。もう一度打つと戻ります</td><td class="tw"><span class="wl">使える時</span>15歳まで</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 名前</code></a></th><td>3歳までの子に名を付けます。6文字まで、1人に1回です。番号を付けた <a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 2 名前</code></a> なら第2子に付きます</td><td class="tw"><span class="wl">使える時</span>子が3歳になるまで</td></tr>
 </tbody>
 </table>
 </section>
@@ -128,19 +129,24 @@
 </section>
 <section id="scommands-7" data-cat="command">
 <h3>Discord</h3>
-<p>Discord から、自分の蔵・家宝・着替えを操作できます。返事は自分にだけ見えます。Discord のサーバー（<a href="https://discord.com/invite/hjDSj9gEZ5" rel="noopener">https://discord.com/invite/hjDSj9gEZ5</a> ）の中でも、ボットとの1対1でも使えます。</p>
+<p>Discord から、節目を選んだり、自分の蔵・家宝・着替えを操作したりできます。返事は自分にだけ見えます。Discord のサーバー（<a href="https://discord.com/invite/hjDSj9gEZ5" rel="noopener">https://discord.com/invite/hjDSj9gEZ5</a> ）の中でも、ボットとの1対1でも使えます。</p>
 <p>はじめに一度、配信の参加者と Discord のアカウントを結びつけます。</p>
 <p>1. Discord で <code>/連携</code> と打つと、6桁の合言葉が出ます（10分のあいだ、1回だけ使えます）<br>
-2. 配信のコメント欄に <code>!連携 合言葉</code> と書きます。そのコメントをした参加者と、Discord のアカウントが結びつきます</p>
+2. 配信のコメント欄に <a class="cmd" href="../cmd/#!%E9%80%A3%E6%90%BA"><code>!連携 合言葉</code></a> と書きます。そのコメントをした参加者と、Discord のアカウントが結びつきます</p>
 <p>1人の参加者に結びつく Discord のアカウントは1つだけです。結び直すと、前の結びつきは外れます。</p>
-<ul>
-<li data-cat="command"><code>/蔵</code>・<code>/家宝</code>：蔵の品と、身に付けた品を見ます。番号を付けると、格・効き目・手に入れたいきさつを詳しく見られます</li>
-<li data-cat="command"><code>/装備 番号</code>・<code>/外す 番号</code>：品を身に付けたり、蔵へ戻したりします</li>
-<li data-cat="command"><code>/銘 番号 名</code>：身に付けた品に名を付けます</li>
-<li data-cat="command"><code>/着替え</code>：いまの家紋・色・称号と、選べるものを見ます</li>
-<li data-cat="command"><code>/家紋 名前</code>・<code>/色 名前</code>・<code>/称号 名前</code>：付け替えます。名前を打ちかけると、選べるものが出ます。「なし」で外します。<code>/称号</code> だけなら、持っている称号を見ます</li>
-<li data-cat="command"><code>/連携解除</code>：配信の参加者との結びつきを外します</li>
-</ul>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>/節目</code></th><td>いま開いている節目を見て、ボタンで道を選びます。コメント欄の <a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a> と同じです</td><td class="tw"><span class="wl">使える時</span>節目が来てからおよそ4.8時間のうち</td></tr>
+<tr><th scope="row"><code>/通知</code></th><td>新しい節目が来た時に、ボットとの1対1で知らせるかを切り替えます。はじめは知らせません。知らせにもボタンが付きます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/蔵</code>・<code>/家宝</code></th><td>蔵の品と、身に付けた品を見ます。番号を付けると、格・効き目・手に入れたいきさつを詳しく見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/装備 番号</code>・<code>/外す 番号</code></th><td>品を身に付けたり、蔵へ戻したりします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/銘 番号 名</code></th><td>身に付けた品に名を付けます</td><td class="tw"><span class="wl">使える時</span>品ごとに、毎時0分に戻る</td></tr>
+<tr><th scope="row"><code>/着替え</code></th><td>いまの家紋・色・称号と、選べるものを見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/家紋 名前</code>・<code>/色 名前</code>・<code>/称号 名前</code></th><td>付け替えます。名前を打ちかけると、選べるものが出ます。「なし」で外します。<code>/称号</code> だけなら、持っている称号を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/連携解除</code></th><td>配信の参加者との結びつきを外します</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+</tbody>
+</table>
 </section>
 <section id="scommands-8" data-cat="command">
 <h3>天下の風向き</h3>
