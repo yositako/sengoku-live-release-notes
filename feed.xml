@@ -4,8 +4,39 @@
 <link href="https://yositako.github.io/sengoku-live-release-notes/"/>
 <link rel="self" href="https://yositako.github.io/sengoku-live-release-notes/feed.xml"/>
 <id>https://yositako.github.io/sengoku-live-release-notes/</id>
-<updated>2026-12-18T12:00:00+09:00</updated>
+<updated>2026-12-19T12:00:00+09:00</updated>
 <author><name>みんなで見守る戦国時代　手引きと更新履歴</name></author>
+<entry>
+<title>2026年12月19日（土）の更新</title>
+<link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-19/"/>
+<id>https://yositako.github.io/sengoku-live-release-notes/2026-12-19/</id>
+<updated>2026-12-19T12:00:00+09:00</updated>
+<content type="html">&lt;p&gt;きょうの目玉&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;天下統一のあとの暮らしの出来事（城の普請・関の撤廃・金銀の貨幣・宿場、秀吉の世の伏見城と名護屋の陣）&lt;/li&gt;
+&lt;li&gt;参加者が流祖の流派に、地図で金の幟が立つように&lt;/li&gt;
+&lt;li&gt;エンディングの歴史を短くし、十年の大業の欄を足しました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;統一のあとの暮らし&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 天下を握る家が出た世の1594年からは、天下人の城の普請に人足が集められたり、石垣を積んだり、組の者を率いて加わったりする出来事が起きます&lt;/li&gt;
+&lt;li&gt;[新] 1595年からは国境の関が除かれ、1601年からは新しい金銀の貨幣と街道の宿場の出来事が起きます。商人は宿場に店を出したり、勘定を新しい貨幣に合わせたりします&lt;/li&gt;
+&lt;li&gt;[新] 豊臣秀吉が天下を握った世では、伏見の城と肥前名護屋の陣の出来事も起きます（名護屋の陣に店を出す、兵糧の米を運ぶ、渡海の順番を待つなど）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;流派の幟&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 参加者が流祖の流派は、地図の道場の印の右上に金の幟が立ちます。流祖が亡くなっても、流派が続くかぎり残ります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;称号の札&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] 当主になった時などに一度に3つ以上の称号が付いた時は、画面のまん中の大きな札を、いちばん格の高い1つだけにしました。ほかの称号は、下の知らせの札にまとめて並びます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;エンディング&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] 「今期の歴史」は、おもな出来事だけを流すようにしました。これまでは参加者の人生の欄まで7分ほどかかっていましたが、4分半ほどで届きます&lt;/li&gt;
+&lt;li&gt;[新] 「十年の大業を成した者」の欄を足しました。参加者の人生の欄にも、名乗った官位と、成し遂げた十年の大業が出ます&lt;/li&gt;
+&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>2026年12月18日（金）の更新</title>
 <link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-18/"/>
