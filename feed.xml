@@ -43,6 +43,7 @@
 &lt;li&gt;家臣の参加者にも、天下分け目で主家と同じ側に付くか分かれるかを選ぶ「犬伏の別れ」の節目&lt;/li&gt;
 &lt;li&gt;天下分け目で、子どもや戦に出ない人も &lt;code&gt;!東&lt;/code&gt;・&lt;code&gt;!西&lt;/code&gt; で付いた側を支えられるように。決戦の武功は画面のまん中の札に&lt;/li&gt;
 &lt;li&gt;名声や立場のある参加者が、天下分け目で西軍の総大将や先鋒などの役目に就けるように&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!情報 東軍&lt;/code&gt;・&lt;code&gt;!情報 西軍&lt;/code&gt;・&lt;code&gt;!情報 天下分け目&lt;/code&gt; で、どの家・衆・参加者がどちらに付いたかを見られるように&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;統一のあとの暮らし&lt;/h3&gt;
 &lt;ul&gt;
@@ -262,6 +263,11 @@
 &lt;h3&gt;武将の情報&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;[変] &lt;code&gt;!情報&lt;/code&gt; で世に出ていない武将を調べると、まだ生まれていないのか、この世では生まれなかったのかを答えるようにしました。生まれなかった時は、史実の生まれ年と、親が先に世を去ったなどの訳も出ます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;東西の陣容&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 天下が東西に割れているあいだ、&lt;code&gt;!情報 東軍&lt;/code&gt;・&lt;code&gt;!情報 西軍&lt;/code&gt; で、その軍に付いた家を石高の順に10家まで出します。大将・大老・奉行の印と、参加者が当主の家にはその人の名前と役目も付きます。下には、家の数と石高、付いた衆と参加者の名前が出ます&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!情報 天下分け目&lt;/code&gt; で、両軍の大きな家を5家ずつと、両軍と中立の家・衆・参加者の数を出します。決戦の名（&lt;code&gt;!情報 熊毛の戦い&lt;/code&gt; など）でも引けます&lt;/li&gt;
 &lt;/ul&gt;</content>
 </entry>
 <entry>
