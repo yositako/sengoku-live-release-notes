@@ -4,8 +4,60 @@
 <link href="https://yositako.github.io/sengoku-live-release-notes/"/>
 <link rel="self" href="https://yositako.github.io/sengoku-live-release-notes/feed.xml"/>
 <id>https://yositako.github.io/sengoku-live-release-notes/</id>
-<updated>2026-12-19T12:00:00+09:00</updated>
+<updated>2026-12-20T12:00:00+09:00</updated>
 <author><name>みんなで見守る戦国時代　手引きと更新履歴</name></author>
+<entry>
+<title>2026年12月20日（日）の更新</title>
+<link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-20/"/>
+<id>https://yositako.github.io/sengoku-live-release-notes/2026-12-20/</id>
+<updated>2026-12-20T12:00:00+09:00</updated>
+<content type="html">&lt;p&gt;きょうの目玉&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;身に付ける枠を「装備」、品を「家宝」と呼ぶように。&lt;code&gt;!家宝&lt;/code&gt; もこれまでどおり使えます&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!破棄&lt;/code&gt; で家宝を寺に納めて縁片を貯め、100で史実の人物の子として生まれられるように&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!守&lt;/code&gt; で蔵の家宝に印を付けられるように。蔵は15まで、装備した家宝には合戦の来歴&lt;/li&gt;
+&lt;li&gt;期と期のあいだに、次の期までの残り時間と今期の見どころ&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!誕生 播磨国美嚢郡&lt;/code&gt; の書き方と、生まれた郡へ地図が寄るように&lt;/li&gt;
+&lt;li&gt;子どもの &lt;code&gt;!行動&lt;/code&gt; に手習いと稽古、決戦の最中でも子どもが支える側を選べるように&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!情報 真田&lt;/code&gt; のように、まだ大名家でない家の名でも札が出るように&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;家宝と装備&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] 身に付ける枠を「装備」、品そのものを「家宝」と呼ぶようにしました。&lt;code&gt;!装備&lt;/code&gt; で装備の一覧、&lt;code&gt;!装備 番号&lt;/code&gt; で蔵の家宝を装備します。&lt;code&gt;!家宝&lt;/code&gt; もこれまでどおり使え、装備の一覧を出します&lt;/li&gt;
+&lt;li&gt;[変] 蔵に入る家宝を10から15に増やしました&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!守 番号&lt;/code&gt; で、蔵の家宝に守の印を付けられます。蔵があふれた時は、守の印の無い古い家宝から消えます。もう一度打つと印が外れます&lt;/li&gt;
+&lt;li&gt;[新] 装備している家宝に、合戦の手柄が来歴として刻まれます。&lt;code&gt;!家宝 番号&lt;/code&gt; や &lt;code&gt;!蔵 番号&lt;/code&gt; で見られます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;破棄と縁片&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;!破棄 番号&lt;/code&gt; で蔵の家宝を、&lt;code&gt;!破棄 装備 番号&lt;/code&gt; で装備の家宝を寺に納められます。納めると縁片が貯まります（並1・良品2・名品5・大名物20）。名品と大名物は、もう一度打った時に納めます&lt;/li&gt;
+&lt;li&gt;[新] 縁片が100貯まると、&lt;code&gt;!誕生 武田信玄の子&lt;/code&gt; のように打って、史実の人物の子として生まれられます。&lt;code&gt;の息子&lt;/code&gt;・&lt;code&gt;の娘&lt;/code&gt; とも書けます。親はいま生きていて、子をなせる年の人だけです&lt;/li&gt;
+&lt;li&gt;[新] 親が当主のまま亡くなると、縁片で生まれた子は史実の跡継ぎと家督を争います。名声が高いほど勝ちやすくなります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;期と期のあいだ&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] エンディングのあいだ、画面の右上に「第3期まで 09:59」のように、次の期までの残り時間を秒まで出します&lt;/li&gt;
+&lt;li&gt;[新] エンディングを流し終えたあとは、天下統一と番付・群像・続いた家系・今期の歴史・次の期への案内を、15秒ずつ順に出します&lt;/li&gt;
+&lt;li&gt;[変] エンディング中に人生のコマンドを打つと、次の期までの残り時間を知らせます。家宝・蔵・装備・着替えのコマンドは、エンディング中も使えます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;誕生&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[直] &lt;code&gt;!誕生 播磨国美嚢郡&lt;/code&gt; のように、国と郡を「国」「郡」付きでつなげて書いても、その郡に生まれるようにしました&lt;/li&gt;
+&lt;li&gt;[新] 生まれると、地図が生まれた郡へ寄ります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;子ども&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 7〜14歳の子どもの &lt;code&gt;!行動&lt;/code&gt; に、生まれの家に合った手習いや稽古が混ざります（武家なら剣・馬術・書、町人なら算用・書など）。その腕前を習い始めたり、少し伸ばしたりします&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;天下分け目&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 子どもや戦に出ない人は、決戦の最中でも &lt;code&gt;!東&lt;/code&gt;・&lt;code&gt;!西&lt;/code&gt; で支える側を選べます。勝てば支えた人として名が上がります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;まだ大名家でない家の情報&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;!情報 真田&lt;/code&gt; や &lt;code&gt;!情報 黒田家&lt;/code&gt; のように、まだ大名家になっていない家の名でも札が出ます。国衆として持つ郡、その名字のいまの人物とこれから生まれる人物、その家に仕えるにはどこに生まれればよいかが分かります&lt;/li&gt;
+&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>2026年12月19日（土）の更新</title>
 <link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-19/"/>

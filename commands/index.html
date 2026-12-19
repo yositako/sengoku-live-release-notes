@@ -41,7 +41,8 @@
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 国名 郡名</code></a></th><td>その国に生まれます。国名と郡名は省けます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 国名 郡名</code></a></th><td>その国に生まれます。国名と郡名は省けます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 播磨国美嚢郡</code></a> のようにつなげても書けます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 人物名の子</code></a></th><td>縁片を100使い、史実の人物の子として生まれます。親はいま生きていて、子をなせる年の人だけです。<code>の息子</code>・<code>の娘</code> とも書けます</td><td class="tw"><span class="wl">使える時</span>縁片が100ある時</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況</code></a></th><td>いまの身分・家族・主家や、来ている節目を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況 名前</code></a></th><td>ほかの参加者の様子を見ます。亡くなった人も見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a></th><td>画面のまん中に情報を出します。何も付けなければ家の一覧です</td><td class="tw"><span class="wl">使える時</span>どの使い方も合わせて1分に1回</td></tr>
@@ -129,9 +130,12 @@
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><code>!家宝</code>・<code>!蔵</code></th><td>身に付けた品と蔵の品を見ます。番号を付けると詳しく見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備 番号</code></a>・<a class="cmd" href="../cmd/#!%E5%A4%96%E3%81%99"><code>!外す 番号</code></a></th><td>品を身に付けたり、蔵へ戻したりします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%8A%98"><code>!銘 番号 名</code></a></th><td>身に付けた品に名を付けます</td><td class="tw"><span class="wl">使える時</span>品ごとに、毎時0分に戻る</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備</code></a>・<a class="cmd" href="../cmd/#!%E5%AE%B6%E5%AE%9D"><code>!家宝</code></a></th><td>装備している家宝を見ます。<a class="cmd" href="../cmd/#!%E5%AE%B6%E5%AE%9D"><code>!家宝 番号</code></a> で詳しく見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%94%B5"><code>!蔵</code></a></th><td>蔵の家宝を見ます。番号を付けると詳しく見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備 番号</code></a>・<a class="cmd" href="../cmd/#!%E5%A4%96%E3%81%99"><code>!外す 番号</code></a></th><td>蔵の家宝を装備したり、装備を蔵へ戻したりします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AE%88"><code>!守 番号</code></a></th><td>蔵の家宝に守の印を付けます。印のある家宝は、蔵があふれても消えません。もう一度打つと外れます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄 番号</code></a>・<a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄 装備 番号</code></a></th><td>家宝を寺に納めて、縁片を得ます。名品と大名物は、もう一度打つと納めます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%8A%98"><code>!銘 番号 名</code></a></th><td>装備している家宝に名を付けます</td><td class="tw"><span class="wl">使える時</span>品ごとに、毎時0分に戻る</td></tr>
 </tbody>
 </table>
 </section>
@@ -148,9 +152,10 @@
 <tr><th scope="row"><code>/節目</code></th><td>いま開いている節目を見て、ボタンで道を選びます。コメント欄の <a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a> と同じです</td><td class="tw"><span class="wl">使える時</span>節目が来てからおよそ4.8時間のうち</td></tr>
 <tr><th scope="row"><code>/通知</code></th><td>新しい節目が来た時に、ボットとの1対1で知らせるかを切り替えます。はじめは知らせません。知らせにもボタンが付きます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><code>/通知 種類:関わり</code></th><td>果たし状・縁組・仕官などの申し込みが届いた時に、ボットとの1対1で知らせるかを切り替えます。はじめは知らせません。答えは配信のコメント欄に <a class="cmd" href="../cmd/#!%E6%89%BF%E3%81%91%E3%82%8B"><code>!承ける</code></a>・<a class="cmd" href="../cmd/#!%E6%96%AD%E3%82%8B"><code>!断る</code></a> と書きます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/蔵</code>・<code>/家宝</code></th><td>蔵の品と、身に付けた品を見ます。番号を付けると、格・効き目・手に入れたいきさつを詳しく見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/装備 番号</code>・<code>/外す 番号</code></th><td>品を身に付けたり、蔵へ戻したりします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/銘 番号 名</code></th><td>身に付けた品に名を付けます</td><td class="tw"><span class="wl">使える時</span>品ごとに、毎時0分に戻る</td></tr>
+<tr><th scope="row"><code>/蔵</code>・<code>/家宝</code>・<code>/装備</code></th><td>蔵の家宝と、装備している家宝を見ます。番号を付けると、格・効き目・手に入れたいきさつ・来歴を詳しく見られます（<code>/装備 番号</code> は、蔵のその家宝を装備します）</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/装備 番号</code>・<code>/外す 番号</code></th><td>蔵の家宝を装備したり、装備を蔵へ戻したりします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/守 番号</code>・<code>/破棄 番号</code></th><td>蔵の家宝に守の印を付けたり、家宝を寺に納めて縁片を得たりします。装備の家宝を納める時は <code>場所:装備</code> を付けます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/銘 番号 名</code></th><td>装備している家宝に名を付けます</td><td class="tw"><span class="wl">使える時</span>品ごとに、毎時0分に戻る</td></tr>
 <tr><th scope="row"><code>/着替え</code></th><td>いまの家紋・色・称号と、選べるものを見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><code>/家紋 名前</code>・<code>/色 名前</code>・<code>/称号 名前</code></th><td>付け替えます。名前を打ちかけると、選べるものが出ます。「なし」で外します。<code>/称号</code> だけなら、持っている称号を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><code>/人生録</code></th><td>コメント欄の <a class="cmd" href="../cmd/#!%E4%BA%BA%E7%94%9F%E9%8C%B2"><code>!人生録</code></a> と同じです。期と番号を付けると詳しく見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
