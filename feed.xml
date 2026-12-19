@@ -24,6 +24,8 @@
 &lt;li&gt;天下統一の手前で「あと何家」の札、名の高い陪臣の当主には天下人からの直の取り立て&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;!北条家&lt;/code&gt; や &lt;code&gt;!八鹿家&lt;/code&gt; のように家の名だけを打っても、&lt;code&gt;!情報&lt;/code&gt; の札が出るように&lt;/li&gt;
 &lt;li&gt;Discord の &lt;code&gt;/通知&lt;/code&gt; で、関わりの申し込みも知らせられるように&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!名付け&lt;/code&gt; が、年も回数も縛らずに使えるように。家系図に第N子の番号&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!真田信綱&lt;/code&gt; のように、武将の名だけでも &lt;code&gt;!情報&lt;/code&gt; の札&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;統一のあとの暮らし&lt;/h3&gt;
 &lt;ul&gt;
@@ -96,6 +98,18 @@
 &lt;li&gt;[新] &lt;code&gt;/通知 種類:関わり&lt;/code&gt; を入れると、果たし状・縁組・仕官などの申し込みが届いた時に、ボットとの1対1で知らせます。はじめは知らせません&lt;/li&gt;
 &lt;li&gt;[新] 答えは今までどおり、配信のコメント欄に &lt;code&gt;!承ける&lt;/code&gt; か &lt;code&gt;!断る&lt;/code&gt; と書きます。相手とのやりとりは配信の上でするので、知らせにボタンは付きません&lt;/li&gt;
 &lt;li&gt;[変] &lt;code&gt;/通知&lt;/code&gt; だけなら、今までどおり節目の知らせを切り替えます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;子の名付け&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] &lt;code&gt;!名付け&lt;/code&gt; で、3歳を過ぎた子にも名を付けられます。同じ子に何度でも付け直せます&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!名付け 今の名 新しい名&lt;/code&gt; のように、いまの名でも子を選べます。番号で選ぶ &lt;code&gt;!名付け 2 名前&lt;/code&gt; も今までどおり使えます&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!家系図&lt;/code&gt; の子の行に、第N子の番号が出ます。&lt;code&gt;!名付け&lt;/code&gt; の番号と同じです&lt;/li&gt;
+&lt;li&gt;[変] 3歳を過ぎた子や付け直しは、歩みに「第N子の〜を「…」と改める」と残ります&lt;/li&gt;
+&lt;li&gt;[直] &lt;code&gt;!名付け 2&lt;/code&gt; のように名を書き忘れると、子の名が「2」になっていたのを直しました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;武将の名だけで情報&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;!真田信綱&lt;/code&gt; のように、いま世に出ている武将の名だけを打っても、&lt;code&gt;!情報&lt;/code&gt; と同じ札が出ます。まだ生まれていない武将や、亡くなった武将の名では何も出ません&lt;/li&gt;
 &lt;/ul&gt;</content>
 </entry>
 <entry>
