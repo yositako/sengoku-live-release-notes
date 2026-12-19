@@ -22,6 +22,8 @@
 &lt;li&gt;参加者の家の自立を、まん中の大きな札で&lt;/li&gt;
 &lt;li&gt;浪人と野伏が、近くの家に &lt;code&gt;!仕官&lt;/code&gt; で願い出られるように&lt;/li&gt;
 &lt;li&gt;天下統一の手前で「あと何家」の札、名の高い陪臣の当主には天下人からの直の取り立て&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!北条家&lt;/code&gt; や &lt;code&gt;!八鹿家&lt;/code&gt; のように家の名だけを打っても、&lt;code&gt;!情報&lt;/code&gt; の札が出るように&lt;/li&gt;
+&lt;li&gt;Discord の &lt;code&gt;/通知&lt;/code&gt; で、関わりの申し込みも知らせられるように&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;統一のあとの暮らし&lt;/h3&gt;
 &lt;ul&gt;
@@ -83,6 +85,17 @@
 &lt;h3&gt;直の取り立て&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;[新] 家を持つ参加者の主家が、さらに大きな家（天下人など）に従っている時、名の高い当主には、その大きな家から直臣への取り立ての話が来ることがあります。受けると隣の郡を2郡まで加増され、主家がその大きな家に替わります。水軍などの衆を抱える家も受けられます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;家の名だけで情報&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;!北条家&lt;/code&gt; のように、家の名か参加者の名だけを打つと、&lt;code&gt;!情報 北条家&lt;/code&gt; と同じ札が出ます。いまある家と、存命の参加者の名で使えます。&lt;code&gt;!情報&lt;/code&gt; と合わせて1分に1回です&lt;/li&gt;
+&lt;li&gt;[変] 天下の風向きの投票の間は、投票にかかっている家の名は今までどおり投票になります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Discord の関わりの知らせ&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;/通知 種類:関わり&lt;/code&gt; を入れると、果たし状・縁組・仕官などの申し込みが届いた時に、ボットとの1対1で知らせます。はじめは知らせません&lt;/li&gt;
+&lt;li&gt;[新] 答えは今までどおり、配信のコメント欄に &lt;code&gt;!承ける&lt;/code&gt; か &lt;code&gt;!断る&lt;/code&gt; と書きます。相手とのやりとりは配信の上でするので、知らせにボタンは付きません&lt;/li&gt;
+&lt;li&gt;[変] &lt;code&gt;/通知&lt;/code&gt; だけなら、今までどおり節目の知らせを切り替えます&lt;/li&gt;
 &lt;/ul&gt;</content>
 </entry>
 <entry>
