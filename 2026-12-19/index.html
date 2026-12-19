@@ -35,6 +35,9 @@
 <li><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け</code></a> が、年も回数も縛らずに使えるように。家系図に第N子の番号</li>
 <li><a class="cmd" href="../cmd/#!%E7%9C%9F%E7%94%B0%E4%BF%A1%E7%B6%B1"><code>!真田信綱</code></a> のように、武将の名だけでも <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> の札</li>
 <li><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫</code></a> で、孫にも名を付けられるように</li>
+<li>広い家が国ごとの軍勢で戦うように。年貢も近くの城で集めます</li>
+<li>国境のあちこちで刈田・焼き働きの小競り合いが起きるように</li>
+<li>家系図の孫を6人まで、<a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫</code></a> の番号付きで</li>
 </ul></div>
 <ul class="secs">
 <li><a href="#s2026-12-19-1">統一のあとの暮らし</a></li>
@@ -56,6 +59,8 @@
 <li><a href="#s2026-12-19-17">子の名付け</a></li>
 <li><a href="#s2026-12-19-18">武将の名だけで情報</a></li>
 <li><a href="#s2026-12-19-19">孫の名付け</a></li>
+<li><a href="#s2026-12-19-20">国の軍勢と年貢</a></li>
+<li><a href="#s2026-12-19-21">家系図の孫</a></li>
 </ul>
 <section id="s2026-12-19-1" data-cat="war">
 <h3>統一のあとの暮らし<a class="cat c-war" href="../c/war/">合戦と史実</a></h3>
@@ -183,6 +188,22 @@
 <li data-cat="life"><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫 子 名前</code></a> で、孫に名を付けられます。</span>子は第N子の番号か今の名で選び、その子のまだ名付けていないいちばん下の孫に付きます。例は <a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫 2 小梅</code></a> です</li>
 <li data-cat="life"><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫 子 孫 名前</code></a> なら、孫も選べます。</span>孫は <a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> の孫の並びの順の番号か、今の名で選びます</li>
 <li data-cat="life"><span class="tag t-new">新</span><span class="l1">子と同じく、年も回数も縛りません。</span>名を付けると歩みに残ります</li>
+</ul>
+</section>
+<section id="s2026-12-19-20" data-cat="war">
+<h3>国の軍勢と年貢<a class="cat c-war" href="../c/war/">合戦と史実</a></h3>
+<ul>
+<li data-cat="war"><span class="tag t-fix">直</span><span class="l1">広い家ほど遠い郡の年貢が届かず、蔵の兵糧が尽きて、出陣がほとんど止まっていたのを直しました。</span>年貢は、本拠のほか、自分の郡にある大きな城でも集めます</li>
+<li data-cat="war"><span class="tag t-new">新</span><span class="l1">家の兵を挙げての陣触れができない時は、攻め先に接する国の兵だけで出陣します（国の軍勢）。</span>軍勢はその国の兵の大きさで、兵糧も近くの城から運びます</li>
+<li data-cat="war"><span class="tag t-new">新</span>国の軍勢は当主ではなく、その国に縁のある重臣が率います</li>
+<li data-cat="war"><span class="tag t-chg">変</span><span class="l1">国の軍勢も出せない家は、国境に刈田・焼き働きの小勢を出します。</span>前線の国の多い家ほど、多くの小勢を同時に出します。小勢は郡を取らず、勝つと相手の蔵の米を奪います</li>
+<li data-cat="war"><span class="tag t-chg">変</span>「進行中の戦」の札で、国の軍勢には「備中の兵」のように国の名が、小勢には「小競り合い」と出ます</li>
+</ul>
+</section>
+<section id="s2026-12-19-21" data-cat="life">
+<h3>家系図の孫<a class="cat c-life" href="../c/life/">暮らしと人生</a></h3>
+<ul>
+<li data-cat="life"><span class="tag t-chg">変</span><span class="l1"><a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> に、子ごとに孫を6人まで出します。</span>孫の名の前の丸数字は、<a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫</code></a> の番号と同じです</li>
 </ul>
 </section>
 </article>
