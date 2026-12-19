@@ -26,6 +26,7 @@
 &lt;li&gt;Discord の &lt;code&gt;/通知&lt;/code&gt; で、関わりの申し込みも知らせられるように&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;!名付け&lt;/code&gt; が、年も回数も縛らずに使えるように。家系図に第N子の番号&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;!真田信綱&lt;/code&gt; のように、武将の名だけでも &lt;code&gt;!情報&lt;/code&gt; の札&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!名付け 孫&lt;/code&gt; で、孫にも名を付けられるように&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;統一のあとの暮らし&lt;/h3&gt;
 &lt;ul&gt;
@@ -110,6 +111,12 @@
 &lt;h3&gt;武将の名だけで情報&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;[新] &lt;code&gt;!真田信綱&lt;/code&gt; のように、いま世に出ている武将の名だけを打っても、&lt;code&gt;!情報&lt;/code&gt; と同じ札が出ます。まだ生まれていない武将や、亡くなった武将の名では何も出ません&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;孫の名付け&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;!名付け 孫 子 名前&lt;/code&gt; で、孫に名を付けられます。子は第N子の番号か今の名で選び、その子のまだ名付けていないいちばん下の孫に付きます。例は &lt;code&gt;!名付け 孫 2 小梅&lt;/code&gt; です&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!名付け 孫 子 孫 名前&lt;/code&gt; なら、孫も選べます。孫は &lt;code&gt;!家系図&lt;/code&gt; の孫の並びの順の番号か、今の名で選びます&lt;/li&gt;
+&lt;li&gt;[新] 子と同じく、年も回数も縛りません。名を付けると歩みに残ります&lt;/li&gt;
 &lt;/ul&gt;</content>
 </entry>
 <entry>
