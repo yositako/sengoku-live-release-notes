@@ -18,6 +18,8 @@
 &lt;li&gt;エンディングの歴史を短くし、十年の大業の欄を足しました&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;!人生録&lt;/code&gt; で、期ごとの自分の人生を振り返れるように&lt;/li&gt;
 &lt;li&gt;家系図に子と孫の名、流派の札に看板の芸&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!仕官&lt;/code&gt; などで、相手を姓つきの名前や家の名でも書けるように&lt;/li&gt;
+&lt;li&gt;参加者の家の自立を、まん中の大きな札で&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;統一のあとの暮らし&lt;/h3&gt;
 &lt;ul&gt;
@@ -50,6 +52,19 @@
 &lt;h3&gt;流派の看板の芸&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;[変] &lt;code&gt;!情報&lt;/code&gt; で流派を調べると、「看板の芸」の行に流派の武芸と、頭のその武芸の腕前が出ます。頭がほかの腕前のほうが上でも、何の流派かが分かります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;関わりの相手の書き方&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[直] &lt;code&gt;!仕官&lt;/code&gt;・&lt;code&gt;!果たし状&lt;/code&gt; などで、相手を姓つきの名前（八鹿蟹）で書くと見つからなかったのを直しました。「さん」を付けても見つかります&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!仕官&lt;/code&gt; と &lt;code&gt;!任官&lt;/code&gt; は、家の名（八鹿家）でその家の当主を指せます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;申し込みの札&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] 申し込みが来た札に、申し込んだ人の名声・仕える家・腕前が出ます。果たし状には、勝てそうかの見立ても出ます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;自立の札&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 参加者の家が自立した時と、城主が独立した時は、出世と同じ大きな札が画面のまん中に出ます。本拠の郡に赤い波紋が広がります&lt;/li&gt;
 &lt;/ul&gt;</content>
 </entry>
 <entry>
