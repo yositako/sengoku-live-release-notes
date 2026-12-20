@@ -30,6 +30,8 @@
 &lt;li&gt;1つの家が短いあいだに郡をまとめて取ると、画面に「勢い」の札&lt;/li&gt;
 &lt;li&gt;史実の人物の没年も、期ごとに運で決まるように&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;!移住&lt;/code&gt; で、同じ国の別の郡へも移れるように&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;!磨く&lt;/code&gt; で、縁片を使って家宝の格を上げられるように&lt;/li&gt;
+&lt;li&gt;女性も合戦で手柄を重ねると、称号「女武者」「巴の再来」と薙刀が贈られるように&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;家宝と装備&lt;/h3&gt;
 &lt;ul&gt;
@@ -135,6 +137,22 @@
 &lt;h3&gt;寺社の返礼&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;[新] 寄進を重ねた家への寺社の返礼に、大般若経の転読・湯立の神事・陣中での弔いなどを足しました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;家宝を磨く&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;!磨く 蔵の番号&lt;/code&gt; や &lt;code&gt;!磨く 装備 番号&lt;/code&gt; で、縁片を納めて家宝の格を1つ上げられます。並から良品へは縁片10、良品から名品へは40です。上げられるのは名品までで、大名物は史実の名物だけです&lt;/li&gt;
+&lt;li&gt;[新] ふつうの名の家宝は、磨くと格に合う名に変わります。&lt;code&gt;!銘&lt;/code&gt; で付けた名や、感状・名工の作・名物は名をそのまま残します&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!縁片&lt;/code&gt; で、貯まっている縁片の数と使い道を見られます。Discord でも &lt;code&gt;/磨く&lt;/code&gt; &lt;code&gt;/縁片&lt;/code&gt; が使えます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;女武者&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 女性が合戦で手柄を立てると、「薙刀を振るって敵を押し返す」や、城を守る側では「城門を守り抜く」の手柄も立つようになりました。女性は奥向を選ばなければ男性と同じ道を進み、武士にもなれます&lt;/li&gt;
+&lt;li&gt;[新] 女性が合戦の手柄を3度立てると称号「女武者」、10度立てると「巴の再来」が付き、どちらも薙刀が贈られます&lt;/li&gt;
+&lt;li&gt;[新] 女城主は籠城の城で自ら薙刀を取り、城門に迫る敵を押し返すことがあります。これも女武者の手柄に数えます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;コマンドの別名&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;!祈祷&lt;/code&gt; で &lt;code&gt;!祈願&lt;/code&gt; と、&lt;code&gt;!名前&lt;/code&gt; で &lt;code&gt;!名&lt;/code&gt; と同じことができます&lt;/li&gt;
 &lt;/ul&gt;</content>
 </entry>
 <entry>
