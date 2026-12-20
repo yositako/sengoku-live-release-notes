@@ -35,13 +35,13 @@
 <h2>コマンド一覧</h2>
 
 <div class="find"><input id="rq" type="search" placeholder="コマンドやことばで絞り込む（例：縁談、!情報）" aria-label="コマンド一覧を絞り込む"><p id="rfound" class="found" aria-live="polite"></p></div>
-<p class="intro">コマンドはコメント欄に書きます。時刻はすべて日本時間です。3時間ごとは0・3・6・9・12・15・18・21時、6時間ごとは0・6・12・18時で区切ります。</p>
+<p class="intro">コマンドはコメント欄に書きます。「!」の代わりに「/」で書いても動きます（<code>/家宝</code> など）。時刻はすべて日本時間です。3時間ごとは0・3・6・9・12・15・18・21時、6時間ごとは0・6・12・18時で区切ります。</p>
 <section id="scommands-1" data-cat="command">
 <h3>はじめる・見る</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 国名 郡名</code></a></th><td>その国に生まれます。国名と郡名は省けます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 播磨国美嚢郡</code></a> のようにつなげても書けます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 国名 郡名</code></a></th><td>その国に生まれます。国名と郡名は省けます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 真田</code></a> <a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 武田信玄</code></a> のように、仕えたい家や武将の名で書けば、その家の領地に生まれます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 播磨国美嚢郡</code></a> のようにつなげても書けます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 人物名の子</code></a></th><td>縁片を100使い、史実の人物の子として生まれます。親はいま生きていて、子をなせる年の人だけです。<code>の息子</code>・<code>の娘</code> とも書けます</td><td class="tw"><span class="wl">使える時</span>縁片が100ある時</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況</code></a></th><td>いまの身分・家族・主家や、来ている節目を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況 名前</code></a></th><td>ほかの参加者の様子を見ます。亡くなった人も見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
@@ -66,13 +66,13 @@
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a>・<code>!は</code>・<code>!に</code></th><td>節目で進む道を選びます。選ばなければ成り行きで、たいていは「い」になります</td><td class="tw"><span class="wl">使える時</span>節目が来てからおよそ4.8時間のうち</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 国名</code></a></th><td>ほかの国へ移ります</td><td class="tw"><span class="wl">使える時</span>6時間ごと</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 国名</code></a></th><td>ほかの国へ移ります。<a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 真田</code></a> のように、仕えたい家や武将の名でも書けます</td><td class="tw"><span class="wl">使える時</span>6時間ごと。家宝の旅を装備していれば3時間ごと</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a></th><td>主家や衆の戦に必ず加わるようにします。もう一度打つと止まります</td><td class="tw"><span class="wl">使える時</span>いつでも。15歳から</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%9D%B1"><code>!東</code></a>・<a class="cmd" href="../cmd/#!%E8%A5%BF"><code>!西</code></a></th><td>天下が東西に割れた時に、付く側を選びます。家の当主なら家ごと付きます。戦に出ない人や子どもは、付いた側を支えます</td><td class="tw"><span class="wl">使える時</span>割れてから決戦まで</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%B8%AD%E7%AB%8B"><code>!中立</code></a></th><td>東西どちらにも付かず、決戦に加わりません。家の当主なら家ごと兵を出さず、勝った側からとがめを受けることがあります</td><td class="tw"><span class="wl">使える時</span>割れてから決戦まで</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談</code></a></th><td>縁談を受けるか受けないかを切り替えます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><code>!祈願</code></th><td>2年ほど命を落としにくくなります</td><td class="tw"><span class="wl">使える時</span>6時間ごと</td></tr>
-<tr><th scope="row"><code>!ガチャ</code></th><td>おみくじを引きます</td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E3%82%AC%E3%83%81%E3%83%A3"><code>!ガチャ</code></a></th><td>おみくじを引きます</td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動</code></a></th><td>身分に合った良い出来事が1つ起きます</td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 腕前の名</code></a></th><td>資金10で、まだ持っていない腕前を始めます。腕前は、武芸・茶の湯・軍学・連歌・馬術・鷹狩り・医術・目利き・水練・築城・書・算用・能・囲碁・包丁・南蛮学です</td><td class="tw"><span class="wl">使える時</span>1日1回、0時に戻る。8歳から</td></tr>
 </tbody>
