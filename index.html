@@ -27,7 +27,7 @@
 <h2 class="month" data-month="2026-12">2026年12月</h2>
 <article id="d2026-12-20" data-month="2026-12">
 <details open>
-<summary><h2><a href="2026-12-20/">2026年12月20日（日）</a></h2><span class="n">32 項目</span></summary>
+<summary><h2><a href="2026-12-20/">2026年12月20日（日）</a></h2><span class="n">39 項目</span></summary>
 <div class="picks"><p class="ph">きょうの目玉</p>
 <ul>
 <li>身に付ける枠を「装備」、品を「家宝」と呼ぶように。<a class="cmd" href="cmd/#!%E5%AE%B6%E5%AE%9D"><code>!家宝</code></a> もこれまでどおり使えます</li>
@@ -42,7 +42,9 @@
 <li>家宝に、子宝・目利き・忠義・旅の4つの効き目</li>
 <li>大名物を手に入れると、画面の真ん中に大きく出るように</li>
 <li>新しい期の始まりに、前の期の天下人と名を上げた参加者を</li>
-<li>史実の人物の器が、期ごとに少し揺らぐように</li>
+<li>史実の人物の器が、期ごとにまったくの運で決まるように。第2期の途中から</li>
+<li>国衆の武将は、自分の郡の主に仕えるように</li>
+<li>1つの家が短いあいだに郡をまとめて取ると、画面に「勢い」の札</li>
 </ul></div>
 <ul class="secs">
 <li><a href="#s2026-12-20-1">家宝と装備</a></li>
@@ -60,6 +62,9 @@
 <li><a href="#s2026-12-20-13">天寿</a></li>
 <li><a href="#s2026-12-20-14">史実の人物の器</a></li>
 <li><a href="#s2026-12-20-15">国衆の寝返り</a></li>
+<li><a href="#s2026-12-20-16">国衆の武将の主</a></li>
+<li><a href="#s2026-12-20-17">勢い</a></li>
+<li><a href="#s2026-12-20-18">細かな直し</a></li>
 </ul>
 <section id="s2026-12-20-1" data-cat="life">
 <h3>家宝と装備<a class="cat c-life" href="c/life/">暮らしと人生</a></h3>
@@ -157,7 +162,7 @@
 <section id="s2026-12-20-14" data-cat="war">
 <h3>史実の人物の器<a class="cat c-war" href="c/war/">合戦と史実</a></h3>
 <ul>
-<li data-cat="war"><span class="tag t-new">新</span><span class="l1">史実の人物の器が、期ごとに上下します。</span>同じ人物でも、期によって強かったり弱かったりします。第3期から始まります</li>
+<li data-cat="war"><span class="tag t-chg">変</span><span class="l1">史実の人物の器は史実によらず、期ごとにまったくの運で決まるようにしました。</span>織田信長が凡将になることも、名の知られていない国衆が名将になることもあります。第2期の途中から始まり、いま家を率いている史実の人物の器も決め直しました</li>
 <li data-cat="war"><span class="tag t-chg">変</span><span class="l1">合戦の勝ち負けは、兵や器にどれだけ差があっても、ひっくり返る見込みが少し残るようにしました。</span>惣国の合戦も同じです</li>
 </ul>
 </section>
@@ -166,6 +171,28 @@
 <ul>
 <li data-cat="war"><span class="tag t-fix">直</span><span class="l1">国衆や従う家が寝返る相手を、地図で境を接する郡の家に限りました。</span>海の向こうの家や、地図では接していない家へは寝返りません</li>
 <li data-cat="war"><span class="tag t-fix">直</span>第2期で、播磨加西郡の九会氏が地図では接していない細川家へ寝返っていたのを、赤松家へ戻しました</li>
+</ul>
+</section>
+<section id="s2026-12-20-16" data-cat="war">
+<h3>国衆の武将の主<a class="cat c-war" href="c/war/">合戦と史実</a></h3>
+<ul>
+<li data-cat="war"><span class="tag t-fix">直</span><span class="l1">郡を持つ国衆の武将は、その郡の主に仕えるようにしました。</span>遠くの家が主家を滅ぼしても、その家へは移りません。第2期で六角家に仕えていた信濃の真田幸綱は、村上家に戻りました</li>
+<li data-cat="war"><span class="tag t-fix">直</span>史実で仕えた家と名字が同じ家がいくつもある時は、本拠にいちばん近い家に仕えるようにしました</li>
+<li data-cat="war"><span class="tag t-fix">直</span><a class="cmd" href="cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> で武将を見た時、仕えている家があるのに「仕える家はない」と出ていたのを直しました</li>
+</ul>
+</section>
+<section id="s2026-12-20-17" data-cat="screen">
+<h3>勢い<a class="cat c-screen" href="c/screen/">画面と配信</a></h3>
+<ul>
+<li data-cat="screen"><span class="tag t-new">新</span><span class="l1">1つの家が2か月のうちに3郡以上を取ると、画面の真ん中に「勢い」の札を出します。</span>どの家から何郡を取ったかと、合戦か寝返りかを書き、取った郡の地図に波紋を出します。同じ家は1年に1度までです</li>
+</ul>
+</section>
+<section id="s2026-12-20-18" data-cat="screen">
+<h3>細かな直し<a class="cat c-screen" href="c/screen/">画面と配信</a></h3>
+<ul>
+<li data-cat="screen"><span class="tag t-fix">直</span>配信が YouTube との接続を切られた時、つなぎ直すまでの待ちを短くしました</li>
+<li data-cat="screen"><span class="tag t-fix">直</span>期の始まりの幕を出す前に配信の画面を読み直すと、幕が出ないことがあったのを直しました</li>
+<li data-cat="screen"><span class="tag t-fix">直</span>農民が旅の家宝で段を保ったまま移住した時に、「田畑を失いました」と出ていたのを直しました</li>
 </ul>
 </section>
 </details>
