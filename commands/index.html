@@ -35,7 +35,7 @@
 <h2>コマンド一覧</h2>
 
 <div class="find"><input id="rq" type="search" placeholder="コマンドやことばで絞り込む（例：縁談、!情報）" aria-label="コマンド一覧を絞り込む"><p id="rfound" class="found" aria-live="polite"></p></div>
-<p class="intro">コマンドはコメント欄に書きます。「!」の代わりに「/」で書いても動きます（<code>/家宝</code> など）。時刻はすべて日本時間です。3時間ごとは0・3・6・9・12・15・18・21時、6時間ごとは0・6・12・18時で区切ります。</p>
+<p class="intro">コマンドはコメント欄に書きます。「!」の代わりに「/」で書いても動きます（<code>/家宝</code> など）。「!」のあとに空白が入っても、見るだけのものや元に戻せるものは動きます（<code>! 縁談</code> など）。時刻はすべて日本時間です。3時間ごとは0・3・6・9・12・15・18・21時、6時間ごとは0・6・12・18時で区切ります。</p>
 <section id="scommands-1" data-cat="command">
 <h3>はじめる・見る</h3>
 <table class="cmds">
@@ -73,11 +73,11 @@
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%9D%B1"><code>!東</code></a>・<a class="cmd" href="../cmd/#!%E8%A5%BF"><code>!西</code></a></th><td>天下が東西に割れた時に、付く側を選びます。家の当主なら家ごと付きます。戦に出ない人や子どもは、付いた側を支えます</td><td class="tw"><span class="wl">使える時</span>割れてから決戦まで</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%B8%AD%E7%AB%8B"><code>!中立</code></a></th><td>東西どちらにも付かず、決戦に加わりません。家の当主なら家ごと兵を出さず、勝った側からとがめを受けることがあります</td><td class="tw"><span class="wl">使える時</span>割れてから決戦まで</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%AC%A8"><code>!鬨</code></a></th><td>天下分け目の決戦のさなかに、付いた側の陣で鬨の声を上げ、その側の勢いを少し上げます。効き目は人数でなく、味方のうち声を上げた人の割合で決まり、押されている側の声はよく効きます。<code>!とき</code>・<code>!鬨の声</code>・<code>!えいえいおう</code> とも書けます</td><td class="tw"><span class="wl">使える時</span>決戦の布陣から決着の前まで、刻ごとに1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談</code></a></th><td>縁談を受けるか受けないかを切り替えます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談</code></a></th><td>縁談を受けるか受けないかを切り替えます。<a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談 受ける</code></a>・<a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談 受けない</code></a> と書けば、いまがどちらでもその形になります。受けないにすると、来ている縁談は断ります</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A5%88%E9%A1%98"><code>!祈願</code></a></th><td>2年ほど命を落としにくくなります</td><td class="tw"><span class="wl">使える時</span>6時間ごと</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E3%82%AC%E3%83%81%E3%83%A3"><code>!ガチャ</code></a></th><td>おみくじを引きます</td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動</code></a></th><td>身分に合った良い出来事が1つ起きます。元服前は <a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動 遊び</code></a>・<a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動 学び</code></a>・<a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動 手伝い</code></a> で過ごし方を選べます</td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 腕前の名</code></a></th><td>資金10で、まだ持っていない腕前を始めます。腕前は、武芸・茶の湯・軍学・連歌・馬術・鷹狩り・医術・目利き・水練・築城・書・算用・能・囲碁・包丁・南蛮学です</td><td class="tw"><span class="wl">使える時</span>1日1回、0時に戻る。8歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 腕前の名</code></a></th><td>資金10で、まだ持っていない腕前を始めます。足りない時は、師の手伝いをしながら半年ほど（1時間あまり）で習えます。習っている途中で資金が10たまったら、もう一度打つとすぐ身に付きます。腕前は、武芸・茶の湯・軍学・連歌・馬術・鷹狩り・医術・目利き・水練・築城・書・算用・能・囲碁・包丁・南蛮学です</td><td class="tw"><span class="wl">使える時</span>1日1回、0時に戻る。8歳から</td></tr>
 </tbody>
 </table>
 </section>
