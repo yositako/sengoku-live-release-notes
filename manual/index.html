@@ -42,6 +42,7 @@
 <ul>
 <li data-cat="screen"><span class="l1">期は、1534年、河越夜戦の前の1546年4月、桶狭間の戦いの前の1560年4月のどれかから始まり、天下泰平で終わります。</span>どの年から始まるかは期ごとに決まります。現実の時間でおよそ1週間です</li>
 <li data-cat="screen"><span class="l1">歴史は毎回変わります。</span>史実の出来事も、起きる世と起きない世があります</li>
+<li data-cat="screen"><span class="l1">史実の割合が100で始まった期では、史実の人物は、史実で亡くなった年まで生きます。</span>ただし、史実の出来事では、それより前に命を落とすことがあります</li>
 <li data-cat="screen">天下がまとまらないまま1600年を過ぎると、決着に向かう流れに入ります</li>
 <li data-cat="screen"><span class="l1">期が終わるとエンディングが流れ、次の期が始まります。</span>次の期までの残り時間は、画面の右上に秒まで出ます。そのあいだに <a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生</code></a> と打つと、次の期の始まりに生まれるよう頼めます</li>
 </ul>
@@ -49,7 +50,7 @@
 <section id="smanual-2" data-cat="life">
 <h3>生まれてから</h3>
 <ul>
-<li data-cat="life"><span class="l1"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生</code></a> で生まれます。</span>国と郡を付けると、そこで生まれます。縁片が20あれば、<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 年かさ</code></a> で10歳ほどの子から始めることもできます（期が始まって8年たってから）。生まれると、地図が生まれた郡へ寄ります</li>
+<li data-cat="life"><span class="l1"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生</code></a> で生まれます。</span>国と郡を付けると、そこで生まれます。縁片が20あれば、<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 年かさ</code></a> で14歳から始めることもできます。生まれると、地図が生まれた郡へ寄ります</li>
 <li data-cat="life">15歳から2年のあいだに、これからの身分を選ぶ節目が来ます</li>
 <li data-cat="life"><span class="l1">そのあとも人生は成り行きで進みます。</span>自分の様子は <a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況</code></a> で見られます</li>
 <li data-cat="life"><span class="l1">亡くなったら、<a class="cmd" href="../cmd/#!%E7%B6%99%E3%81%90"><code>!継ぐ</code></a> で子として続けられます。</span>子が2人以上いる時は、<a class="cmd" href="../cmd/#!%E7%B6%99%E3%81%90"><code>!継ぐ 2</code></a> のように番号か名前で選べます。子がいなければ、弟や甥、弟子などとして続けられることがあります。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生</code></a> で生まれ直すこともできます</li>
@@ -99,6 +100,8 @@
 <ul>
 <li data-cat="war"><span class="l1">はじめは多くの家が並び立つ乱世です。</span>強い家には包囲網ができ、京を目指す家も出ます</li>
 <li data-cat="war">1580年代の半ばごろから、天下の大きな家が惣無事を命じ、まわりの家が従い始めます</li>
+<li data-cat="war">天下に近づいた大きな家が、当主を襲われて割れることがあります（天下の大分裂）</li>
+<li data-cat="war">天下の7割を持つ家は、従わない家の残る地方へ大軍を送ります（九州征伐など）</li>
 <li data-cat="war"><span class="l1">天下がまとまると、天下人の治世に騒動が続き、やがて天下が東西に割れます（天下分け目）。</span>割れたら、<a class="cmd" href="../cmd/#!%E6%9D%B1"><code>!東</code></a>・<a class="cmd" href="../cmd/#!%E8%A5%BF"><code>!西</code></a> で付く側を、<a class="cmd" href="../cmd/#!%E4%B8%AD%E7%AB%8B"><code>!中立</code></a> でどちらにも付かないことを選べます。子どもや戦に出ない人は、決戦の最中でも支える側を選べます</li>
 <li data-cat="war">天下分け目が決着すると、天下泰平です</li>
 </ul>
@@ -109,8 +112,8 @@
 <li data-cat="life"><span class="l1">家宝は人物ではなくプレイヤーが持つ品です。</span>次の期にも持ち越せます</li>
 <li data-cat="life"><span class="l1">ガチャや戦の手柄などで手に入ります。</span><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備 番号</code></a> で装備すると、品ごとの効き目があります。装備は5つ、蔵は15まで入ります</li>
 <li data-cat="life">装備している家宝には、合戦の手柄が来歴として刻まれます</li>
-<li data-cat="life"><span class="l1">蔵があふれると、守の印の無い古い家宝から寺に納められ、<a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄</code></a> と同じ数の縁片になります。</span>残したい家宝には <a class="cmd" href="../cmd/#!%E5%AE%88"><code>!守</code></a> で印を付けます</li>
-<li data-cat="life"><span class="l1">要らない家宝は <a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄</code></a> で寺に納めると、縁片が貯まります（並1・良品2・名品5・大名物20）。</span>縁片が100貯まると、<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 人物名の子</code></a> で史実の人物の子として、親と同じ身分の家に生まれられます。その人物が当主なら、ほかの子と家督を争います</li>
+<li data-cat="life"><span class="l1">蔵があふれると、守の印の無い古い家宝から寺に納められ、<a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄</code></a> と同じ数の縁片になります。</span>大名物は、ほかに納める品があるうちは残ります。残したい家宝には <a class="cmd" href="../cmd/#!%E5%AE%88"><code>!守</code></a> で印を付けます</li>
+<li data-cat="life"><span class="l1">要らない家宝は <a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄</code></a> で寺に納めると、縁片が貯まります（並1・良品2・名品5・大名物20）。</span>縁片が100貯まると、<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 人物名の子</code></a> で史実の人物の子として、親の身分や仕事に合う家に生まれられます。その人物が当主なら、ほかの子と家督を争います</li>
 <li data-cat="life"><span class="l1"><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備</code></a>・<a class="cmd" href="../cmd/#!%E5%AE%B6%E5%AE%9D"><code>!家宝</code></a>・<a class="cmd" href="../cmd/#!%E8%94%B5"><code>!蔵</code></a> で持ち物を見られ、<a class="cmd" href="../cmd/#!%E9%8A%98"><code>!銘</code></a> で名を付けられます。</span>並か良品は、<a class="cmd" href="../cmd/#!%E8%B4%88%E3%82%8B"><code>!贈る</code></a> でほかの参加者に贈れます</li>
 </ul>
 </section>
