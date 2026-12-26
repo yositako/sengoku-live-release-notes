@@ -109,7 +109,7 @@
 &lt;ul&gt;
 &lt;li&gt;[変] 果たし状、縁組、仕官、贈り物、盟約などの申し込みが、節目として届くようになりました。&lt;code&gt;!い&lt;/code&gt; で承け、&lt;code&gt;!ろ&lt;/code&gt; で断ります。&lt;code&gt;!承ける&lt;/code&gt;・&lt;code&gt;!断る&lt;/code&gt; も、これまでどおり使えます&lt;/li&gt;
 &lt;li&gt;[変] 答えを待つ時間を、およそ4分から12分に延ばしました。答えのないまま流れた時は、申し込んだ人にも知らせます&lt;/li&gt;
-&lt;li&gt;[変] Discord の &lt;code&gt;/通知&lt;/code&gt; を入れている人には、申し込みもボタン付きで届きます&lt;/li&gt;
+&lt;li&gt;[変] Discord の申し込みの知らせは、&lt;code&gt;/通知 種類:関わり&lt;/code&gt; を入れた人にだけ届くようになりました。&lt;code&gt;/通知&lt;/code&gt; だけの人には、節目と最期の知らせが届きます&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;兄弟姉妹の契り&lt;/h3&gt;
 &lt;ul&gt;
