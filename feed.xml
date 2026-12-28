@@ -4,8 +4,45 @@
 <link href="https://yositako.github.io/sengoku-live-release-notes/"/>
 <link rel="self" href="https://yositako.github.io/sengoku-live-release-notes/feed.xml"/>
 <id>https://yositako.github.io/sengoku-live-release-notes/</id>
-<updated>2026-12-27T12:00:00+09:00</updated>
+<updated>2026-12-28T12:00:00+09:00</updated>
 <author><name>みんなで見守る戦国時代　手引きと更新履歴</name></author>
+<entry>
+<title>2026年12月28日（月）の更新</title>
+<link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-28/"/>
+<id>https://yositako.github.io/sengoku-live-release-notes/2026-12-28/</id>
+<updated>2026-12-28T12:00:00+09:00</updated>
+<content type="html">&lt;p&gt;きょうの目玉&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;天下がまとまらない時に決着へ向かい始めるのが、期の始まりから60年後に&lt;/li&gt;
+&lt;li&gt;盆の灯籠を流した人みんなに、次の盆まで運が付くように&lt;/li&gt;
+&lt;li&gt;桶狭間や川中島など、11の合戦での働きに18個の称号を追加&lt;/li&gt;
+&lt;li&gt;従う家と国衆の忠誠が、上がる機会を追加&lt;/li&gt;
+&lt;li&gt;決戦の布陣図に、矢と煙と槍を追加&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;期の長さ&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] 天下がまとまらない時に決着へ向かい始める年が、期の始まりから60年後になりました。1600年より早くはなりません&lt;/li&gt;
+&lt;li&gt;[変] いまの第3期は1560年に始まったので、決着へ向かい始めるのは1620年です。前は1600年でした。それでも天下がまとまらなければ、1631年に東西に分かれて決戦をします&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;盆の灯籠&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 盆に &lt;code&gt;!灯籠&lt;/code&gt; で灯籠を流すと、運が付くようになりました。灯籠が1つ流れるたびに、武運や縁などの運のどれか1つが1%上がります&lt;/li&gt;
+&lt;li&gt;[新] 運は、その盆に灯籠を流した人みんなに、全員の分が付きます。5人が流せば5つ分です。次の盆の始まりまで続きます&lt;/li&gt;
+&lt;li&gt;流せるのは、ゲーム内の7月13日から16日までに1人1度です。まだ生まれていない人も流せます。同じ運は、家宝の分と合わせて20%までです&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;合戦の称号&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 桶狭間、川中島、厳島、長篠、賤ヶ岳、長久手など、11の合戦での働きに、18個の称号を付けました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;従う家と国衆&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] 従う家と国衆の忠誠が、次の時に上がるようになりました。従う家が郡を増やしてもらった時、主家が近くで大きな戦に勝った時、攻められた郡を主家が兵を出して守りきった時です&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;決戦の布陣図&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 天下分け目の決戦の布陣図で、押している側から矢や鉄砲の煙、槍の列が出ます&lt;/li&gt;
+&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>2026年12月27日（日）の更新</title>
 <link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-27/"/>
