@@ -4,8 +4,60 @@
 <link href="https://yositako.github.io/sengoku-live-release-notes/"/>
 <link rel="self" href="https://yositako.github.io/sengoku-live-release-notes/feed.xml"/>
 <id>https://yositako.github.io/sengoku-live-release-notes/</id>
-<updated>2026-12-28T12:00:00+09:00</updated>
+<updated>2026-12-29T12:00:00+09:00</updated>
 <author><name>みんなで見守る戦国時代　手引きと更新履歴</name></author>
+<entry>
+<title>2026年12月29日（火）の更新</title>
+<link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-29/"/>
+<id>https://yositako.github.io/sengoku-live-release-notes/2026-12-29/</id>
+<updated>2026-12-29T12:00:00+09:00</updated>
+<content type="html">&lt;p&gt;きょうの目玉&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;家の当主が使える &lt;code&gt;!独立&lt;/code&gt; と &lt;code&gt;!寝返り 家の名&lt;/code&gt; を追加&lt;/li&gt;
+&lt;li&gt;独立や寝返りを十年がかりで支度できるように&lt;/li&gt;
+&lt;li&gt;子や孫、兄弟がそれぞれの道で身を立てるように&lt;/li&gt;
+&lt;li&gt;感状をもらえるのは一生に一度きりに&lt;/li&gt;
+&lt;li&gt;家宝に付く小さな効き目が2%からに&lt;/li&gt;
+&lt;li&gt;三好家の家中の争いに、外の家や国衆の動きを追加&lt;/li&gt;
+&lt;li&gt;1599年の「庄内の乱」を追加&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;主家を離れる&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 主家に従う家の当主は、&lt;code&gt;!独立&lt;/code&gt; で主家に背いて自分の国を立てられます。主家はすぐに兵を向けてきます&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!寝返り 毛利家&lt;/code&gt; のように書くと、主家を離れて、境を接する家に付けます。&lt;code&gt;!寝返り&lt;/code&gt; だけなら、移れる家が出ます&lt;/li&gt;
+&lt;li&gt;どちらも、先に両家の石高などを並べた節目が届きます。答えなければ思いとどまります&lt;/li&gt;
+&lt;li&gt;使えるのは15歳からです。当主になって1年のうちと、前に背いてから5年のうちは使えません。何度も主を替えると、迎えてくれる家が減ります&lt;/li&gt;
+&lt;li&gt;[変] あなたの家が、知らないうちに主家へ背くことはなくなりました。代わりに「背く好機」の節目が届き、背くかどうかを自分で選べます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;十年がかりの企て&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 独立や寝返りの節目で「十年がかりで支度する」を選ぶと、時間をかけて支度できます。ゲーム内のほぼ2年ごとに、味方に誘う家、後ろ盾、支度の中身などを選ぶ節目が届きます&lt;/li&gt;
+&lt;li&gt;[新] 支度が整うと、主家が戦に出ている時や当主が替わった時などに、兵を挙げるかを尋ねる節目が届きます&lt;/li&gt;
+&lt;li&gt;支度のさなかに、主家に気づかれることもあります。進み具合は &lt;code&gt;!状況&lt;/code&gt; で見られます。やめる時は、もう一度 &lt;code&gt;!独立&lt;/code&gt; か &lt;code&gt;!寝返り&lt;/code&gt; を打ちます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;身内の歩み&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] あなたの子や孫、兄弟が、15歳になると自分の道に進むようになりました。武家に仕える、商家へ奉公に出る、寺に入るなど、道は家業や気質で変わります。跡継ぎは、あなたと同じ道に進みます&lt;/li&gt;
+&lt;li&gt;[新] 身内は年を重ねて出世し、郡を与えられて家を立てることもあります。主家が滅んで浪人になったり、戦で亡くなったりもします&lt;/li&gt;
+&lt;li&gt;[新] 浪人になった身内に頼られた時や、戦で身内と敵味方に分かれた時に、節目が届くことがあります&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!状況 子の次郎&lt;/code&gt;・&lt;code&gt;!状況 弟の三郎&lt;/code&gt; のように打つと、身内のいまを見られます。&lt;code&gt;!家系図&lt;/code&gt; にも、子や孫の身分が出ます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;感状&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] 当主の参加者が &lt;code&gt;!褒美 名前 感状&lt;/code&gt; で与える感状は、受け取る人の一生に一度きりになりました。刀は、これまでどおり何度でも与えられます&lt;/li&gt;
+&lt;li&gt;[変] 合戦の手柄でもらえる感状も、一生に1枚になりました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;家宝の効き目&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] これから手に入る家宝は、いちばん大きい効き目のほかに付く効き目も、2%以上になりました。前は1%のことがほとんどでした。効き目の合計は変わりません&lt;/li&gt;
+&lt;li&gt;いま持っている家宝の効き目は、そのままです。磨いて格を上げると、1%の効き目から先に上がります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;三好家と島津家&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 三好家の家中が二つに割れて争う間、織田家・畠山家・六角家がどちらかに加勢したり、境の国衆の心が三好家から離れたりします。地図では、三好家の名の下に「家中の争い」と出ます。いまの第3期では争いがもう済んでいるので、見られるのは次の期からです&lt;/li&gt;
+&lt;li&gt;[新] 1599年に「庄内の乱」が起きることがあります。島津忠恒が重臣の伊集院忠棟を斬り、子の忠真が都城に立て籠もります。3人が島津家にそろい、島津家が都城を治めている世だけの出来事です&lt;/li&gt;
+&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>2026年12月28日（月）の更新</title>
 <link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-28/"/>
