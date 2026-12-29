@@ -4,8 +4,89 @@
 <link href="https://yositako.github.io/sengoku-live-release-notes/"/>
 <link rel="self" href="https://yositako.github.io/sengoku-live-release-notes/feed.xml"/>
 <id>https://yositako.github.io/sengoku-live-release-notes/</id>
-<updated>2026-12-29T12:00:00+09:00</updated>
+<updated>2026-12-30T12:00:00+09:00</updated>
 <author><name>みんなで見守る戦国時代　手引きと更新履歴</name></author>
+<entry>
+<title>2026年12月30日（水）の更新</title>
+<link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-30/"/>
+<id>https://yositako.github.io/sengoku-live-release-notes/2026-12-30/</id>
+<updated>2026-12-30T12:00:00+09:00</updated>
+<content type="html">&lt;p&gt;きょうの目玉&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;家の当主が、&lt;code&gt;!方針&lt;/code&gt; で一年の狙いを決められるように&lt;/li&gt;
+&lt;li&gt;家の当主が、&lt;code&gt;!外交 家の名&lt;/code&gt; でよその家に使いを出せるように&lt;/li&gt;
+&lt;li&gt;家の当主が、&lt;code&gt;!出陣&lt;/code&gt; でいま兵を出す先を選べるように&lt;/li&gt;
+&lt;li&gt;衆の長が、支える家や雇われる先、争う衆を選べるように&lt;/li&gt;
+&lt;li&gt;主家に従う国衆が、功を重ねて国持ちの大名まで取り立てられるように&lt;/li&gt;
+&lt;li&gt;武士が、大きな手柄で年を待たずに取り立てられるように&lt;/li&gt;
+&lt;li&gt;家どうしに、昵懇から不倶戴天までの仲が付くように&lt;/li&gt;
+&lt;li&gt;次の第4期は、1495年9月、伊勢宗瑞（のちの北条早雲）の小田原攻めから&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;家の一年の狙いを決める&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] ほかの家に従っていない家の当主は、&lt;code&gt;!方針&lt;/code&gt; で、一年のあいだ狙う所を決められます。&lt;code&gt;!方針 小田原&lt;/code&gt;・&lt;code&gt;!方針 相模&lt;/code&gt;・&lt;code&gt;!方針 北条&lt;/code&gt; のように、城や郡、国、家の名で書けます&lt;/li&gt;
+&lt;li&gt;狙いは3つまで並べられます。遠い所を書くと、続く道の郡から順に攻めます&lt;/li&gt;
+&lt;li&gt;[新] 攻めずに内を固めることも、&lt;code&gt;!方針 守り 城の名&lt;/code&gt; で守る城を選ぶこともできます&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!方針 衆の名&lt;/code&gt; で、海賊衆や寺などに従うよう求められます。断られたら、攻めるか引くかを選びます&lt;/li&gt;
+&lt;li&gt;打たなければ、今までどおり家中の評定で決まります。変えられるのはゲーム内の1年に1度ですが、大敗した時や攻め込まれた時は、すぐに変えられます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;いま兵を出す&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] ほかの家に従っていない家の当主が &lt;code&gt;!出陣&lt;/code&gt; と打つと、いま兵を出せる郡が並ぶようになりました。&lt;code&gt;!出陣 小田原&lt;/code&gt; のように、名でも選べます&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!出陣 守り&lt;/code&gt; で兵を国に留め、&lt;code&gt;!出陣 退く&lt;/code&gt; で出ている兵を戻せます&lt;/li&gt;
+&lt;li&gt;攻め先を決められるのは6時間ごとです。守りと、兵を戻すのは、いつでも選べます&lt;/li&gt;
+&lt;li&gt;ほかの人の &lt;code&gt;!出陣&lt;/code&gt; は今までどおり、主家や衆の戦に加わる働きです&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;よその家に使いを出す&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;!外交 家の名&lt;/code&gt; で、同盟、和睦、縁組、援軍、手切れなどを申し入れられます。相手の当主が参加者でなくても使えます&lt;/li&gt;
+&lt;li&gt;並ぶのは、その時に成り立つ話だけです。相手が受けるかは、家の大きさや仲、ともに当たる敵がいるかで決まり、断られた時はわけが出ます&lt;/li&gt;
+&lt;li&gt;使いを出せるのは6時間ごとです&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;主家に従う家と国衆&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 主家のために働くと「功」が貯まり、感状、郡の加増、まわりの国衆を預かる寄騎、国持ちの大名の順に、取り立ての節目が届きます。いまの功は &lt;code&gt;!状況&lt;/code&gt; で見られます&lt;/li&gt;
+&lt;li&gt;功は戦の働き、軍役や普請役、兵糧の加勢のほか、長く仕えることでも貯まります。主家が替わると、はじめからになります&lt;/li&gt;
+&lt;li&gt;[新] 従う家の当主と、郡を預かる国衆は、&lt;code&gt;!方針 小田原&lt;/code&gt; のように狙う所を添えると、主家へ進言できます。&lt;code&gt;!方針&lt;/code&gt; だけなら、一年の力の入れ所を選べます&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!外交&lt;/code&gt; で、囲まれた城への加勢などを主家に願えます。&lt;code&gt;!外交 家の名&lt;/code&gt; なら、その家との和睦や同盟の仲立ちを願えます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;衆の長の道&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 海賊衆や忍びの里、傭兵衆、商家、寺社、道場などの長は、&lt;code&gt;!方針&lt;/code&gt; で支える家を選べます。どの家にも付かずに行くこともできます&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!方針 稼ぐ&lt;/code&gt; のような力の入れ所や、&lt;code&gt;!方針 根来衆&lt;/code&gt; のように争う衆、手を組む衆も選べます&lt;/li&gt;
+&lt;li&gt;[新] 海賊衆、忍びの里、傭兵衆の長には、近くで戦が起きると、攻める側と守る側から雇いの話が届きます。受けると、一年のあいだ力を貸します&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!外交 家の名&lt;/code&gt; で、衆から家へ売り込めます。寺社なら、和睦の仲立ちもできます&lt;/li&gt;
+&lt;li&gt;長く支えた家からは特別な許しを受けられます。支えた家が負けると、勝った家が攻めて来ることもあります&lt;/li&gt;
+&lt;li&gt;主家が決まっている衆など、付く家を替えられない衆もあります&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;家どうしの仲&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 家と家のあいだに、昵懇、誼あり、並、不和、仇敵、不倶戴天の6段の仲が付きます。&lt;code&gt;!情報 家の名&lt;/code&gt; に、仲のよい家と悪い家が、わけと一緒に出ます&lt;/li&gt;
+&lt;li&gt;援軍や縁組、長く続いた盟で仲はよくなり、和睦を破ったり当主を討ったりすると悪くなります&lt;/li&gt;
+&lt;li&gt;仲のよい家とは話がまとまりやすく、不倶戴天の家とは和睦できません。代替わりや仲立ち、当主どうしの起請文などで、恨みが解けることもあります&lt;/li&gt;
+&lt;li&gt;[変] 同盟が理由もなく切れることがなくなりました。行き来が絶えたり、境目でもめたりして仲が冷えた時に切れ、そのわけが記録に出ます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;武士の抜擢&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 名のある敵将を討つ、城攻めで手柄を立てて城が落ちる、負け戦で殿を務める、主君を守るといった大きな手柄で、年を待たずに1段上がれるようになりました。名声が次の段に足りている時に起きます&lt;/li&gt;
+&lt;li&gt;[新] &lt;code&gt;!道&lt;/code&gt; に、次の段までの見通しが出ます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;新しい称号&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] 当主の方針と外交、衆の長、国衆の功、家どうしの仲、抜擢に、合わせて12の称号を加えました。&lt;code&gt;!称号 名前&lt;/code&gt; で、手に入れ方を見られます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;第4期は1495年9月から&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[変] 次の第4期は1495年9月から始まります。伊勢宗瑞（のちの北条早雲）が小田原城を攻め取る、戦国のはじめのころです&lt;/li&gt;
+&lt;li&gt;[新] 鉄砲や南蛮の品がまだ無いころなので、日々の出来事や &lt;code&gt;!道&lt;/code&gt; にも出ないようにしました&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;直したところ&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[直] 家が滅んだあとも、降伏するかを尋ねる節目が残っていたのを直しました&lt;/li&gt;
+&lt;li&gt;[直] 国衆の蜂起が独り立ちで終わる時に、世が止まることがあったのを直しました&lt;/li&gt;
+&lt;li&gt;[直] 海の向こうにいる人に、国元の家の評定が届いていたのを直しました&lt;/li&gt;
+&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>2026年12月29日（火）の更新</title>
 <link href="https://yositako.github.io/sengoku-live-release-notes/2026-12-29/"/>
@@ -252,7 +333,7 @@
 &lt;/ul&gt;
 &lt;h3&gt;直轄地の上限（第4期から）&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;[新] 大名が直に治める郡の数に、年代で増える上限が付きます。第4期が始まる1534年は5郡です。上限を越えた郡は、従う家や功のある家臣、土地の国衆に任せます&lt;/li&gt;
+&lt;li&gt;[新] 大名が直に治める郡の数に、年代で増える上限が付きます。第4期が始まる1495年は4郡です。上限を越えた郡は、従う家や功のある家臣、土地の国衆に任せます&lt;/li&gt;
 &lt;li&gt;[変] 従う家や国衆に任せた郡からは、忠誠が低いほど、出てくる兵が少なくなります。1590年に近づくほど、任せた郡からも多くの兵が出るようになります&lt;/li&gt;
 &lt;li&gt;[新] &lt;code&gt;!情報&lt;/code&gt; で大名家を見ると、直轄の郡の数と上限が出ます&lt;/li&gt;
 &lt;/ul&gt;

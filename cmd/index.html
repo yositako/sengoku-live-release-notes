@@ -42,6 +42,7 @@
 <li><a href="#!%E6%94%B9%E5%90%8D">!改名</a></li>
 <li><a href="#!%E5%A4%96%E3%81%99">!外す</a></li>
 <li><a href="#!%E5%A4%96%E3%81%991">!外す1</a></li>
+<li><a href="#!%E5%A4%96%E4%BA%A4">!外交</a></li>
 <li><a href="#!%E9%96%A2%E3%82%8F%E3%82%8A">!関わり</a></li>
 <li><a href="#!%E5%AF%84%E9%80%B2">!寄進</a></li>
 <li><a href="#!%E7%A5%88%E9%A1%98">!祈願</a></li>
@@ -87,6 +88,7 @@
 <li><a href="#!%E4%BB%BB%E5%AE%98">!任官</a></li>
 <li><a href="#!%E7%A0%B4%E6%A3%84">!破棄</a></li>
 <li><a href="#!%E5%AE%9D">!宝</a></li>
+<li><a href="#!%E6%96%B9%E9%87%9D">!方針</a></li>
 <li><a href="#!%E8%A4%92%E7%BE%8E">!褒美</a></li>
 <li><a href="#!%E5%8C%97%E6%9D%A1%E5%AE%B6">!北条家</a></li>
 <li><a href="#!%E7%A3%A8%E3%81%8F">!磨く</a></li>
@@ -300,6 +302,14 @@
 <li><a class="when" href="../2026-12-22/">12月22日（火）</a><span class="tag t-new">新</span><span class="l1">コマンドを打ち間違えても、<a class="cmd" href="#!%E5%A4%96%E3%81%991"><code>!外す1</code></a> のように意味が1つに決まるものはそのまま動きます。</span>迷うものと、<a class="cmd" href="#!%E7%A0%B4%E6%A3%84"><code>!破棄</code></a> のように取り消せないものは、「もしかして」で正しい書き方を返します</li>
 </ul>
 </section>
+<section id="!外交">
+<h3><code>!外交</code></h3>
+<ul>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="#!%E5%A4%96%E4%BA%A4"><code>!外交 家の名</code></a> で、同盟、和睦、縁組、援軍、手切れなどを申し入れられます。</span>相手の当主が参加者でなくても使えます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="#!%E5%A4%96%E4%BA%A4"><code>!外交</code></a> で、囲まれた城への加勢などを主家に願えます。</span><a class="cmd" href="#!%E5%A4%96%E4%BA%A4"><code>!外交 家の名</code></a> なら、その家との和睦や同盟の仲立ちを願えます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="#!%E5%A4%96%E4%BA%A4"><code>!外交 家の名</code></a> で、衆から家へ売り込めます。</span>寺社なら、和睦の仲立ちもできます</li>
+</ul>
+</section>
 <section id="!関わり">
 <h3><code>!関わり</code></h3>
 <ul>
@@ -425,6 +435,9 @@
 <section id="!出陣">
 <h3><code>!出陣</code></h3>
 <ul>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-chg">変</span><span class="l1">ほかの家に従っていない家の当主が <a class="cmd" href="#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> と打つと、いま兵を出せる郡が並ぶようになりました。</span><a class="cmd" href="#!%E5%87%BA%E9%99%A3"><code>!出陣 小田原</code></a> のように、名でも選べます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><a class="cmd" href="#!%E5%87%BA%E9%99%A3"><code>!出陣 守り</code></a> で兵を国に留め、<a class="cmd" href="#!%E5%87%BA%E9%99%A3"><code>!出陣 退く</code></a> で出ている兵を戻せます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a>ほかの人の <a class="cmd" href="#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> は今までどおり、主家や衆の戦に加わる働きです</li>
 <li><a class="when" href="../2026-12-29/">12月29日（火）</a><span class="l1">向こうにいるあいだは、<a class="cmd" href="#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> や <a class="cmd" href="#!%E7%B8%81%E8%AB%87"><code>!縁談</code></a> などは使えません。</span>渡った人がいると、地図の南の端に小さな枠が出ます</li>
 <li><a class="when" href="../2026-12-27/">12月27日（日）</a><span class="tag t-chg">変</span><span class="l1"><a class="cmd" href="#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> は、自分で下がるまでずっと続きます。</span>もう一度打つと下がります。61歳になるか隠居した時は、そこで終わります</li>
 <li><a class="when" href="../2026-12-23/">12月23日（水）</a><span class="tag t-chg">変</span><span class="l1">伏せている人と捕らわれている人は、<a class="cmd" href="#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a>・<a class="cmd" href="#!%E7%A7%BB%E4%BD%8F"><code>!移住</code></a>・<a class="cmd" href="#!%E6%9E%9C%E3%81%9F%E3%81%97%E7%8A%B6"><code>!果たし状</code></a>・<a class="cmd" href="#!%E8%85%95%E6%AF%94%E3%81%B9"><code>!腕比べ</code></a> を使えません。</span>伏せている時は、<a class="cmd" href="#!%E8%A1%8C%E5%8B%95"><code>!行動</code></a> で養生に励むと早く治ります</li>
@@ -459,6 +472,7 @@
 <section id="!称号">
 <h3><code>!称号</code></h3>
 <ul>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1">当主の方針と外交、衆の長、国衆の功、家どうしの仲、抜擢に、合わせて12の称号を加えました。</span><a class="cmd" href="#!%E7%A7%B0%E5%8F%B7"><code>!称号 名前</code></a> で、手に入れ方を見られます</li>
 <li><a class="when" href="../2026-12-29/">12月29日（火）</a><span class="tag t-new">新</span><span class="l1">大普請、海を渡る道、巡礼、宝探し、屋敷、囲まれた家の守りに、合わせて20の称号を加えました。</span><a class="cmd" href="#!%E7%A7%B0%E5%8F%B7"><code>!称号 名前</code></a> で、手に入れ方を見られます</li>
 <li><a class="when" href="../2026-12-27/">12月27日（日）</a>手に入れた称号は <a class="cmd" href="#!%E7%A7%B0%E5%8F%B7"><code>!称号</code></a> で見られます</li>
 <li><a class="when" href="../2026-12-23/">12月23日（水）</a><span class="tag t-new">新</span><span class="l1">なじみの薄い称号に、短い意味が付きました。</span>称号を手に入れた時、<a class="cmd" href="#!%E7%A7%B0%E5%8F%B7"><code>!称号</code></a>・<a class="cmd" href="#!%E7%A7%B0%E5%8F%B7"><code>!称号 名前</code></a>、Discord の <code>/称号</code> で見られます</li>
@@ -481,6 +495,7 @@
 <section id="!情報">
 <h3><code>!情報</code></h3>
 <ul>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1">家と家のあいだに、昵懇、誼あり、並、不和、仇敵、不倶戴天の6段の仲が付きます。</span><a class="cmd" href="#!%E6%83%85%E5%A0%B1"><code>!情報 家の名</code></a> に、仲のよい家と悪い家が、わけと一緒に出ます</li>
 <li><a class="when" href="../2026-12-29/">12月29日（火）</a><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="#!%E6%83%85%E5%A0%B1"><code>!情報 郡の名</code></a> に、海や山、川、札所が出るようになりました。</span>手がかりと見比べる時に使えます</li>
 <li><a class="when" href="../2026-12-29/">12月29日（火）</a><span class="tag t-new">新</span><a class="cmd" href="#!%E6%83%85%E5%A0%B1"><code>!情報 番付</code></a> で、腕前ごとに、いま一番の参加者を見られます</li>
 <li><a class="when" href="../2026-12-29/">12月29日（火）</a><span class="tag t-new">新</span><a class="cmd" href="#!%E6%83%85%E5%A0%B1"><code>!情報 茶の湯番付</code></a> のように打つと、その腕前の上から10人を見られます</li>
@@ -534,6 +549,7 @@
 <section id="!状況">
 <h3><code>!状況</code></h3>
 <ul>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1">主家のために働くと「功」が貯まり、感状、郡の加増、まわりの国衆を預かる寄騎、国持ちの大名の順に、取り立ての節目が届きます。</span>いまの功は <a class="cmd" href="#!%E7%8A%B6%E6%B3%81"><code>!状況</code></a> で見られます</li>
 <li><a class="when" href="../2026-12-29/">12月29日（火）</a><span class="l1">支度のさなかに、主家に気づかれることもあります。</span>進み具合は <a class="cmd" href="#!%E7%8A%B6%E6%B3%81"><code>!状況</code></a> で見られます。やめる時は、もう一度 <a class="cmd" href="#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a> か <a class="cmd" href="#!%E5%AF%9D%E8%BF%94%E3%82%8A"><code>!寝返り</code></a> を打ちます</li>
 <li><a class="when" href="../2026-12-29/">12月29日（火）</a><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="#!%E7%8A%B6%E6%B3%81"><code>!状況 子の次郎</code></a>・<a class="cmd" href="#!%E7%8A%B6%E6%B3%81"><code>!状況 弟の三郎</code></a> のように打つと、身内のいまを見られます。</span><a class="cmd" href="#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> にも、子や孫の身分が出ます</li>
 <li><a class="when" href="../2026-12-26/">12月26日（土）</a><span class="tag t-chg">変</span><span class="l1"><a class="cmd" href="#!%E7%8A%B6%E6%B3%81"><code>!状況</code></a> の札を短くしました。</span>4択の節目が付いている時でも、名前と身分が切れません</li>
@@ -735,6 +751,8 @@
 <section id="!道">
 <h3><code>!道</code></h3>
 <ul>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><a class="cmd" href="#!%E9%81%93"><code>!道</code></a> に、次の段までの見通しが出ます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span>鉄砲や南蛮の品がまだ無いころなので、日々の出来事や <a class="cmd" href="#!%E9%81%93"><code>!道</code></a> にも出ないようにしました</li>
 <li><a class="when" href="../2026-12-24/">12月24日（木）</a><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="#!%E9%81%93"><code>!道</code></a> で、自分の道にどんな位があり、いまどこにいるかを見られます。</span>いまの務めや名の上げ方、いちばん上の位の先に目指せるものも出ます。<a class="cmd" href="#!%E9%81%93"><code>!道 名前</code></a> で、ほかの参加者の道も見られます</li>
 <li><a class="when" href="../2026-12-24/">12月24日（木）</a><span class="tag t-new">新</span><a class="cmd" href="#!%E9%81%93"><code>!道</code></a> と同じ内容を見られる <code>/道</code> を追加しました</li>
 </ul>
@@ -767,6 +785,17 @@
 <ul>
 <li><a class="when" href="../2026-12-29/">12月29日（火）</a><span class="tag t-new">新</span><span class="l1">滅んだ家の隠し金や、行方知れずの名物が、どこかの郡に埋もれているという噂が立ちます。</span><a class="cmd" href="#!%E5%AE%9D"><code>!宝</code></a> で、これまでに出た手がかりを見られます</li>
 <li><a class="when" href="../2026-12-29/">12月29日（火）</a><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="#!%E5%AE%9D"><code>!宝 郡の名</code></a> で、その郡へ探しに行けます。</span>手がかり1つにつき1度です。7歳から行けます</li>
+</ul>
+</section>
+<section id="!方針">
+<h3><code>!方針</code></h3>
+<ul>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1">ほかの家に従っていない家の当主は、<a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針</code></a> で、一年のあいだ狙う所を決められます。</span><a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針 小田原</code></a>・<a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針 相模</code></a>・<a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針 北条</code></a> のように、城や郡、国、家の名で書けます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span>攻めずに内を固めることも、<a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針 守り 城の名</code></a> で守る城を選ぶこともできます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1"><a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針 衆の名</code></a> で、海賊衆や寺などに従うよう求められます。</span>断られたら、攻めるか引くかを選びます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1">従う家の当主と、郡を預かる国衆は、<a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針 小田原</code></a> のように狙う所を添えると、主家へ進言できます。</span><a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針</code></a> だけなら、一年の力の入れ所を選べます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><span class="l1">海賊衆や忍びの里、傭兵衆、商家、寺社、道場などの長は、<a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針</code></a> で支える家を選べます。</span>どの家にも付かずに行くこともできます</li>
+<li><a class="when" href="../2026-12-30/">12月30日（水）</a><span class="tag t-new">新</span><a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針 稼ぐ</code></a> のような力の入れ所や、<a class="cmd" href="#!%E6%96%B9%E9%87%9D"><code>!方針 根来衆</code></a> のように争う衆、手を組む衆も選べます</li>
 </ul>
 </section>
 <section id="!褒美">

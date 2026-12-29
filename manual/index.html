@@ -27,11 +27,14 @@
 <li><a href="#smanual-4">身分</a></li>
 <li><a href="#smanual-5">腕前</a></li>
 <li><a href="#smanual-6">家と衆</a></li>
-<li><a href="#smanual-7">合戦</a></li>
-<li><a href="#smanual-8">天下の流れ</a></li>
-<li><a href="#smanual-9">家宝</a></li>
-<li><a href="#smanual-10">家宝の効き目</a></li>
-<li><a href="#smanual-11">画面の見方</a></li>
+<li><a href="#smanual-7">当主の務め</a></li>
+<li><a href="#smanual-8">主家に従う家の当主と国衆</a></li>
+<li><a href="#smanual-9">衆の長</a></li>
+<li><a href="#smanual-10">合戦</a></li>
+<li><a href="#smanual-11">天下の流れ</a></li>
+<li><a href="#smanual-12">家宝</a></li>
+<li><a href="#smanual-13">家宝の効き目</a></li>
+<li><a href="#smanual-14">画面の見方</a></li>
 </ul>
 </nav>
 <article class="doc">
@@ -40,7 +43,7 @@
 <section id="smanual-1" data-cat="screen">
 <h3>一期の流れ</h3>
 <ul>
-<li data-cat="screen"><span class="l1">期は、1534年、河越夜戦の前の1546年4月、桶狭間の戦いの前の1560年4月のどれかから始まり、天下泰平で終わります。</span>どの年から始まるかは期ごとに決まります。現実の時間でおよそ1週間です</li>
+<li data-cat="screen"><span class="l1">期は、小田原攻めの前の1495年9月、1534年、河越夜戦の前の1546年4月、桶狭間の戦いの前の1560年4月のどれかから始まり、天下泰平で終わります。</span>どの年から始まるかは期ごとに決まります。現実の時間でおよそ1週間です</li>
 <li data-cat="screen"><span class="l1">歴史は毎回変わります。</span>史実の出来事も、起きる世と起きない世があります</li>
 <li data-cat="screen"><span class="l1">史実の割合が100で始まった期では、史実の人物は、史実で亡くなった年まで生きます。</span>ただし、史実の出来事では、それより前に命を落とすことがあります</li>
 <li data-cat="screen">天下がまとまらないまま期の始まりから60年（早くても1600年）を過ぎると、決着に向かう流れに入ります</li>
@@ -70,6 +73,7 @@
 <li data-cat="life">身分には、武士・百姓・商人・職人・公家・忍び・海賊・医者・芸能・山伏・茶人・連歌師・傭兵・武芸者・奥向などがあります</li>
 <li data-cat="life"><span class="l1">身分ごとに位があり、手柄や出来事で上がっていきます。</span>武士なら、足軽から侍、侍大将、家老へと進みます</li>
 <li data-cat="life"><span class="l1">武士は主家に仕えます。</span>手柄を重ねると郡を任されたり、自分の家を興したりすることもあります</li>
+<li data-cat="life"><span class="l1">武士が上の位へ上がるには、名声と年数が要ります。</span>名のある敵将を討つなどの大きな手柄を立てると、年数を待たずに上がれることがあります。次の段までの見通しは <a class="cmd" href="../cmd/#!%E9%81%93"><code>!道</code></a> で見られます</li>
 </ul>
 </section>
 <section id="smanual-5" data-cat="skill">
@@ -85,17 +89,45 @@
 <ul>
 <li data-cat="house"><span class="l1">地図の色は家の領地です。</span>大きな家は小さな家を従え、従う家は主家と同じ色の中に入ります</li>
 <li data-cat="house">商家・海賊衆・傭兵衆・忍びの里・寺社・道場などの衆は、武家とは別に動きます</li>
+<li data-cat="house"><span class="l1">家と家のあいだには仲があり、助け合うとよくなり、裏切ると悪くなります。</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 家の名</code></a> で、仲のよい家と悪い家を見られます</li>
 <li data-cat="house">家の当主になった参加者には、家の行く末にかかわる節目も来ます</li>
 </ul>
 </section>
-<section id="smanual-7" data-cat="war">
+<section id="smanual-7" data-cat="house">
+<h3>当主の務め</h3>
+<ul>
+<li data-cat="house"><span class="l1">ほかの家に従っていない家の当主は、<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針</code></a> で一年の狙いを決め、<a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> でいま兵を出す先を選べます。</span>打たなければ、家中の評定で進みます</li>
+<li data-cat="house"><span class="l1">方針で決めた所へも、すぐに兵が出るとは限りません。</span>兵糧や雪、和睦や同盟、ほかの戦のぐあいで変わります</li>
+<li data-cat="house"><span class="l1"><a class="cmd" href="../cmd/#!%E5%A4%96%E4%BA%A4"><code>!外交 家の名</code></a> で、同盟や和睦、縁組などを申し入れられます。</span>相手との仲がよいほど、話はまとまりやすくなります</li>
+<li data-cat="house"><span class="l1"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 守り</code></a> で守りを固められます。</span><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 任せる</code></a> なら、家中の評定に戻ります</li>
+</ul>
+</section>
+<section id="smanual-8" data-cat="house">
+<h3>主家に従う家の当主と国衆</h3>
+<ul>
+<li data-cat="house"><span class="l1">従う家の当主は、主家のために働くと功が貯まります。</span>功を重ねると、感状、郡の加増、寄騎、国持ちの大名の順に、取り立ての節目が届きます</li>
+<li data-cat="house"><span class="l1">功は戦の働き、軍役や普請役、兵糧の加勢、長く仕えることで貯まります。</span>主家が替わると、はじめからになります</li>
+<li data-cat="house"><span class="l1"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 小田原</code></a> のように狙う所を添えると、主家へ進言できます。</span><a class="cmd" href="../cmd/#!%E5%A4%96%E4%BA%A4"><code>!外交</code></a> では、囲まれた城への加勢などを願えます</li>
+<li data-cat="house"><span class="l1">進言や願いが通るかは、主家の覚えとこれまでの功で決まります。</span>功を使って願うと、通りやすくなります</li>
+</ul>
+</section>
+<section id="smanual-9" data-cat="house">
+<h3>衆の長</h3>
+<ul>
+<li data-cat="house"><span class="l1">海賊衆や忍びの里、傭兵衆、商家、寺社、道場などの長は、<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針</code></a> で支える家を選べます。</span>どの家にも付かない道もあります</li>
+<li data-cat="house"><span class="l1">支える家の近くの戦では衆ごとのやり方で力を貸します。</span>海賊衆は船と兵糧、商家は矢銭、寺社は祈祷です</li>
+<li data-cat="house"><span class="l1">海賊衆、忍びの里、傭兵衆には、近くで戦が起きると雇いの話が届きます。</span>受けると、1年のあいだ力を貸します</li>
+<li data-cat="house"><span class="l1">3年支えると、関の通行や寺領の安堵など、特別な許しを受けられます。</span>支えた家が負けると、勝った家の兵が本拠へ向かって来ることがあります</li>
+</ul>
+</section>
+<section id="smanual-10" data-cat="war">
 <h3>合戦</h3>
 <ul>
 <li data-cat="war"><span class="l1">家は隣の家と戦い、勝てば郡を取ります。</span>城を囲んで落とす戦もあります</li>
-<li data-cat="war"><span class="l1"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> にしておくと、主家や衆の戦に必ず加わります。</span>自分で下がるまで続き、けがなどで陣を離れても、出られるようになれば自動で戻ります。もう一度打つと止まります</li>
+<li data-cat="war"><span class="l1"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a> にしておくと、主家や衆の戦に必ず加わります。</span>自分で下がるまで続き、けがなどで陣を離れても、出られるようになれば自動で戻ります。もう一度打つと止まります。ほかの家に従っていない家の当主だけは、攻め先を選ぶ働きになります</li>
 </ul>
 </section>
-<section id="smanual-8" data-cat="war">
+<section id="smanual-11" data-cat="war">
 <h3>天下の流れ</h3>
 <ul>
 <li data-cat="war"><span class="l1">はじめは多くの家が並び立つ乱世です。</span>強い家には包囲網ができ、京を目指す家も出ます</li>
@@ -109,7 +141,7 @@
 <li data-cat="war">天下分け目が決着すると、天下泰平です</li>
 </ul>
 </section>
-<section id="smanual-9" data-cat="life">
+<section id="smanual-12" data-cat="life">
 <h3>家宝</h3>
 <ul>
 <li data-cat="life"><span class="l1">家宝は人物ではなくプレイヤーが持つ品です。</span>次の期にも持ち越せます</li>
@@ -120,7 +152,7 @@
 <li data-cat="life"><span class="l1"><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備</code></a>・<a class="cmd" href="../cmd/#!%E5%AE%B6%E5%AE%9D"><code>!家宝</code></a>・<a class="cmd" href="../cmd/#!%E8%94%B5"><code>!蔵</code></a> で持ち物を見られ、<a class="cmd" href="../cmd/#!%E9%8A%98"><code>!銘</code></a> で名を付けられます。</span>並か良品は、<a class="cmd" href="../cmd/#!%E8%B4%88%E3%82%8B"><code>!贈る</code></a> でほかの参加者に贈れます</li>
 </ul>
 </section>
-<section id="smanual-10" data-cat="life">
+<section id="smanual-13" data-cat="life">
 <h3>家宝の効き目</h3>
 <ul>
 <li data-cat="life"><span class="l1">家宝には、効き目が1つから4つまで付きます。</span>装備している家宝は、次のように効きます。格が高いほど強く効き、同じ効き目を重ねると強まりますが、上限があります。来歴が増えても強さは変わりません。効き目の数字と、効き目ごとの合計は <a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備</code></a> の札に出ます</li>
@@ -139,7 +171,7 @@
 <li data-cat="life"><span class="l1">名手と呼ばれるほどの腕前も、家宝と同じように少し効きます。</span>馬術と水練は武運、医術は寿、算用は富です</li>
 </ul>
 </section>
-<section id="smanual-11" data-cat="screen">
+<section id="smanual-14" data-cat="screen">
 <h3>画面の見方</h3>
 <ul>
 <li data-cat="screen"><span class="l1">上のまん中に年月と、天下の様子を示す帯が出ます。</span>天下がまとまったあとは、決戦や期の終わりが現実の何時ごろになるかの目安も出ます</li>

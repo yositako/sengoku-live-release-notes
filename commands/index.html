@@ -34,16 +34,19 @@
 <li><a href="#scommands-11">天下分け目</a></li>
 <li><a href="#scommands-12">ほかの参加者に申し込む</a></li>
 <li><a href="#scommands-13">当主として</a></li>
-<li><a href="#scommands-14">申し込みに答える</a></li>
-<li><a href="#scommands-15">自分の名</a></li>
-<li><a href="#scommands-16">子や家の名</a></li>
-<li><a href="#scommands-17">着替え（家紋・色・称号）</a></li>
-<li><a href="#scommands-18">家宝</a></li>
-<li><a href="#scommands-19">縁片</a></li>
-<li><a href="#scommands-20">Discord のはじめ方</a></li>
-<li><a href="#scommands-21">Discord で節目と知らせ</a></li>
-<li><a href="#scommands-22">Discord で蔵と着替え</a></li>
-<li><a href="#scommands-23">Discord で調べる</a></li>
+<li><a href="#scommands-14">当主として家を動かす</a></li>
+<li><a href="#scommands-15">主家に従う家の当主と国衆</a></li>
+<li><a href="#scommands-16">衆の長として</a></li>
+<li><a href="#scommands-17">申し込みに答える</a></li>
+<li><a href="#scommands-18">自分の名</a></li>
+<li><a href="#scommands-19">子や家の名</a></li>
+<li><a href="#scommands-20">着替え（家紋・色・称号）</a></li>
+<li><a href="#scommands-21">家宝</a></li>
+<li><a href="#scommands-22">縁片</a></li>
+<li><a href="#scommands-23">Discord のはじめ方</a></li>
+<li><a href="#scommands-24">Discord で節目と知らせ</a></li>
+<li><a href="#scommands-25">Discord で蔵と着替え</a></li>
+<li><a href="#scommands-26">Discord で調べる</a></li>
 </ul>
 </nav>
 <article class="doc">
@@ -183,7 +186,7 @@
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a></th><td>主家や衆の戦に必ず加わるようにします<details class="kuw"><summary>くわしく</summary>自分で下がるまで続き、もう一度打つと止まります</details></td><td class="tw"><span class="wl">使える時</span>いつでも。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a></th><td>主家や衆の戦に必ず加わるようにします<details class="kuw"><summary>くわしく</summary>自分で下がるまで続き、もう一度打つと止まります。ほかの家に従っていない家の当主は、代わりに攻め先を選びます</details></td><td class="tw"><span class="wl">使える時</span>いつでも。15歳から</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a></th><td>主家に従う家の当主が、主家に背いて自分の国を立てます<details class="kuw"><summary>くわしく</summary>先に節目が届き、答えなければ思いとどまります。「十年がかりで支度する」も選べます</details></td><td class="tw"><span class="wl">使える時</span>15歳から。当主になって1年のうちと、前に背いてから5年のうちは使えません</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AF%9D%E8%BF%94%E3%82%8A"><code>!寝返り 家の名</code></a></th><td>主家に従う家の当主が、主家を離れて、境を接する家に付きます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E5%AF%9D%E8%BF%94%E3%82%8A"><code>!寝返り</code></a> だけなら、移れる家が出ます。節目の届き方と支度は <a class="cmd" href="../cmd/#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a> と同じです</details></td><td class="tw"><span class="wl">使える時</span>使える時は <a class="cmd" href="../cmd/#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a> と同じ</td></tr>
 </tbody>
@@ -232,6 +235,48 @@
 </table>
 </section>
 <section id="scommands-14" data-cat="command">
+<h3>当主として家を動かす</h3>
+<p>ほかの家に従っていない家の当主が使えます。天下分け目が始まってからと、天下が定まったあとは使えません。</p>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針</code></a></th><td>家が一年のあいだ狙う所を決めます<details class="kuw"><summary>くわしく</summary>打つと、選べる狙いが並びます。打たなければ、家中の評定で決まります。大敗した時や攻め込まれた時、狙いをみな果たした時は、1年を待たずに変えられます</details></td><td class="tw"><span class="wl">使える時</span>ゲーム内の1年に1度。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 城や郡・国・家の名</code></a></th><td>狙う所を名で選びます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 小田原 相模 北条</code></a> のように、3つまで並べられます。遠い所は続く道の郡から順に攻めます。京を目指す時は <a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 上洛</code></a> です</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針</code></a> と合わせて1年に1度</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 守り</code></a>・<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 内</code></a>・<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 任せる</code></a></th><td>守りを固める、内を固める、家中の評定に任せる、のどれかにします<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 守り 城の名</code></a> で、守る城を選べます</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針</code></a> と合わせて1年に1度</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 衆の名</code></a></th><td>海賊衆や寺などに、従うよう求めます<details class="kuw"><summary>くわしく</summary>断られたら、攻めるか引くかを選びます。商家と道場、神社は攻められません</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針</code></a> と合わせて1年に1度</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a>・<a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣 城や郡の名</code></a></th><td>いま兵を出す先を選びます<details class="kuw"><summary>くわしく</summary>和睦や同盟、雪、兵糧などのわけで出せない時は、そのわけが出ます</details></td><td class="tw"><span class="wl">使える時</span>攻め先を決めるのは6時間ごと。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣 守り</code></a>・<a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣 退く</code></a></th><td>半年のあいだ兵を国に留めるか、出ている兵を戻します</td><td class="tw"><span class="wl">使える時</span>いつでも。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%A4%96%E4%BA%A4"><code>!外交</code></a>・<a class="cmd" href="../cmd/#!%E5%A4%96%E4%BA%A4"><code>!外交 家の名</code></a></th><td>同盟、和睦、縁組、援軍、手切れなどを申し入れます<details class="kuw"><summary>くわしく</summary>その時に成り立つ話だけが並びます。<a class="cmd" href="../cmd/#!%E5%A4%96%E4%BA%A4"><code>!外交 武田 同盟</code></a> のように、話まで書いても構いません</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-15" data-cat="command">
+<h3>主家に従う家の当主と国衆</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針</code></a></th><td>一年のあいだ、家の力をどこに入れるかを決めます<details class="kuw"><summary>くわしく</summary>戦の功を立てる、領内を整える、主家との仲を深める、力を蓄える、から選びます</details></td><td class="tw"><span class="wl">使える時</span>ゲーム内の1年に1度。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 城や郡・国・家の名</code></a></th><td>その所を攻めるよう、主家に進言します<details class="kuw"><summary>くわしく</summary>通るかは、主家の覚えや功、相手との力の差で決まります。主家の当主が参加者なら、その人が決めます</details></td><td class="tw"><span class="wl">使える時</span>ゲーム内の1年に1度。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%A4%96%E4%BA%A4"><code>!外交</code></a></th><td>主家に加増や、囲まれた城への加勢を願います<details class="kuw"><summary>くわしく</summary>隣の国衆と誼を通じることもできます。加増と誼は、家の当主だけです</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。加増は2年に1度。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%A4%96%E4%BA%A4"><code>!外交 家の名</code></a></th><td>主家に、その家との和睦や同盟の仲立ちを願います</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E5%A4%96%E4%BA%A4"><code>!外交</code></a> と合わせて6時間ごと</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-16" data-cat="command">
+<h3>衆の長として</h3>
+<p>海賊衆、忍びの里、傭兵衆、商家、寺社、道場などを束ねる参加者が使えます。</p>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針</code></a>・<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 家の名</code></a></th><td>衆を挙げて支える家を選びます<details class="kuw"><summary>くわしく</summary>どの家にも付かない道も選べます。主家が決まっている衆などは、付く家を替えられません</details></td><td class="tw"><span class="wl">使える時</span>ゲーム内の1年に1度。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 稼ぐ</code></a>・<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 人</code></a>・<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 縄張り</code></a>・<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 避ける</code></a></th><td>衆の力の入れ所を決めます<details class="kuw"><summary>くわしく</summary>稼ぎ、人集め、縄張り、争いを避ける、の4つです</details></td><td class="tw"><span class="wl">使える時</span>支える家とは別に、1年に1度</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 衆の名</code></a></th><td>その衆と争うか、手を組むかを選びます<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 根来衆</code></a> です</details></td><td class="tw"><span class="wl">使える時</span>ほかの方針とは別に、1年に1度</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 国の名</code></a>・<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 町の名</code></a></th><td>海賊衆は狙う海を、商家は次に販路を開く町を選びます<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 伊予</code></a>・<a class="cmd" href="../cmd/#!%E6%96%B9%E9%87%9D"><code>!方針 博多</code></a> です</details></td><td class="tw"><span class="wl">使える時</span>1年に1度</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%A4%96%E4%BA%A4"><code>!外交 家の名</code></a></th><td>衆から家へ売り込みます<details class="kuw"><summary>くわしく</summary>扶持を増やすよう頼むことや、手を切ることもできます。寺社は和睦の仲立ちもできます</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-17" data-cat="command">
 <h3>申し込みに答える</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
@@ -241,7 +286,7 @@
 </table>
 <p>申し込みが来た札には、申し込んだ人の名声・仕える家・腕前が出ます。果たし状には、勝てそうかの見立ても出ます。</p>
 </section>
-<section id="scommands-15" data-cat="command">
+<section id="scommands-18" data-cat="command">
 <h3>自分の名</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
@@ -254,7 +299,7 @@
 </tbody>
 </table>
 </section>
-<section id="scommands-16" data-cat="command">
+<section id="scommands-19" data-cat="command">
 <h3>子や家の名</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
@@ -266,7 +311,7 @@
 </tbody>
 </table>
 </section>
-<section id="scommands-17" data-cat="command">
+<section id="scommands-20" data-cat="command">
 <h3>着替え（家紋・色・称号）</h3>
 <p>画面の名前に、家紋・色・称号を添えられます。家紋と色は年功がたまるほど選べるものが増え、称号は人生の出来事で手に入ります。年功は、参加した日・生まれるたび・子が継ぐたびにたまります。</p>
 <table class="cmds">
@@ -280,7 +325,7 @@
 </tbody>
 </table>
 </section>
-<section id="scommands-18" data-cat="command">
+<section id="scommands-21" data-cat="command">
 <h3>家宝</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
@@ -293,7 +338,7 @@
 </tbody>
 </table>
 </section>
-<section id="scommands-19" data-cat="command">
+<section id="scommands-22" data-cat="command">
 <h3>縁片</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
@@ -304,7 +349,7 @@
 </tbody>
 </table>
 </section>
-<section id="scommands-20" data-cat="command">
+<section id="scommands-23" data-cat="command">
 <h3>Discord のはじめ方</h3>
 <p>Discord から、節目を選んだり、自分の蔵・家宝・着替えを操作したり、参加者や家のことを調べたりできます。返事は自分にだけ見えます。Discord のサーバー（<a href="https://discord.com/invite/hjDSj9gEZ5" rel="noopener">https://discord.com/invite/hjDSj9gEZ5</a> ）の中でも、ボットとの1対1でも使えます。</p>
 <p>節目を選んだり、自分の蔵や着替えを操作したりするには、はじめに一度、配信の参加者と Discord のアカウントを結びつけます。</p>
@@ -318,7 +363,7 @@
 </tbody>
 </table>
 </section>
-<section id="scommands-21" data-cat="command">
+<section id="scommands-24" data-cat="command">
 <h3>Discord で節目と知らせ</h3>
 <p>知らせは、ボットとの1対1に届きます。どれも、はじめは知らせません。</p>
 <table class="cmds">
@@ -332,7 +377,7 @@
 </tbody>
 </table>
 </section>
-<section id="scommands-22" data-cat="command">
+<section id="scommands-25" data-cat="command">
 <h3>Discord で蔵と着替え</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
@@ -346,7 +391,7 @@
 </tbody>
 </table>
 </section>
-<section id="scommands-23" data-cat="command">
+<section id="scommands-26" data-cat="command">
 <h3>Discord で調べる</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
