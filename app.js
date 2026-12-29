@@ -28,7 +28,7 @@
     rq.addEventListener('input', () => {
       const words = norm(rq.value).split(/\s+/).filter(Boolean), on = words.length > 0;
       let hits = 0;
-      for (const [el, text] of items) { const ok = words.every((w) => text.includes(w)); el.hidden = on && !ok; if (on && ok) hits++; }
+      for (const [el, text] of items) { const ok = words.every((w) => text.includes(w)); el.hidden = on && !ok; if (on && ok) hits++; for (const k of el.querySelectorAll('details.kuw')) k.open = on && ok && words.some((w) => norm(k.textContent).includes(w)); }
       for (const s of secs) { s.hidden = on && !s.querySelector('tbody tr:not([hidden]), dl.terms>div:not([hidden]), li:not([hidden])'); const a = links.get(s.id); if (a) a.parentElement.hidden = s.hidden; }
       if (intro) intro.hidden = on;
       rfound.textContent = on ? hits + ' 件' : '';

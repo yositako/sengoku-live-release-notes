@@ -108,6 +108,7 @@ table.cmds th[scope=row] a.cmd code,table.cmds th[scope=row]>code{font-size:15px
 table.cmds td.tw{padding-right:0;font-size:13.5px;line-height:1.7;color:var(--sub)}
 table.cmds td.tw code{font-size:12.5px}
 table.cmds code{display:inline-block;line-height:1.5}
+details.kuw{margin:4px 0 0;font-size:14px;color:var(--sub)}details.kuw summary{display:inline-block;cursor:pointer;font-size:12.5px;padding:1px 8px;border:1px solid var(--line);border-radius:10px;list-style:none}details.kuw summary::-webkit-details-marker{display:none}details.kuw summary::before{content:'＋ '}details.kuw[open] summary::before{content:'－ '}details.kuw[open] summary{margin:0 0 4px}
 .wl{display:none}
 /* 用語：語と説明を並べる */
 dl.terms{margin:0}

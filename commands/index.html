@@ -21,14 +21,28 @@
 <nav class="side" aria-label="このページの目次">
 <p class="sh">目次</p>
 <ul class="secs">
-<li><a href="#scommands-1">はじめる・見る</a></li>
-<li><a href="#scommands-2">暮らしと戦</a></li>
-<li><a href="#scommands-3">ほかの参加者と</a></li>
-<li><a href="#scommands-4">名前と見た目</a></li>
-<li><a href="#scommands-5">着替え（家紋・色・称号）</a></li>
-<li><a href="#scommands-6">家宝</a></li>
-<li><a href="#scommands-7">Discord</a></li>
-<li><a href="#scommands-8">天下の風向き</a></li>
+<li><a href="#scommands-1">生まれる・継ぐ</a></li>
+<li><a href="#scommands-2">自分や人を見る</a></li>
+<li><a href="#scommands-3">家や国を調べる</a></li>
+<li><a href="#scommands-4">地図と天下のいま</a></li>
+<li><a href="#scommands-5">生まれていなくても打てるもの</a></li>
+<li><a href="#scommands-6">節目に答える</a></li>
+<li><a href="#scommands-7">日々の暮らし</a></li>
+<li><a href="#scommands-8">移り住む</a></li>
+<li><a href="#scommands-9">戦と主家</a></li>
+<li><a href="#scommands-10">天下分け目</a></li>
+<li><a href="#scommands-11">ほかの参加者に申し込む</a></li>
+<li><a href="#scommands-12">当主として</a></li>
+<li><a href="#scommands-13">申し込みに答える</a></li>
+<li><a href="#scommands-14">自分の名</a></li>
+<li><a href="#scommands-15">子や家の名</a></li>
+<li><a href="#scommands-16">着替え（家紋・色・称号）</a></li>
+<li><a href="#scommands-17">家宝</a></li>
+<li><a href="#scommands-18">縁片</a></li>
+<li><a href="#scommands-19">Discord のはじめ方</a></li>
+<li><a href="#scommands-20">Discord で節目と知らせ</a></li>
+<li><a href="#scommands-21">Discord で蔵と着替え</a></li>
+<li><a href="#scommands-22">Discord で調べる</a></li>
 </ul>
 </nav>
 <article class="doc">
@@ -36,136 +50,242 @@
 
 <div class="find"><input id="rq" type="search" placeholder="コマンドやことばで絞り込む（例：縁談、!情報）" aria-label="コマンド一覧を絞り込む"><p id="rfound" class="found" aria-live="polite"></p></div>
 <p class="intro">コマンドはコメント欄に書きます。「!」の代わりに「/」で書いても動きます（<code>/家宝</code> など）。「!」のあとに空白が入っても、見るだけのものや元に戻せるものは動きます（<code>! 縁談</code> など）。1つのコメントに <a class="cmd" href="../cmd/#!%E3%82%AC%E3%83%81%E3%83%A3"><code>!ガチャ !行動</code></a> のように2つ書くと、順に動きます。<a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住</code></a> や <a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄</code></a> のように取り消せないものは、1つだけで書いてください。時刻はすべて日本時間です。3時間ごとは0・3・6・9・12・15・18・21時、6時間ごとは0・6・12・18時で区切ります。</p>
+<p class="intro">例や細かい決まりは、行の「くわしく」を開くと読めます。</p>
 <section id="scommands-1" data-cat="command">
-<h3>はじめる・見る</h3>
+<h3>生まれる・継ぐ</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 国名 郡名</code></a></th><td>その国に生まれます。国名と郡名は省けます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 真田</code></a> <a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 武田信玄</code></a> のように、仕えたい家や武将の名で書けば、その家の領地に生まれます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 播磨国美嚢郡</code></a> のようにつなげても、博多のような町や城の名でも書けます。同じ名の郡が複数ある時や、読めない時は、生まれずに書き方をお知らせします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 人物名の子</code></a></th><td>縁片を100使い、史実の人物の子として生まれます。親はいま生きていて、子をなせる年の人だけです。<code>の息子</code>・<code>の娘</code> とも書けます</td><td class="tw"><span class="wl">使える時</span>縁片が100ある時</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 年かさ</code></a></th><td>縁片を20使い、赤子ではなく14歳から始めます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 尾張 年かさ</code></a> のように、国や郡も一緒に書けます</td><td class="tw"><span class="wl">使える時</span>縁片が20ある時</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生</code></a>・<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 取り消し</code></a></th><td>エンディングのあいだに <a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生</code></a> と打つと、次の期の始まりに生まれるよう頼みます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 尾張</code></a> のように場所も選べて、打ち直せば新しいほうに変わります。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 取り消し</code></a> でやめます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 年かさ</code></a> も頼めます</td><td class="tw"><span class="wl">使える時</span>エンディングのあいだ</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況</code></a></th><td>いまの身分・家族・主家や、来ている節目を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況 名前</code></a></th><td>ほかの参加者の様子を見ます。亡くなった人も見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況 子の次郎</code></a>・<a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況 弟の三郎</code></a></th><td>あなたの子や孫、兄弟のいまを見ます。名は <a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> に出る名で書けます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a></th><td>画面のまん中に情報を出します。何も付けなければ家の一覧です</td><td class="tw"><span class="wl">使える時</span>どの使い方も合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 名前</code></a></th><td>家・衆・武将・参加者の今と歩みを出します。自分の名前なら、縁・腕前・加護なども見られます。見つからない時は、近い名を3つまで出します。例は <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 北条</code></a> です</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><code>!家の名</code>・<code>!参加者の名</code>・<code>!武将の名</code></th><td><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と同じ札を出します。例は <a class="cmd" href="../cmd/#!%E5%8C%97%E6%9D%A1%E5%AE%B6"><code>!北条家</code></a> です。いまある家と、存命の参加者・武将の名で使えます</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 国名</code></a></th><td>国の郡と、郡ごとの持ち主・石高を出します。例は <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 尾張</code></a> です</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 郡の名</code></a></th><td>郡の持ち主・城・石高・住んでいる参加者・隣の郡と、その郡をどの家がいつ取ったかを出します。例は <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 多摩</code></a> <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 山城 宇治</code></a> です。城や町の名でも引けます</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 衆</code></a></th><td>海賊衆や忍びの里などの衆の一覧を出します</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 東軍</code></a>・<a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 西軍</code></a>・<a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 天下分け目</code></a></th><td>その軍に付いた家・衆・参加者や、両軍と中立の数を出します</td><td class="tw"><span class="wl">使える時</span>割れてから決戦のあとまで</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 @名前</code></a></th><td>国や家と同じ名の参加者を出します。例は <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 @相模</code></a> です</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 種類</code></a></th><td>画面の地図をしばらく全国に引いて、本拠や関、販路などを出します。種類は、海賊・商人・忍び・傭兵・寺社・道場・参加者・大名・外交です。例は <a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 海賊</code></a> です</td><td class="tw"><span class="wl">使える時</span>1分に1回。前の地図が消えてから40秒ほどは、ほかの人も出せません</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 外交</code></a></th><td>大名家どうしの同盟・和睦・主従・戦・包囲網を、線で結んで出します。<a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 外交 島津</code></a> のように家の名を続けると、その家のまわりだけを濃く出します</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 種類</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a></th><td>初代から今の代までの家の歩みと、いまの代の子と孫を見ます。名前を付けると、ほかの人の家を見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B3%BB%E8%AD%9C"><code>!系譜</code></a></th><td>師の師から自分の弟子、そのまた弟子まで、師弟のつながりを図で見ます。名前を付けると、ほかの参加者の図を見られます</td><td class="tw"><span class="wl">使える時</span>1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%96%A2%E3%82%8F%E3%82%8A"><code>!関わり</code></a></th><td>主君・連れ合い・師・宿敵・戦友・朋輩など、縁のある人を図で見ます。名前を付けると、ほかの参加者の図を見られます</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E7%B3%BB%E8%AD%9C"><code>!系譜</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%81%93"><code>!道</code></a></th><td>自分の道の位の並びと、いまの務め、名の上げ方を見ます。名前を付けると、ほかの参加者の道を見られます</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E7%B3%BB%E8%AD%9C"><code>!系譜</code></a>・<a class="cmd" href="../cmd/#!%E9%96%A2%E3%82%8F%E3%82%8A"><code>!関わり</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BA%BA%E7%94%9F%E9%8C%B2"><code>!人生録</code></a>・<a class="cmd" href="../cmd/#!%E4%BA%BA%E7%94%9F%E9%8C%B2"><code>!人生録 期</code></a>・<a class="cmd" href="../cmd/#!%E4%BA%BA%E7%94%9F%E9%8C%B2"><code>!人生録 期 番号</code></a></th><td>自分の人生を期ごとに振り返ります。期を付けるとその期の一覧、番号も付けると生まれ・最期・名乗り・大業・称号・おもな歩みが出ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%8F%B2%E5%AE%9F"><code>!史実</code></a></th><td>今の期と次の期に、史実の出来事がどれくらい起きるかを見ます。変えられるのは配信者とモデレーターだけです</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%AD%B4%E4%BB%A3"><code>!歴代</code></a></th><td>これまでの期の天下人と結末を見ます。生まれていない人も使えます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%B1%BA%E6%88%A6"><code>!決戦</code></a></th><td>済んだ天下分け目の決戦を見返します。生まれていない人も使えます</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%8B%A2"><code>!情勢</code></a></th><td>謀反・包囲網・上洛・お家騒動・代替わりの忩劇・一揆など、いま進んでいる出来事を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B6%99%E3%81%90"><code>!継ぐ</code></a>・<a class="cmd" href="../cmd/#!%E7%B6%99%E3%81%90"><code>!継ぐ 番号</code></a>・<a class="cmd" href="../cmd/#!%E7%B6%99%E3%81%90"><code>!継ぐ 名前</code></a></th><td>亡くなったあと、子として続けます。番号か名前を書くと、継ぐ子を選べます。番号は <a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> の子の行に出ます。子がいなければ、弟や妹、甥や姪、弟子、同じ衆の若い者として続けられることがあります</td><td class="tw"><span class="wl">使える時</span>亡くなった時</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%81%AF%E7%B1%A0"><code>!灯籠</code></a></th><td>盆に灯籠をひとつ流します。生まれていない人も流せて、亡くなった自分の人物がいれば、その供養になります。灯がひとつ流れるたびに運がひとつ上がり、流した人みんなに、次の盆まで付きます。盆でない時に打つと、次の盆までの日数が出ます</td><td class="tw"><span class="wl">使える時</span>ゲーム内の7月13日から16日まで。盆ごとに1度</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BA%88%E6%83%B3"><code>!予想 家の名</code></a></th><td>これからの十年で、石高がいちばん伸びる家を当てます。例は <a class="cmd" href="../cmd/#!%E4%BA%88%E6%83%B3"><code>!予想 武田</code></a> です。生まれていない人も答えられ、締め切りまで何度でも変えられます。答え合わせは十年後で、当てた人には年功が付き、3度当てると称号「先見の」を得ます。<a class="cmd" href="../cmd/#!%E4%BA%88%E6%83%B3"><code>!予想</code></a> だけなら、締め切りや自分の答えを見られます</td><td class="tw"><span class="wl">使える時</span>十年の替わり目から、ゲーム内の3年のあいだ</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%BF%9C%E6%8F%B4"><code>!応援 名</code></a></th><td>近づいている催しに出る見込みの人へ、声援を送ります。生まれていない人も送れます。勝ち負けは変わらず、送った人の名前は出ません。<a class="cmd" href="../cmd/#!%E5%BF%9C%E6%8F%B4"><code>!応援</code></a> だけなら、出る見込みの人を見られます</td><td class="tw"><span class="wl">使える時</span>天覧試合や連歌会などの予告が出ているあいだ。1つの催しに1度</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生</code></a></th><td>どこかの国に生まれます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 真田</code></a> <a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 武田信玄</code></a> のように、仕えたい家や武将の名で書けば、その家の領地に生まれます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 国名 郡名</code></a></th><td>その国の、その郡に生まれます<details class="kuw"><summary>くわしく</summary>郡名は省けます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 播磨国美嚢郡</code></a> のようにつなげても、博多のような町や城の名でも書けます。同じ名の郡が複数ある時や、読めない時は、生まれずに書き方をお知らせします</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 年かさ</code></a></th><td>縁片を20使い、赤子ではなく14歳から始めます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 尾張 年かさ</code></a> のように、国や郡も一緒に書けます</details></td><td class="tw"><span class="wl">使える時</span>縁片が20ある時</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 人物名の子</code></a></th><td>縁片を100使い、史実の人物の子として生まれます<details class="kuw"><summary>くわしく</summary>親はいま生きていて、子をなせる年の人だけです。<code>の息子</code>・<code>の娘</code> とも書けます</details></td><td class="tw"><span class="wl">使える時</span>縁片が100ある時</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生</code></a>・<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 取り消し</code></a></th><td>次の期の始まりに生まれるよう頼みます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 尾張</code></a> のように場所も選べて、打ち直せば新しいほうに変わります。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 取り消し</code></a> でやめます。<a class="cmd" href="../cmd/#!%E8%AA%95%E7%94%9F"><code>!誕生 年かさ</code></a> も頼めます</details></td><td class="tw"><span class="wl">使える時</span>エンディングのあいだ</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B6%99%E3%81%90"><code>!継ぐ</code></a></th><td>亡くなったあと、子として続けます<details class="kuw"><summary>くわしく</summary>子がいなければ、弟や妹、甥や姪、弟子、同じ衆の若い者として続けられることがあります</details></td><td class="tw"><span class="wl">使える時</span>亡くなった時</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B6%99%E3%81%90"><code>!継ぐ 番号</code></a>・<a class="cmd" href="../cmd/#!%E7%B6%99%E3%81%90"><code>!継ぐ 名前</code></a></th><td>継ぐ子を選んで続けます<details class="kuw"><summary>くわしく</summary>番号は <a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> の子の行に出ます</details></td><td class="tw"><span class="wl">使える時</span>亡くなった時</td></tr>
 </tbody>
 </table>
 </section>
 <section id="scommands-2" data-cat="command">
-<h3>暮らしと戦</h3>
+<h3>自分や人を見る</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a>・<a class="cmd" href="../cmd/#!%E3%81%AF"><code>!は</code></a>・<code>!に</code></th><td>節目で進む道を選びます。答えてから24秒から48秒ほどのあいだは、打ち直して選び直せます。選ばなければ成り行きで、たいていは「い」になります</td><td class="tw"><span class="wl">使える時</span>節目が来てからおよそ4.8時間のうち</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 国名</code></a></th><td>ほかの国へ移ります。<a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 大和 添下</code></a> のように郡名を書けば、同じ国の別の郡へも移れます。<a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 真田</code></a> のように、仕えたい家や武将の名でも書けます。同じ名の郡が複数ある時や、読めない時は、移らずに書き方をお知らせします。位が下がるなど失うものがある時は、一度目はお知らせだけで、1分半のうちにもう一度打つと移ります。武士も、主家の領地へなら仕えたまま移れます</td><td class="tw"><span class="wl">使える時</span>6時間ごと。家宝の旅を装備していれば3時間ごと</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a></th><td>主家や衆の戦に必ず加わるようにします。自分で下がるまで続き、もう一度打つと止まります</td><td class="tw"><span class="wl">使える時</span>いつでも。15歳から</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%9D%B1"><code>!東</code></a>・<a class="cmd" href="../cmd/#!%E8%A5%BF"><code>!西</code></a></th><td>天下が東西に割れた時に、付く側を選びます。家の当主なら家ごと付きます。戦に出ない人や子どもは、付いた側を支えます</td><td class="tw"><span class="wl">使える時</span>割れてから決戦まで</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%B8%AD%E7%AB%8B"><code>!中立</code></a></th><td>東西どちらにも付かず、決戦に加わりません。家の当主なら家ごと兵を出さず、勝った側からとがめを受けることがあります</td><td class="tw"><span class="wl">使える時</span>割れてから決戦まで</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%AC%A8"><code>!鬨</code></a></th><td>天下分け目の決戦のさなかに、付いた側の陣で鬨の声を上げ、その側の勢いを少し上げます。効き目は人数でなく、味方のうち声を上げた人の割合で決まり、押されている側の声はよく効きます。<code>!とき</code>・<code>!鬨の声</code>・<code>!えいえいおう</code> とも書けます</td><td class="tw"><span class="wl">使える時</span>決戦の布陣から決着の前まで、刻ごとに1回</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a></th><td>主家に従う家の当主が、主家に背いて自分の国を立てます。先に節目が届き、答えなければ思いとどまります。「十年がかりで支度する」も選べます</td><td class="tw"><span class="wl">使える時</span>15歳から。当主になって1年のうちと、前に背いてから5年のうちは使えません</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AF%9D%E8%BF%94%E3%82%8A"><code>!寝返り 家の名</code></a></th><td>主家に従う家の当主が、主家を離れて、境を接する家に付きます。<a class="cmd" href="../cmd/#!%E5%AF%9D%E8%BF%94%E3%82%8A"><code>!寝返り</code></a> だけなら、移れる家が出ます。節目の届き方と支度は <a class="cmd" href="../cmd/#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a> と同じです</td><td class="tw"><span class="wl">使える時</span>使える時は <a class="cmd" href="../cmd/#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a> と同じ</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談</code></a></th><td>縁談を受けるか受けないかを切り替えます。<a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談 受ける</code></a>・<a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談 受けない</code></a> と書けば、いまがどちらでもその形になります。受けないにすると、来ている縁談は断ります</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A5%88%E9%A1%98"><code>!祈願</code></a></th><td>寺や社に願を掛けます。2年ほど命を落としにくくなります</td><td class="tw"><span class="wl">使える時</span>6時間ごと</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E3%82%AC%E3%83%81%E3%83%A3"><code>!ガチャ</code></a></th><td>おみくじを引きます。「旅立ち」「商い」などの一言が付き、次の <a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動</code></a> で、それに合う出来事が起きやすくなります</td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動</code></a></th><td>身分に合った良い出来事が1つ起きます。元服前は <a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動 遊び</code></a>・<a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動 学び</code></a>・<a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動 手伝い</code></a> で過ごし方を選べます</td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 腕前の名</code></a></th><td>資金10で、まだ持っていない腕前を始めます。<a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 連歌 働きながら</code></a> と書くか、資金が足りない時は、師の手伝いをしながら半年ほど（1時間あまり）習います。身に付くとは限らず、習うあいだに名声が少し下がります。習っている途中で資金が10たまったら、もう一度打つとすぐ身に付きます。腕前は、武芸・茶の湯・軍学・連歌・馬術・鷹狩り・医術・目利き・水練・築城・書・算用・能・囲碁・包丁・南蛮学です。<a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 南蛮学？</code></a> のように尋ねると、どんな腕前かの説明だけが出ます</td><td class="tw"><span class="wl">使える時</span>1日1回、0時に戻る。8歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況</code></a></th><td>いまの身分・家族・主家や、来ている節目を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況 名前</code></a></th><td>ほかの参加者の様子を見ます<details class="kuw"><summary>くわしく</summary>亡くなった人も見られます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況 子の次郎</code></a>・<a class="cmd" href="../cmd/#!%E7%8A%B6%E6%B3%81"><code>!状況 弟の三郎</code></a></th><td>あなたの子や孫、兄弟のいまを見ます<details class="kuw"><summary>くわしく</summary>名は <a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> に出る名で書けます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a></th><td>家の歩みと、いまの代の子と孫を見ます<details class="kuw"><summary>くわしく</summary>初代から今の代まで出ます。名前を付けると、ほかの人の家を見られます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B3%BB%E8%AD%9C"><code>!系譜</code></a></th><td>師から弟子への、師弟のつながりを図で見ます<details class="kuw"><summary>くわしく</summary>師の師から、自分の弟子のそのまた弟子まで出ます。名前を付けると、ほかの参加者の図を見られます</details></td><td class="tw"><span class="wl">使える時</span>1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%96%A2%E3%82%8F%E3%82%8A"><code>!関わり</code></a></th><td>主君・連れ合い・宿敵など、縁のある人を図で見ます<details class="kuw"><summary>くわしく</summary>師・戦友・朋輩も出ます。名前を付けると、ほかの参加者の図を見られます</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E7%B3%BB%E8%AD%9C"><code>!系譜</code></a> と合わせて1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%81%93"><code>!道</code></a></th><td>自分の道の位の並びと、いまの務め、名の上げ方を見ます<details class="kuw"><summary>くわしく</summary>名前を付けると、ほかの参加者の道を見られます</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E7%B3%BB%E8%AD%9C"><code>!系譜</code></a>・<a class="cmd" href="../cmd/#!%E9%96%A2%E3%82%8F%E3%82%8A"><code>!関わり</code></a> と合わせて1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BA%BA%E7%94%9F%E9%8C%B2"><code>!人生録</code></a>・<a class="cmd" href="../cmd/#!%E4%BA%BA%E7%94%9F%E9%8C%B2"><code>!人生録 期</code></a>・<a class="cmd" href="../cmd/#!%E4%BA%BA%E7%94%9F%E9%8C%B2"><code>!人生録 期 番号</code></a></th><td>自分の人生を期ごとに振り返ります<details class="kuw"><summary>くわしく</summary>期を付けるとその期の一覧、番号も付けると生まれ・最期・名乗り・大業・称号・おもな歩みが出ます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 </tbody>
 </table>
 </section>
 <section id="scommands-3" data-cat="command">
-<h3>ほかの参加者と</h3>
+<h3>家や国を調べる</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%9E%9C%E3%81%9F%E3%81%97%E7%8A%B6"><code>!果たし状 名前</code></a></th><td>一騎打ちを申し込みます。討ち死にはしません</td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B8%81%E7%B5%84"><code>!縁組 名前</code></a></th><td>夫婦になる申し入れをします。連れ合いがいない時だけです。先立たれた人は、1年の喪が明けると使えます</td><td class="tw"><span class="wl">使える時</span>6時間ごと。16歳から</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BB%BB%E5%AE%98"><code>!任官 名前</code></a></th><td>大名家の当主が、参加者を家臣に誘います</td><td class="tw"><span class="wl">使える時</span>6時間ごと</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BB%95%E5%AE%98"><code>!仕官 名前</code></a></th><td>参加者が当主の家に仕えたいと願い出ます</td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%BC%9F%E5%AD%90%E5%85%A5%E3%82%8A"><code>!弟子入り 名前 腕前の名</code></a></th><td>名手の参加者に弟子入りを願い出ます。腕前の名は省けます</td><td class="tw"><span class="wl">使える時</span>6時間ごと。10歳から</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%A5%91%E3%82%8A"><code>!契り 名前</code></a></th><td>義兄弟や義姉妹の契りを申し込みます。2人まで結べます</td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%85%95%E6%AF%94%E3%81%B9"><code>!腕比べ 名前 腕前の名</code></a></th><td>ふたりとも持っている腕前で競います。腕前の名は省けます</td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%B4%88%E3%82%8B"><code>!贈る 名前 番号</code></a></th><td>蔵の家宝を1つ贈ります。番号は <a class="cmd" href="../cmd/#!%E8%94%B5"><code>!蔵</code></a> に出る番号で、贈れるのは守の印が無い並か良品です。相手が承けると届き、付けた銘ははじめの名に戻ります</td><td class="tw"><span class="wl">使える時</span>ゲーム内の1年に1度。15歳から</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A4%92%E7%BE%8E"><code>!褒美 名前 感状</code></a>・<a class="cmd" href="../cmd/#!%E8%A4%92%E7%BE%8E"><code>!褒美 名前 刀 番号</code></a>・<a class="cmd" href="../cmd/#!%E8%A4%92%E7%BE%8E"><code>!褒美 名前 一字</code></a></th><td>大名家の当主が、自分の家に仕える武士か奥向の参加者に、感状、蔵の刀（並か良品）、名の一字のどれかを与えます。感状は、受け取る人の一生に一度きりです。相手が承けると成り立ちます</td><td class="tw"><span class="wl">使える時</span>ゲーム内の1年に1度。相手は15歳から</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%9B%9F%E7%B4%84"><code>!盟約 名前</code></a></th><td>大名家の当主どうしで、ゲーム内で3年の盟約を結びます。家の名でも指せます。相手が承けると成り立ち、両家は同盟になります。ほかの家に従う家や、戦のさなかの相手とは結べません</td><td class="tw"><span class="wl">使える時</span>6時間ごと</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%8F%B4%E8%BB%8D"><code>!援軍 名前</code></a></th><td>同盟している家の、当主の参加者に、兵糧と矢玉の加勢を願います。攻められている時か、城を囲んでいる時に使えます</td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a></th><td>節目として届いた申し込みに答えます。<a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a> で承け、<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a> で断ります。<a class="cmd" href="../cmd/#!%E6%89%BF%E3%81%91%E3%82%8B"><code>!承ける</code></a>・<a class="cmd" href="../cmd/#!%E6%96%AD%E3%82%8B"><code>!断る</code></a> と書いても同じです。申し込みや贈り物、契り、褒美、盟約、援軍の願い、相方の誘い、浪人・野伏に来た召し抱えの使者の誘いに使えます。答えなければ、およそ12分で流れます</td><td class="tw"><span class="wl">使える時</span>申し込みが来た時</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a></th><td>画面のまん中に、家の一覧を出します</td><td class="tw"><span class="wl">使える時</span>どの使い方も合わせて1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 名前</code></a></th><td>家・衆・武将・参加者の今と歩みを出します<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 北条</code></a> です。自分の名前なら、縁・腕前・加護なども見られます。見つからない時は、近い名を3つまで出します</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
+<tr><th scope="row"><code>!家の名</code>・<code>!参加者の名</code>・<code>!武将の名</code></th><td><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と同じ札を出します<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E5%8C%97%E6%9D%A1%E5%AE%B6"><code>!北条家</code></a> です。いまある家と、存命の参加者・武将の名で使えます</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 国名</code></a></th><td>国の郡と、郡ごとの持ち主・石高を出します<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 尾張</code></a> です</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 郡の名</code></a></th><td>郡の持ち主・城・石高と、これまでの持ち主を出します<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 多摩</code></a> <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 山城 宇治</code></a> です。住んでいる参加者と隣の郡も出ます。城や町の名でも引けます</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 幕府</code></a>・<a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 朝廷</code></a></th><td>いまの将軍と居場所、幕府の職に就いている人や、帝と関白・大臣を出します</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 衆</code></a></th><td>海賊衆や忍びの里などの衆の一覧を出します</td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 @名前</code></a></th><td>国や家と同じ名の参加者を出します<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 @相模</code></a> です</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
 </tbody>
 </table>
-<p>浪人と野伏は、<a class="cmd" href="../cmd/#!%E4%BB%95%E5%AE%98"><code>!仕官 毛利家</code></a> のように、近く（2郡先まで）の参加者が当主でない家にも仕官を願い出られます。断られることもあり、戦の最中の家や、名声が高いほど召し抱えられやすくなります。</p>
-<p>名前は、名だけ（蟹）でも姓つき（八鹿蟹）でも書けます。同じ名前の人がいる時は、<code>@</code> のあとに、その人のいまの YouTube の名前を書くと選べます。<a class="cmd" href="../cmd/#!%E4%BB%95%E5%AE%98"><code>!仕官</code></a> と <a class="cmd" href="../cmd/#!%E4%BB%BB%E5%AE%98"><code>!任官</code></a> は、家の名（八鹿家）でその家の当主を指せます。申し込みが来た札には、申し込んだ人の名声・仕える家・腕前が出ます。果たし状には、勝てそうかの見立ても出ます。</p>
 </section>
 <section id="scommands-4" data-cat="command">
-<h3>名前と見た目</h3>
+<h3>地図と天下のいま</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 種類</code></a></th><td>画面の地図をしばらく全国に引いて、本拠や関、販路などを出します<details class="kuw"><summary>くわしく</summary>種類は、海賊・商人・忍び・傭兵・寺社・道場・参加者・大名・外交です。例は <a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 海賊</code></a> です</details></td><td class="tw"><span class="wl">使える時</span>1分に1回。前の地図が消えてから40秒ほどは、ほかの人も出せません</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 外交</code></a></th><td>大名家どうしの同盟・和睦・主従・戦・包囲網を、線で結んで出します<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 外交 島津</code></a> のように家の名を続けると、その家のまわりだけを濃く出します</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E5%9C%B0%E5%9B%B3"><code>!地図 種類</code></a> と合わせて1分に1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%8B%A2"><code>!情勢</code></a></th><td>謀反・包囲網・一揆など、いま進んでいる出来事を見ます<details class="kuw"><summary>くわしく</summary>上洛・お家騒動・代替わりの忩劇も出ます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%8F%B2%E5%AE%9F"><code>!史実</code></a></th><td>今の期と次の期に、史実の出来事がどれくらい起きるかを見ます<details class="kuw"><summary>くわしく</summary>変えられるのは配信者とモデレーターだけです</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%AD%B4%E4%BB%A3"><code>!歴代</code></a></th><td>これまでの期の天下人と結末を見ます<details class="kuw"><summary>くわしく</summary>生まれていない人も使えます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-5" data-cat="command">
+<h3>生まれていなくても打てるもの</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%81%AF%E7%B1%A0"><code>!灯籠</code></a></th><td>盆に灯籠をひとつ流します<details class="kuw"><summary>くわしく</summary>亡くなった自分の人物がいれば、その供養になります。灯がひとつ流れるたびに運がひとつ上がり、流した人みんなに、次の盆まで付きます。盆でない時に打つと、次の盆までの日数が出ます</details></td><td class="tw"><span class="wl">使える時</span>ゲーム内の7月13日から16日まで。盆ごとに1度</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BA%88%E6%83%B3"><code>!予想 家の名</code></a></th><td>これからの十年で、石高がいちばん伸びる家を当てます<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E4%BA%88%E6%83%B3"><code>!予想 武田</code></a> です。締め切りまで何度でも変えられます。答え合わせは十年後で、当てた人には年功が付き、3度当てると称号「先見の」を得ます。<a class="cmd" href="../cmd/#!%E4%BA%88%E6%83%B3"><code>!予想</code></a> だけなら、締め切りや自分の答えを見られます</details></td><td class="tw"><span class="wl">使える時</span>十年の替わり目から、ゲーム内の3年のあいだ</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%BF%9C%E6%8F%B4"><code>!応援 名</code></a></th><td>近づいている催しに出る見込みの人へ、声援を送ります<details class="kuw"><summary>くわしく</summary>勝ち負けは変わらず、送った人の名前は出ません。<a class="cmd" href="../cmd/#!%E5%BF%9C%E6%8F%B4"><code>!応援</code></a> だけなら、出る見込みの人を見られます</details></td><td class="tw"><span class="wl">使える時</span>天覧試合や連歌会などの予告が出ているあいだ。1つの催しに1度</td></tr>
+<tr><th scope="row"><code>!1</code>・<code>!2</code>・<code>!3</code></th><td>天下の風向きの投票です。選んだ家に、ゲームの1年のあいだ風が吹きます<details class="kuw"><summary>くわしく</summary>番号の代わりに家の名でも選べます</details></td><td class="tw"><span class="wl">使える時</span>1日1回、決まっていない時刻に1時間だけの投票のあいだ</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-6" data-cat="command">
+<h3>節目に答える</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a>・<a class="cmd" href="../cmd/#!%E3%81%AF"><code>!は</code></a>・<code>!に</code></th><td>節目で進む道を選びます<details class="kuw"><summary>くわしく</summary>答えてから24秒から48秒ほどのあいだは、打ち直して選び直せます。選ばなければ成り行きで、たいていは「い」になります</details></td><td class="tw"><span class="wl">使える時</span>節目が来てからおよそ4.8時間のうち</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-7" data-cat="command">
+<h3>日々の暮らし</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動</code></a></th><td>身分に合った良い出来事が1つ起きます<details class="kuw"><summary>くわしく</summary>元服前は <a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動 遊び</code></a>・<a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動 学び</code></a>・<a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動 手伝い</code></a> で過ごし方を選べます</details></td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E3%82%AC%E3%83%81%E3%83%A3"><code>!ガチャ</code></a></th><td>おみくじを引きます<details class="kuw"><summary>くわしく</summary>「旅立ち」「商い」などの一言が付き、次の <a class="cmd" href="../cmd/#!%E8%A1%8C%E5%8B%95"><code>!行動</code></a> で、それに合う出来事が起きやすくなります</details></td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A5%88%E9%A1%98"><code>!祈願</code></a></th><td>寺や社に願を掛けます<details class="kuw"><summary>くわしく</summary>2年ほど命を落としにくくなります</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 腕前の名</code></a></th><td>資金10で、まだ持っていない腕前を始めます<details class="kuw"><summary>くわしく</summary>腕前は、武芸・茶の湯・軍学・連歌・馬術・鷹狩り・医術・目利き・水練・築城・書・算用・能・囲碁・包丁・南蛮学です</details></td><td class="tw"><span class="wl">使える時</span>1日1回、0時に戻る。8歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 腕前の名 働きながら</code></a></th><td>師の手伝いをしながら、半年ほど（1時間あまり）習います<details class="kuw"><summary>くわしく</summary>資金が足りない時も、この形になります。身に付くとは限らず、習うあいだに名声が少し下がります。習っている途中で資金が10たまったら、もう一度打つとすぐ身に付きます</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得</code></a> と合わせて1日1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 腕前の名？</code></a></th><td>どんな腕前かの説明だけが出ます<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E4%BF%AE%E5%BE%97"><code>!修得 南蛮学？</code></a> です</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談</code></a></th><td>縁談を受けるか受けないかを切り替えます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談 受ける</code></a>・<a class="cmd" href="../cmd/#!%E7%B8%81%E8%AB%87"><code>!縁談 受けない</code></a> と書けば、いまがどちらでもその形になります。受けないにすると、来ている縁談は断ります</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-8" data-cat="command">
+<h3>移り住む</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 国名</code></a></th><td>ほかの国へ移ります<details class="kuw"><summary>くわしく</summary>位が下がるなど失うものがある時は、一度目はお知らせだけで、1分半のうちにもう一度打つと移ります。武士も、主家の領地へなら仕えたまま移れます</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。家宝の旅を装備していれば3時間ごと</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 国名 郡名</code></a></th><td>その郡へ移ります<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 大和 添下</code></a> です。同じ国の別の郡へも移れます。同じ名の郡が複数ある時や、読めない時は、移らずに書き方をお知らせします</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 国名</code></a> と同じ</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 家の名</code></a></th><td>仕えたい家や武将の領地へ移ります<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 真田</code></a> です</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E7%A7%BB%E4%BD%8F"><code>!移住 国名</code></a> と同じ</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-9" data-cat="command">
+<h3>戦と主家</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%87%BA%E9%99%A3"><code>!出陣</code></a></th><td>主家や衆の戦に必ず加わるようにします<details class="kuw"><summary>くわしく</summary>自分で下がるまで続き、もう一度打つと止まります</details></td><td class="tw"><span class="wl">使える時</span>いつでも。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a></th><td>主家に従う家の当主が、主家に背いて自分の国を立てます<details class="kuw"><summary>くわしく</summary>先に節目が届き、答えなければ思いとどまります。「十年がかりで支度する」も選べます</details></td><td class="tw"><span class="wl">使える時</span>15歳から。当主になって1年のうちと、前に背いてから5年のうちは使えません</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AF%9D%E8%BF%94%E3%82%8A"><code>!寝返り 家の名</code></a></th><td>主家に従う家の当主が、主家を離れて、境を接する家に付きます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E5%AF%9D%E8%BF%94%E3%82%8A"><code>!寝返り</code></a> だけなら、移れる家が出ます。節目の届き方と支度は <a class="cmd" href="../cmd/#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a> と同じです</details></td><td class="tw"><span class="wl">使える時</span>使える時は <a class="cmd" href="../cmd/#!%E7%8B%AC%E7%AB%8B"><code>!独立</code></a> と同じ</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-10" data-cat="command">
+<h3>天下分け目</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%9D%B1"><code>!東</code></a>・<a class="cmd" href="../cmd/#!%E8%A5%BF"><code>!西</code></a></th><td>天下が東西に割れた時に、付く側を選びます<details class="kuw"><summary>くわしく</summary>家の当主なら家ごと付きます。戦に出ない人や子どもは、付いた側を支えます</details></td><td class="tw"><span class="wl">使える時</span>割れてから決戦まで</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%B8%AD%E7%AB%8B"><code>!中立</code></a></th><td>東西どちらにも付かず、決戦に加わりません<details class="kuw"><summary>くわしく</summary>家の当主なら家ごと兵を出さず、勝った側からとがめを受けることがあります</details></td><td class="tw"><span class="wl">使える時</span>割れてから決戦まで</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%AC%A8"><code>!鬨</code></a></th><td>付いた側の陣で鬨の声を上げ、その側の勢いを少し上げます<details class="kuw"><summary>くわしく</summary>効き目は人数でなく、味方のうち声を上げた人の割合で決まり、押されている側の声はよく効きます。<code>!とき</code>・<code>!鬨の声</code>・<code>!えいえいおう</code> とも書けます</details></td><td class="tw"><span class="wl">使える時</span>決戦の布陣から決着の前まで、刻ごとに1回</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 東軍</code></a>・<a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 西軍</code></a>・<a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報 天下分け目</code></a></th><td>その軍に付いた家・衆・参加者や、両軍と中立の数を出します</td><td class="tw"><span class="wl">使える時</span>割れてから決戦のあとまで</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%B1%BA%E6%88%A6"><code>!決戦</code></a></th><td>済んだ天下分け目の決戦を見返します<details class="kuw"><summary>くわしく</summary>生まれていない人も使えます</details></td><td class="tw"><span class="wl">使える時</span><a class="cmd" href="../cmd/#!%E6%83%85%E5%A0%B1"><code>!情報</code></a> と合わせて1分に1回</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-11" data-cat="command">
+<h3>ほかの参加者に申し込む</h3>
+<p>名前は、名だけ（蟹）でも姓つき（八鹿蟹）でも書けます。同じ名前の人がいる時は、<code>@</code> のあとに、その人のいまの YouTube の名前を書くと選べます。</p>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%9E%9C%E3%81%9F%E3%81%97%E7%8A%B6"><code>!果たし状 名前</code></a></th><td>一騎打ちを申し込みます<details class="kuw"><summary>くわしく</summary>討ち死にはしません</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B8%81%E7%B5%84"><code>!縁組 名前</code></a></th><td>夫婦になる申し入れをします<details class="kuw"><summary>くわしく</summary>連れ合いがいない時だけです。先立たれた人は、1年の喪が明けると使えます</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。16歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BB%95%E5%AE%98"><code>!仕官 名前</code></a></th><td>参加者が当主の家に仕えたいと願い出ます<details class="kuw"><summary>くわしく</summary>家の名（八鹿家）でも、その家の当主を指せます</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BB%95%E5%AE%98"><code>!仕官 家の名</code></a></th><td>浪人と野伏が、参加者が当主でない近くの家に仕官を願い出ます<details class="kuw"><summary>くわしく</summary>例は <a class="cmd" href="../cmd/#!%E4%BB%95%E5%AE%98"><code>!仕官 毛利家</code></a> です。2郡先までの家に願い出られます。断られることもあり、戦の最中の家や、名声が高いほど召し抱えられやすくなります</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%BC%9F%E5%AD%90%E5%85%A5%E3%82%8A"><code>!弟子入り 名前 腕前の名</code></a></th><td>名手の参加者に弟子入りを願い出ます<details class="kuw"><summary>くわしく</summary>腕前の名は省けます</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。10歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%A5%91%E3%82%8A"><code>!契り 名前</code></a></th><td>義兄弟や義姉妹の契りを申し込みます<details class="kuw"><summary>くわしく</summary>2人まで結べます</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%85%95%E6%AF%94%E3%81%B9"><code>!腕比べ 名前 腕前の名</code></a></th><td>ふたりとも持っている腕前で競います<details class="kuw"><summary>くわしく</summary>腕前の名は省けます</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと。15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%B4%88%E3%82%8B"><code>!贈る 名前 番号</code></a></th><td>蔵の家宝を1つ贈ります<details class="kuw"><summary>くわしく</summary>番号は <a class="cmd" href="../cmd/#!%E8%94%B5"><code>!蔵</code></a> に出る番号で、贈れるのは守の印が無い並か良品です。相手が承けると届き、付けた銘ははじめの名に戻ります</details></td><td class="tw"><span class="wl">使える時</span>ゲーム内の1年に1度。15歳から</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-12" data-cat="command">
+<h3>当主として</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E4%BB%BB%E5%AE%98"><code>!任官 名前</code></a></th><td>大名家の当主が、参加者を家臣に誘います<details class="kuw"><summary>くわしく</summary>家の名（八鹿家）でも、その家の当主を指せます</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A4%92%E7%BE%8E"><code>!褒美 名前 感状</code></a>・<a class="cmd" href="../cmd/#!%E8%A4%92%E7%BE%8E"><code>!褒美 名前 刀 番号</code></a>・<a class="cmd" href="../cmd/#!%E8%A4%92%E7%BE%8E"><code>!褒美 名前 一字</code></a></th><td>大名家の当主が、自分の家に仕える武士か奥向の参加者に、褒美を与えます<details class="kuw"><summary>くわしく</summary>感状、蔵の刀（並か良品）、名の一字のどれかです。感状は、受け取る人の一生に一度きりです。相手が承けると成り立ちます</details></td><td class="tw"><span class="wl">使える時</span>ゲーム内の1年に1度。相手は15歳から</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%9B%9F%E7%B4%84"><code>!盟約 名前</code></a></th><td>大名家の当主どうしで、ゲーム内で3年の盟約を結びます<details class="kuw"><summary>くわしく</summary>家の名でも指せます。相手が承けると成り立ち、両家は同盟になります。ほかの家に従う家や、戦のさなかの相手とは結べません</details></td><td class="tw"><span class="wl">使える時</span>6時間ごと</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E6%8F%B4%E8%BB%8D"><code>!援軍 名前</code></a></th><td>同盟している家の、当主の参加者に、兵糧と矢玉の加勢を願います<details class="kuw"><summary>くわしく</summary>攻められている時か、城を囲んでいる時に使えます</details></td><td class="tw"><span class="wl">使える時</span>3時間ごと</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-13" data-cat="command">
+<h3>申し込みに答える</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a></th><td>節目として届いた申し込みに、<a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a> で承け、<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a> で断ります<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E6%89%BF%E3%81%91%E3%82%8B"><code>!承ける</code></a>・<a class="cmd" href="../cmd/#!%E6%96%AD%E3%82%8B"><code>!断る</code></a> と書いても同じです。申し込みや贈り物、契り、褒美、盟約、援軍の願い、相方の誘い、浪人・野伏に来た召し抱えの使者の誘いに使えます。答えなければ、およそ12分で流れます</details></td><td class="tw"><span class="wl">使える時</span>申し込みが来た時</td></tr>
+</tbody>
+</table>
+<p>申し込みが来た札には、申し込んだ人の名声・仕える家・腕前が出ます。果たし状には、勝てそうかの見立ても出ます。</p>
+</section>
+<section id="scommands-14" data-cat="command">
+<h3>自分の名</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%90%8D"><code>!名 名前</code></a></th><td>名を変えます</td><td class="tw"><span class="wl">使える時</span>毎時0分に戻る</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%A7%93"><code>!姓 姓</code></a></th><td>姓を変えます</td><td class="tw"><span class="wl">使える時</span>毎時0分に戻る</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%80%9A%E5%AD%97"><code>!通字 字 上か下</code></a></th><td>家の通字（代々の名に入れる字）を定めます。<a class="cmd" href="../cmd/#!%E9%80%9A%E5%AD%97"><code>!通字 信</code></a> <a class="cmd" href="../cmd/#!%E9%80%9A%E5%AD%97"><code>!通字 宗 下</code></a> のように、漢字1字と、名の上の字か下の字かを書きます（省けば上）。<a class="cmd" href="../cmd/#!%E9%80%9A%E5%AD%97"><code>!通字</code></a> だけなら、いまの通字を見られます。これから元服する子に勧める名に入ります</td><td class="tw"><span class="wl">使える時</span>1日に1回。0時に戻る</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%80%9A%E5%AD%97"><code>!通字 字 上か下</code></a></th><td>家の通字（代々の名に入れる字）を定めます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E9%80%9A%E5%AD%97"><code>!通字 信</code></a> <a class="cmd" href="../cmd/#!%E9%80%9A%E5%AD%97"><code>!通字 宗 下</code></a> のように、漢字1字と、名の上の字か下の字かを書きます（省けば上）。<a class="cmd" href="../cmd/#!%E9%80%9A%E5%AD%97"><code>!通字</code></a> だけなら、いまの通字を見られます。これから元服する子に勧める名に入ります</details></td><td class="tw"><span class="wl">使える時</span>1日に1回。0時に戻る</td></tr>
 <tr><th scope="row"><code>!性別</code></th><td>性別を切り替えます</td><td class="tw"><span class="wl">使える時</span>1歳まで</td></tr>
-<tr><th scope="row"><code>!奥向</code></th><td>女性だけが選べる、奥向の道に進みます。もう一度打つと戻ります</td><td class="tw"><span class="wl">使える時</span>15歳まで</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 名前</code></a></th><td>子に名を付けます。6文字までで、年も回数も縛りません。番号を付けた <a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 2 名前</code></a> なら第2子、<a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 今の名 名前</code></a> ならその名の子に付きます。番号は <a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> の子の行に出ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫 子 名前</code></a></th><td>孫に名を付けます。子は第N子の番号か今の名で選び、その子のまだ名付けていないいちばん下の孫に付きます。<a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫 子 孫 名前</code></a> なら孫も選べます</td><td class="tw"><span class="wl">使える時</span>孫は <a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> の孫の並びの順の番号か今の名。いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AE%B6%E5%90%8D"><code>!家名 名前</code></a></th><td>自分が当主の家か、頭の衆（店・水軍・鉄砲衆・忍びの里・流派）の名を改めます。10文字までで、家は「〜家」、流派は「〜流」の形になります</td><td class="tw"><span class="wl">使える時</span>自分で興した家と衆の当主・頭の時。1日1回、0時に戻る</td></tr>
+<tr><th scope="row"><code>!奥向</code></th><td>女性だけが選べる、奥向の道に進みます<details class="kuw"><summary>くわしく</summary>もう一度打つと戻ります</details></td><td class="tw"><span class="wl">使える時</span>15歳まで</td></tr>
 </tbody>
 </table>
 </section>
-<section id="scommands-5" data-cat="command">
+<section id="scommands-15" data-cat="command">
+<h3>子や家の名</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 名前</code></a></th><td>子に名を付けます<details class="kuw"><summary>くわしく</summary>6文字までで、年も回数も縛りません</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 番号 名前</code></a>・<a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 今の名 名前</code></a></th><td>子を選んで名を付けます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 2 名前</code></a> なら第2子です。番号は <a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> の子の行に出ます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫 子 名前</code></a>・<a class="cmd" href="../cmd/#!%E5%90%8D%E4%BB%98%E3%81%91"><code>!名付け 孫 子 孫 名前</code></a></th><td>孫に名を付けます<details class="kuw"><summary>くわしく</summary>子は第N子の番号か今の名で選び、その子のまだ名付けていないいちばん下の孫に付きます。孫も選ぶ時は、<a class="cmd" href="../cmd/#!%E5%AE%B6%E7%B3%BB%E5%9B%B3"><code>!家系図</code></a> の孫の並びの順の番号か今の名で書きます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AE%B6%E5%90%8D"><code>!家名 名前</code></a></th><td>自分が当主の家か、頭の衆の名を改めます<details class="kuw"><summary>くわしく</summary>衆は、店・水軍・鉄砲衆・忍びの里・流派です。10文字までで、家は「〜家」、流派は「〜流」の形になります</details></td><td class="tw"><span class="wl">使える時</span>自分で興した家と衆の当主・頭の時。1日1回、0時に戻る</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-16" data-cat="command">
 <h3>着替え（家紋・色・称号）</h3>
 <p>画面の名前に、家紋・色・称号を添えられます。家紋と色は年功がたまるほど選べるものが増え、称号は人生の出来事で手に入ります。年功は、参加した日・生まれるたび・子が継ぐたびにたまります。</p>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%9D%80%E6%9B%BF%E3%81%88"><code>!着替え</code></a></th><td>年功と、いま着けている家紋・色・称号、選べる家紋と色を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>!家紋 名前</code></th><td>名前に添える家紋を選びます。<code>!家紋 なし</code> で外します</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>!色 名前</code></th><td>名前の色を選びます。<code>!色 なし</code> で外します</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%B0%E5%8F%B7"><code>!称号</code></a></th><td>称号の一覧を見ます。持っている称号は明るく、まだ持っていない称号は薄く出ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%B0%E5%8F%B7"><code>!称号 名前</code></a></th><td>持っている称号を名乗ります。まだ持っていない称号なら、手に入れ方が出ます。なじみの薄い称号には、意味も出ます。<a class="cmd" href="../cmd/#!%E7%A7%B0%E5%8F%B7"><code>!称号 なし</code></a> で外します</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>!家紋 名前</code></th><td>名前に添える家紋を選びます<details class="kuw"><summary>くわしく</summary><code>!家紋 なし</code> で外します</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>!色 名前</code></th><td>名前の色を選びます<details class="kuw"><summary>くわしく</summary><code>!色 なし</code> で外します</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%B0%E5%8F%B7"><code>!称号</code></a></th><td>称号の一覧を見ます<details class="kuw"><summary>くわしく</summary>持っている称号は明るく、まだ持っていない称号は薄く出ます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A7%B0%E5%8F%B7"><code>!称号 名前</code></a></th><td>持っている称号を名乗ります<details class="kuw"><summary>くわしく</summary>まだ持っていない称号なら、手に入れ方が出ます。なじみの薄い称号には、意味も出ます。<a class="cmd" href="../cmd/#!%E7%A7%B0%E5%8F%B7"><code>!称号 なし</code></a> で外します</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 </tbody>
 </table>
-<p>Discord でも、<code>/着替え</code>・<code>/家紋</code>・<code>/色</code>・<code>/称号</code> で同じことができます（下の「Discord」を見てください）。</p>
 </section>
-<section id="scommands-6" data-cat="command">
+<section id="scommands-17" data-cat="command">
 <h3>家宝</h3>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備</code></a>・<a class="cmd" href="../cmd/#!%E5%AE%B6%E5%AE%9D"><code>!家宝</code></a></th><td>装備している家宝を見ます。<a class="cmd" href="../cmd/#!%E5%AE%B6%E5%AE%9D"><code>!家宝 番号</code></a> で詳しく見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%94%B5"><code>!蔵</code></a></th><td>蔵の家宝を見ます。番号を付けると詳しく見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備</code></a>・<a class="cmd" href="../cmd/#!%E5%AE%B6%E5%AE%9D"><code>!家宝</code></a></th><td>装備している家宝を見ます<details class="kuw"><summary>くわしく</summary><a class="cmd" href="../cmd/#!%E5%AE%B6%E5%AE%9D"><code>!家宝 番号</code></a> で詳しく見られます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%94%B5"><code>!蔵</code></a></th><td>蔵の家宝を見ます<details class="kuw"><summary>くわしく</summary>番号を付けると詳しく見られます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E8%A3%85%E5%82%99"><code>!装備 番号</code></a>・<a class="cmd" href="../cmd/#!%E5%A4%96%E3%81%99"><code>!外す 番号</code></a></th><td>蔵の家宝を装備したり、装備を蔵へ戻したりします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AE%88"><code>!守 番号</code></a></th><td>蔵の家宝に守の印を付けます。印のある家宝は、蔵があふれても寺に納められません。もう一度打つと外れます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄 番号</code></a>・<a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄 装備 番号</code></a></th><td>家宝を寺に納めて、縁片を得ます。名品と大名物は、もう一度打つと納めます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A3%A8%E3%81%8F"><code>!磨く 番号</code></a>・<a class="cmd" href="../cmd/#!%E7%A3%A8%E3%81%8F"><code>!磨く 装備 番号</code></a></th><td>縁片を納めて、家宝の格を1つ上げます。並→良品は縁片10、良品→名品は40で、名品までです</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B8%81%E7%89%87"><code>!縁片</code></a></th><td>貯まっている縁片と、その使い道を見ます。縁片は、家宝の破棄や、蔵からあふれた家宝のほか、スーパーチャットでも届きます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E5%AE%88"><code>!守 番号</code></a></th><td>蔵の家宝に守の印を付けます<details class="kuw"><summary>くわしく</summary>印のある家宝は、蔵があふれても寺に納められません。もう一度打つと外れます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><a class="cmd" href="../cmd/#!%E9%8A%98"><code>!銘 番号 名</code></a></th><td>装備している家宝に名を付けます</td><td class="tw"><span class="wl">使える時</span>品ごとに、毎時0分に戻る</td></tr>
 </tbody>
 </table>
 </section>
-<section id="scommands-7" data-cat="command">
-<h3>Discord</h3>
+<section id="scommands-18" data-cat="command">
+<h3>縁片</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%B8%81%E7%89%87"><code>!縁片</code></a></th><td>貯まっている縁片と、その使い道を見ます<details class="kuw"><summary>くわしく</summary>縁片は、家宝の破棄や、蔵からあふれた家宝のほか、スーパーチャットでも届きます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄 番号</code></a>・<a class="cmd" href="../cmd/#!%E7%A0%B4%E6%A3%84"><code>!破棄 装備 番号</code></a></th><td>家宝を寺に納めて、縁片を得ます<details class="kuw"><summary>くわしく</summary>名品と大名物は、もう一度打つと納めます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><a class="cmd" href="../cmd/#!%E7%A3%A8%E3%81%8F"><code>!磨く 番号</code></a>・<a class="cmd" href="../cmd/#!%E7%A3%A8%E3%81%8F"><code>!磨く 装備 番号</code></a></th><td>縁片を納めて、家宝の格を1つ上げます<details class="kuw"><summary>くわしく</summary>並→良品は縁片10、良品→名品は40で、名品までです</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-19" data-cat="command">
+<h3>Discord のはじめ方</h3>
 <p>Discord から、節目を選んだり、自分の蔵・家宝・着替えを操作したり、参加者や家のことを調べたりできます。返事は自分にだけ見えます。Discord のサーバー（<a href="https://discord.com/invite/hjDSj9gEZ5" rel="noopener">https://discord.com/invite/hjDSj9gEZ5</a> ）の中でも、ボットとの1対1でも使えます。</p>
 <p>節目を選んだり、自分の蔵や着替えを操作したりするには、はじめに一度、配信の参加者と Discord のアカウントを結びつけます。</p>
 <p>1. Discord で <code>/連携</code> と打つと、6桁の合言葉が出ます（10分のあいだ、1回だけ使えます）<br>
@@ -174,29 +294,45 @@
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><code>/節目</code></th><td>いま開いている節目を見て、ボタンで道を選びます。コメント欄の <a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a> と同じです</td><td class="tw"><span class="wl">使える時</span>節目が来てからおよそ4.8時間のうち</td></tr>
-<tr><th scope="row"><code>/通知</code></th><td>新しい節目が来た時に、ボットとの1対1で知らせるかを切り替えます。はじめは知らせません。知らせにもボタンが付きます。自分の人物が亡くなった時の知らせも届き、跡を継げる人がいれば「継ぐ」のボタンで続けられます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/通知 種類:関わり</code></th><td>果たし状・縁組・仕官・贈り物などの申し込みが届いた時に、ボットとの1対1で知らせるかを切り替えます。はじめは知らせません。答えは、知らせのボタンか、配信のコメント欄の <a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a> でします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/通知 種類:催し</code></th><td>天覧試合や連歌会、盆などの催しが近づいた時に、ボットとの1対1で知らせるかを切り替えます。はじめは知らせません</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/通知 種類:期の始まり</code></th><td>次の期が始まった時に、ボットとの1対1で知らせるかを切り替えます。はじめは知らせません</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/蔵</code>・<code>/家宝</code>・<code>/装備</code></th><td>蔵の家宝と、装備している家宝を見ます。番号を付けると、格・種類・由来・手に入れたいきさつ・来歴の全文を見られます（<code>/装備 番号</code> は、蔵のその家宝を装備します）</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/装備 番号</code>・<code>/外す 番号</code></th><td>蔵の家宝を装備したり、装備を蔵へ戻したりします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/守 番号</code>・<code>/破棄 番号</code></th><td>蔵の家宝に守の印を付けたり、家宝を寺に納めて縁片を得たりします。装備の家宝を納める時は <code>場所:装備</code> を付けます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/銘 番号 名</code></th><td>装備している家宝に名を付けます</td><td class="tw"><span class="wl">使える時</span>品ごとに、毎時0分に戻る</td></tr>
-<tr><th scope="row"><code>/着替え</code></th><td>いまの家紋・色・称号と、選べるものを見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/家紋 名前</code>・<code>/色 名前</code>・<code>/称号 名前</code></th><td>付け替えます。名前を打ちかけると、選べるものが出ます。「なし」で外します。<code>/称号</code> だけなら、持っている称号を見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
-<tr><th scope="row"><code>/情報</code>・<code>/状況</code>・<code>/家系図</code>・<code>/系譜</code>・<code>/関わり</code>・<code>/道</code>・<code>/決戦</code></th><td>コメント欄の同じ名前のコマンドと同じ内容を見ます。名前を付ければ、結びつけていない人も使えます</td><td class="tw"><span class="wl">使える時</span>1分に10回まで。混み合っている時は、少し待つことがあります</td></tr>
-<tr><th scope="row"><code>/人生録</code></th><td>コメント欄の <a class="cmd" href="../cmd/#!%E4%BA%BA%E7%94%9F%E9%8C%B2"><code>!人生録</code></a> と同じです。期と番号を付けると詳しく見られます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 <tr><th scope="row"><code>/連携解除</code></th><td>配信の参加者との結びつきを外します</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 </tbody>
 </table>
 </section>
-<section id="scommands-8" data-cat="command">
-<h3>天下の風向き</h3>
+<section id="scommands-20" data-cat="command">
+<h3>Discord で節目と知らせ</h3>
+<p>知らせは、ボットとの1対1に届きます。どれも、はじめは知らせません。</p>
 <table class="cmds">
 <thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
 <tbody>
-<tr><th scope="row"><code>!1</code>・<code>!2</code>・<code>!3</code></th><td>選んだ家に、ゲームの1年のあいだ風が吹きます。番号の代わりに家の名でも選べます</td><td class="tw"><span class="wl">使える時</span>1日1回、決まっていない時刻に1時間だけの投票のあいだ</td></tr>
+<tr><th scope="row"><code>/節目</code></th><td>いま開いている節目を見て、ボタンで道を選びます<details class="kuw"><summary>くわしく</summary>コメント欄の <a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a> と同じです</details></td><td class="tw"><span class="wl">使える時</span>節目が来てからおよそ4.8時間のうち</td></tr>
+<tr><th scope="row"><code>/通知</code></th><td>新しい節目が来た時に知らせるかを切り替えます<details class="kuw"><summary>くわしく</summary>知らせにもボタンが付きます。主家が替わった時と、自分の人物が亡くなった時の知らせも届きます。亡くなった時は、跡を継げる人がいれば「継ぐ」のボタンで続けられます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/通知 種類:関わり</code></th><td>果たし状・縁組・仕官・贈り物などの申し込みが届いた時に知らせるかを切り替えます<details class="kuw"><summary>くわしく</summary>答えは、知らせのボタンか、配信のコメント欄の <a class="cmd" href="../cmd/#!%E3%81%84"><code>!い</code></a>・<a class="cmd" href="../cmd/#!%E3%82%8D"><code>!ろ</code></a> でします</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/通知 種類:催し</code></th><td>天覧試合や連歌会、盆などの催しが近づいた時に知らせるかを切り替えます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/通知 種類:期の始まり</code></th><td>次の期が始まった時に知らせるかを切り替えます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-21" data-cat="command">
+<h3>Discord で蔵と着替え</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>/蔵</code>・<code>/家宝</code>・<code>/装備</code></th><td>蔵の家宝と、装備している家宝を見ます<details class="kuw"><summary>くわしく</summary>番号を付けると、格・種類・由来・手に入れたいきさつ・来歴の全文を見られます。<code>/装備 番号</code> は、蔵のその家宝を装備します</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/装備 番号</code>・<code>/外す 番号</code></th><td>蔵の家宝を装備したり、装備を蔵へ戻したりします</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/守 番号</code>・<code>/破棄 番号</code></th><td>蔵の家宝に守の印を付けたり、家宝を寺に納めて縁片を得たりします<details class="kuw"><summary>くわしく</summary>装備の家宝を納める時は <code>場所:装備</code> を付けます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/銘 番号 名</code></th><td>装備している家宝に名を付けます</td><td class="tw"><span class="wl">使える時</span>品ごとに、毎時0分に戻る</td></tr>
+<tr><th scope="row"><code>/着替え</code></th><td>いまの家紋・色・称号と、選べるものを見ます</td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+<tr><th scope="row"><code>/家紋 名前</code>・<code>/色 名前</code>・<code>/称号 名前</code></th><td>付け替えます<details class="kuw"><summary>くわしく</summary>名前を打ちかけると、選べるものが出ます。「なし」で外します。<code>/称号</code> だけなら、持っている称号を見ます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
+</tbody>
+</table>
+</section>
+<section id="scommands-22" data-cat="command">
+<h3>Discord で調べる</h3>
+<table class="cmds">
+<thead><tr><th scope="col">コマンド</th><th scope="col">すること</th><th scope="col">使える時</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>/情報</code>・<code>/状況</code>・<code>/家系図</code>・<code>/系譜</code>・<code>/関わり</code>・<code>/道</code>・<code>/決戦</code></th><td>コメント欄の同じ名前のコマンドと同じ内容を見ます<details class="kuw"><summary>くわしく</summary>名前を付ければ、結びつけていない人も使えます</details></td><td class="tw"><span class="wl">使える時</span>1分に10回まで。混み合っている時は、少し待つことがあります</td></tr>
+<tr><th scope="row"><code>/人生録</code></th><td>コメント欄の <a class="cmd" href="../cmd/#!%E4%BA%BA%E7%94%9F%E9%8C%B2"><code>!人生録</code></a> と同じです<details class="kuw"><summary>くわしく</summary>期と番号を付けると詳しく見られます</details></td><td class="tw"><span class="wl">使える時</span>いつでも</td></tr>
 </tbody>
 </table>
 </section>
