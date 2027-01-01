@@ -4,8 +4,25 @@
 <link href="https://yositako.github.io/sengoku-live-release-notes/"/>
 <link rel="self" href="https://yositako.github.io/sengoku-live-release-notes/feed.xml"/>
 <id>https://yositako.github.io/sengoku-live-release-notes/</id>
-<updated>2027-01-01T12:00:00+09:00</updated>
+<updated>2027-01-02T12:00:00+09:00</updated>
 <author><name>みんなで見守る戦国時代　手引きと更新履歴</name></author>
+<entry>
+<title>2027年1月2日（土）の更新</title>
+<link href="https://yositako.github.io/sengoku-live-release-notes/2027-01-02/"/>
+<id>https://yositako.github.io/sengoku-live-release-notes/2027-01-02/</id>
+<updated>2027-01-02T12:00:00+09:00</updated>
+<content type="html">&lt;p&gt;きょうの目玉&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;師を変える時に、去り方を選べるように&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;師を変える時の節目&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[新] &lt;code&gt;!弟子入り&lt;/code&gt; で、いまの師から別の師や流派へ移る時、時期が悪ければ「師を変える」の札で先に確かめるようになりました。師が老いているか病の床にいる時、腕前が名手に届く前、入門してまだ間もない時です。元服前の子は、確かめずにそのまま移れます&lt;/li&gt;
+&lt;li&gt;[新] 残る・礼を尽くして暇を乞う・黙って去る、から選べます。礼には資金が要り、黙って去ると名声が下がります。残るか、選ばずにおけば、何も変わりません&lt;/li&gt;
+&lt;li&gt;[新] 老いた師や病の師のもとを黙って去ると、のちに同門の人から試合や腕比べを挑まれることがあります。受けて立つか、前の師に詫びるかなどを選べます&lt;/li&gt;
+&lt;li&gt;[新] 名手に届いてから移る時は、前の師が見送ってくれることがあります。最後に一手の教えを願ったり、礼の品を贈ったりできます&lt;/li&gt;
+&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>2027年1月1日（金）の更新</title>
 <link href="https://yositako.github.io/sengoku-live-release-notes/2027-01-01/"/>
