@@ -1,5 +1,5 @@
-:root{--bg:#f6f1e7;--fg:#2b2622;--sub:#6f655b;--line:#d9cfbf;--accent:#8c2f23;--card:#fffdf8;--code:#efe7d8;--pick:#fbf3e2;--new:#2f7d4a;--chg:#3b6ea5;--fix:#7a7268;--rule:#e6ddcd;--hover:#fbf6ec}
-@media (prefers-color-scheme:dark){:root{--bg:#1c1a18;--fg:#e9e2d6;--sub:#a79c8e;--line:#3a352f;--accent:#e08a74;--card:#24211e;--code:#322d28;--pick:#2c2722;--new:#6cc08a;--chg:#7fa8de;--fix:#a89e92;--rule:#302c27;--hover:#27231f}}
+:root{--bg:#f6f1e7;--fg:#2b2622;--sub:#6f655b;--line:#d9cfbf;--accent:#8c2f23;--card:#fffdf8;--code:#efe7d8;--pick:#fbf3e2;--new:#2f7d4a;--chg:#3b6ea5;--fix:#7a7268;--look:#2f7f86;--rule:#e6ddcd;--hover:#fbf6ec}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1a18;--fg:#e9e2d6;--sub:#a79c8e;--line:#3a352f;--accent:#e08a74;--card:#24211e;--code:#322d28;--pick:#2c2722;--new:#6cc08a;--chg:#7fa8de;--fix:#a89e92;--look:#6fbcc3;--rule:#302c27;--hover:#27231f}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:12px}
@@ -42,6 +42,12 @@ h2 a:hover{color:var(--accent)}
 .picks{background:var(--pick);border-radius:6px;padding:8px 14px;margin:8px 0 10px}
 .picks .ph{margin:0;font-size:13px;font-weight:700;color:var(--accent)}
 .picks ul{margin:2px 0 4px}
+.picks ol{margin:2px 0 4px;padding-left:1.5em;font-weight:600}
+.picks ol li::marker{color:var(--accent)}
+.ato{font-size:14px}
+.ato summary{display:inline-block;color:var(--sub);font-size:13px;margin:0;padding:0;border:0}
+.ato summary::before{content:"＋ ";font-size:inherit}
+.ato[open]>summary::before{content:"－ ";transform:none}
 ul.secs{display:flex;flex-wrap:wrap;gap:4px 8px;margin:6px 0 4px;padding:0;list-style:none;font-size:13px}
 ul.secs a{display:inline-block;padding:1px 8px;border:1px solid var(--line);border-radius:4px;text-decoration:none;color:var(--sub)}
 ul.secs a:hover{color:var(--accent);border-color:var(--accent)}
@@ -52,6 +58,16 @@ p{margin:8px 0}
 ul{margin:6px 0 12px;padding-left:1.3em}
 li{margin:6px 0}
 .l1{font-weight:600}
+.kd{display:inline-block;width:15px;height:15px;margin-right:6px;vertical-align:-2px;background:currentColor;-webkit-mask:var(--k) center/contain no-repeat;mask:var(--k) center/contain no-repeat}
+.k-play{--k:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M3%201h1.6v14H3zM5.4%202H14l-2%203%202%203H5.4z%22%2F%3E%3C%2Fsvg%3E');background:var(--accent)}.k-look{--k:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M8%203C4.5%203%201.8%205.3.5%208c1.3%202.7%204%205%207.5%205s6.2-2.3%207.5-5C14.2%205.3%2011.5%203%208%203zm0%208.2A3.2%203.2%200%201%201%208%204.8a3.2%203.2%200%200%201%200%206.4zM8%206.4a1.6%201.6%200%201%200%200%203.2%201.6%201.6%200%200%200%200-3.2z%22%2F%3E%3C%2Fsvg%3E');background:var(--look)}.k-fix{--k:url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M2%202h9l3%202.5-1%201.2-2-1V7H2zM5.5%208h2.2v7H5.5z%22%2F%3E%3C%2Fsvg%3E');background:var(--fix)}
+li:has(>.kd){list-style:none;position:relative}li>.kd{position:absolute;left:-1.35em;top:.5em;margin:0}
+.ks{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:13px;color:var(--sub)}
+.ks .kd{margin-right:4px}
+.day>.ks{margin:0 0 8px}
+.kf{display:flex;flex-wrap:wrap;gap:6px}
+.kf button{font:inherit;font-size:13px;line-height:1.6;padding:2px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.kf button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.kf button[aria-pressed=true] .kd{background:currentColor}
 .tag{display:inline-block;font-size:11px;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin-right:6px;vertical-align:2px;color:#fff}
 .t-new{background:var(--new)}.t-chg{background:var(--chg)}.t-fix{background:var(--fix)}
 @media (prefers-color-scheme:dark){.tag{color:#1c1a18}}

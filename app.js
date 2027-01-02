@@ -41,15 +41,16 @@
   const init = new Map(arts.map((a) => [a, a.querySelector('details').open]));
   const chips = [...d.querySelectorAll('.chips a[data-cat]')], found = d.getElementById('found'), none = d.getElementById('none');
   const norm = (s) => s.normalize('NFKC').toLowerCase();
-  let cat = '';
+  const kinds = [...d.querySelectorAll('.kf button')];
+  let cat = '', kind = '';
   const apply = () => {
-    const words = norm(q.value).split(/\s+/).filter(Boolean), on = !!(words.length || cat);
+    const words = norm(q.value).split(/\s+/).filter(Boolean), on = !!(words.length || cat || kind);
     let hits = 0;
     for (const a of arts) {
       let any = false;
       for (const li of a.querySelectorAll('li[data-cat]')) {
-        const tag = li.querySelector('.tag'), text = norm(li.textContent.slice(tag ? tag.textContent.length : 0));
-        const ok = (!cat || li.dataset.cat === cat) && words.every((w) => text.includes(w));
+        const tag = li.querySelector('.tag'), kd = li.querySelector('.kd'), text = norm(li.textContent.slice(tag ? tag.textContent.length : 0));
+        const ok = (!cat || li.dataset.cat === cat) && (!kind || (kd && kd.classList.contains('k-' + kind))) && words.every((w) => text.includes(w));
         li.hidden = on && !ok; if (ok && on) { any = true; hits++; }
       }
       for (const s of a.querySelectorAll('section')) s.hidden = on && !s.querySelector('li[data-cat]:not([hidden])');
@@ -68,6 +69,11 @@
     ev.preventDefault();
     cat = cat === c.dataset.cat ? '' : c.dataset.cat;
     for (const x of chips) x.setAttribute('aria-pressed', String(x.dataset.cat === cat));
+    apply();
+  });
+  for (const b of kinds) b.addEventListener('click', () => {
+    kind = kind === b.dataset.kind ? '' : b.dataset.kind;
+    for (const x of kinds) x.setAttribute('aria-pressed', String(x.dataset.kind === kind));
     apply();
   });
 })();
